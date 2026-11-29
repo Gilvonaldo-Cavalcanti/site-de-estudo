@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+<title>Meu progresso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css">
+<script src="progresso.js"></script>
+<script src="catalogo.js"></script>
+</head>
+<body>
+<main><div class="wrap">
+  <div class="chap-head"><div class="eyebrow">Acompanhamento</div><h1>Meu progresso</h1>
+  <p>Tudo fica salvo neste navegador. O tempo conta quando um capítulo, uma unidade, o formulário ou a calculadora está aberto, com a janela em foco e alguma atividade nos últimos 3 minutos.</p>
+  <nav class="pages" aria-label="Páginas do site"><a class="btn" href="index.html">Vetores e GA</a><a class="btn" href="pre-calculo.html">Pré-Cálculo</a><a class="btn" href="matematica-basica.html">Matemática básica</a><a class="btn solid" href="progresso.html" aria-current="page">Meu progresso</a></nav></div>
+
+  <dl class="tiles" id="resumo"></dl>
+
+  <section class="acts"><h2>O que estudar agora</h2><div id="agora" class="lista"></div></section>
+
+  <section class="acts"><h2>Tempo de estudo</h2>
+    <div class="inputs"><label for="meta">Meta diária (minutos)<input id="meta" type="number" min="1" max="1440" step="5"></label></div>
+    <div class="bar big"><i id="metabar"></i></div><p id="metatxt"></p>
+    <h3>Últimos 7 dias</h3><div class="semana" id="semana"></div>
+    <h3>Por assunto</h3><div class="tbl"><table><thead><tr><th>Assunto</th><th>Tempo total</th></tr></thead><tbody id="portempo"></tbody></table></div>
+  </section>
+
+  <section class="acts"><h2>Meus conteúdos</h2>
+    <div class="btnrow" id="filtros" role="group" aria-label="Filtrar por situação"></div>
+    <div class="inputs"><label for="area">Área<select id="area"><option value="">Todas</option><option>Vetores e GA</option><option>Pré-Cálculo</option><option>Matemática básica</option></select></label></div>
+    <div id="conteudos" class="lista"></div>
+  </section>
+
+  <section class="acts"><h2>Cópia de segurança</h2>
+    <p>Limpar os dados do navegador apaga o histórico. Guarde uma cópia para restaurar ou levar a outro aparelho.</p>
+    <div class="btnrow"><button class="btn" type="button" id="exportar">Baixar cópia</button><label class="btn" for="arquivo">Restaurar de um arquivo</label><input type="file" id="arquivo" accept=".json,application/json" hidden><button class="btn danger" type="button" id="apagar">Apagar meu progresso</button></div>
+    <div class="how" id="confirma" hidden><b>Apagar tudo?</b><p>Marcações e tempo de estudo serão removidos deste navegador. Não há como desfazer.</p><div class="btnrow" style="margin-top:10px"><button class="btn danger" type="button" id="sim">Sim, apagar</button><button class="btn" type="button" id="nao">Cancelar</button></div></div>
+    <p id="aviso" role="status"></p>
+  </section>
+</div></main>
+<style>
+main{padding-block:28px 100px}
+.chap-head .pages{flex-direction:row;flex-wrap:wrap;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0}
+.tiles div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tiles dt{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.tiles dd{margin:4px 0 0;font:600 22px var(--f-display);font-variant-numeric:tabular-nums}
+.bar.big{height:12px}
+.acts h3{font-size:16px;margin-top:6px}
+.semana{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end}
+.semana div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--muted);text-align:center}
+.semana .col{width:100%;height:110px;display:flex;align-items:flex-end;background:var(--bg);border-radius:6px;overflow:hidden}
+.semana .col i{display:block;width:100%;background:var(--accent)}
+.lista{display:flex;flex-direction:column;gap:8px}
+.item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.item>span:first-child{flex:1 1 260px;min-width:0;display:flex;flex-direction:column}
+.item small{color:var(--muted)}
+.grupo{border:1px solid var(--line);border-radius:10px;padding:0 10px}
+.grupo>summary{cursor:pointer;padding:10px 2px;font-weight:600}
+.grupo>.lista{padding-bottom:10px}
+</style>
+<script>
+(function(){
+  const $=id=>document.getElementById(id), C=window.CATALOGO, E=window.Estudo;
+  const FILTROS=[['preciso','Preciso estudar'],['feito','Já estudei'],['falta','Ainda não estudei'],['tudo','Tudo']];
+  let filtro='falta'; const abertos=new Set();
+  const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
+  const dataBR=d=>d?d.split('-').reverse().join('/'):'';
+  const tot=t=>{const r={};Object.values(t).forEach(d=>Object.entries(d).forEach(([k,s])=>r[k]=(r[k]||0)+(Number(s)||0)));return r;};
+  const nomes={'pc:formulario':'Pré-Cálculo · Formulário','pc:calculadora':'Pré-Cálculo · Calculadora','ga:formulario':'Vetores e GA · Formulário','ga:calculadora':'Vetores e GA · Calculadora'};
+  C.forEach(c=>nomes[c.unidade]=c.area==='Matemática básica'?'Matemática básica · '+c.titulo:c.grupo);
+  const casa=(c,f,t)=>{const s=t[c.id]||{};return f==='tudo'||(f==='feito'&&s.feito)||(f==='preciso'&&s.preciso)||(f==='falta'&&!s.feito);};
+
+  function item(c,o,motivo,comControles){
+    const d=el('div','item'), s=o.topicos[c.id]||{}, e=el('span');
+    const a=el('a',null,c.titulo);a.href=c.url;e.appendChild(a);
+    const situacao=s.feito?'Estudado'+(s.quando?' em '+dataBR(s.quando):''):(s.preciso?'Preciso estudar':'Ainda não estudado');
+    e.appendChild(el('small',null,(motivo?motivo+' · ':'')+c.grupo+' · '+situacao));
+    d.appendChild(e);
+    if(comControles){const m=E.controles(c.id);m.querySelectorAll('input').forEach(i=>i.id='lista-'+i.id);d.appendChild(m);}
+    return d;
+  }
+  function pintar(){
+    const o=E.ler(), t=o.topicos, hoje=E.hoje(), porUn=tot(o.tempo);
+    const feitos=C.filter(c=>t[c.id]?.feito).length, prec=C.filter(c=>t[c.id]?.preciso).length;
+    const total=Object.values(porUn).reduce((a,b)=>a+b,0), sHoje=E.segDia(o,hoje);
+    let seq=0; const d=new Date(); if(!E.segDia(o,E.hoje(d)))d.setDate(d.getDate()-1);
+    while(E.segDia(o,E.hoje(d))>=60){seq++;d.setDate(d.getDate()-1);}
+    $('resumo').replaceChildren(...[['Estudados',feitos+' de '+C.length],['Concluído',Math.round(100*feitos/C.length)+'%'],['Faltam',C.length-feitos],['Preciso estudar',prec],['Tempo hoje',E.fmt(sHoje)],['Tempo total',E.fmt(total)],['Dias seguidos',seq]].map(([k,v])=>{const x=el('div');x.append(el('dt',null,k),el('dd',null,v));return x;}));
+
+    const sug=[];
+    C.filter(c=>t[c.id]?.preciso).slice(0,5).forEach(c=>sug.push(item(c,o,'Você marcou')));
+    ['Vetores e GA','Pré-Cálculo','Matemática básica'].forEach(a=>{const c=C.find(c=>c.area===a&&!t[c.id]?.feito&&!t[c.id]?.preciso);if(c)sug.push(item(c,o,'Próximo na sequência'));});
+    if(o.ultimo&&/^(index|pre-calculo|matematica-basica)\.html#[\w-]+$/.test(o.ultimo.url)){const x=el('div','item'),a=el('a',null,'Continuar de onde parei: '+o.ultimo.titulo);a.href=o.ultimo.url;x.appendChild(a);sug.unshift(x);}
+    if(!sug.length)sug.push(el('p',null,'Você marcou todos os conteúdos como estudados.'));
+    $('agora').replaceChildren(...sug);
+
+    if(document.activeElement!==$('meta'))$('meta').value=o.meta;
+    const pct=Math.min(100,100*sHoje/(o.meta*60));$('metabar').style.width=pct+'%';
+    $('metatxt').textContent=pct>=100?'Meta de hoje cumprida ('+E.fmt(sHoje)+').':'Hoje: '+E.fmt(sHoje)+' de '+o.meta+' min ('+Math.floor(pct)+'%).';
+    const dias=[...Array(7)].map((_,i)=>{const x=new Date();x.setDate(x.getDate()-6+i);return [x,E.segDia(o,E.hoje(x))];});
+    const max=Math.max(o.meta*60,...dias.map(x=>x[1]));
+    $('semana').replaceChildren(...dias.map(([x,s])=>{const w=el('div'),col=el('div','col'),i=el('i');i.style.height=(100*s/max)+'%';col.appendChild(i);w.append(el('span',null,s?E.fmt(s):'0'),col,el('span',null,String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')));return w;}));
+    const linhas=Object.entries(porUn).sort((a,b)=>b[1]-a[1]).map(([k,s])=>{const tr=el('tr');tr.append(el('td',null,nomes[k]||k),el('td',null,E.fmt(s)));return tr;});
+    if(!linhas.length){const tr=el('tr'),td=el('td',null,'O tempo aparece aqui depois que você abrir um capítulo ou uma unidade.');td.colSpan=2;tr.appendChild(td);linhas.push(tr);}
+    $('portempo').replaceChildren(...linhas);
+
+    const area=$('area').value, base=C.filter(c=>!area||c.area===area);
+    $('filtros').replaceChildren(...FILTROS.map(([k,n])=>{const b=el('button','btn'+(k===filtro?' solid':''),n+' ('+base.filter(c=>casa(c,k,t)).length+')');b.type='button';b.setAttribute('aria-pressed',k===filtro);b.onclick=()=>{filtro=k;pintar();};return b;}));
+    const grupos=new Map();base.filter(c=>casa(c,filtro,t)).forEach(c=>{if(!grupos.has(c.grupo))grupos.set(c.grupo,[]);grupos.get(c.grupo).push(c);});
+    const blocos=[...grupos].map(([g,itens])=>{
+      const det=el('details','grupo');det.open=abertos.has(g);
+      det.addEventListener('toggle',()=>det.open?abertos.add(g):abertos.delete(g));
+      det.appendChild(el('summary',null,g+' ('+itens.length+')'));
+      const l=el('div','lista');l.append(...itens.map(c=>item(c,o,'',true)));det.appendChild(l);return det;});
+    if(!blocos.length)blocos.push(el('p',null,filtro==='preciso'?'Nada marcado. Use "Preciso estudar" em qualquer tópico.':filtro==='feito'?'Você ainda não marcou nenhum conteúdo como estudado.':'Nada nesta lista.'));
+    $('conteudos').replaceChildren(...blocos);
+  }
+  $('area').addEventListener('change',pintar);
+  $('meta').addEventListener('change',()=>{const v=Math.round(Number($('meta').value));if(v>=1&&v<=1440)E.mudar(o=>{o.meta=v;});else pintar();});
+  $('exportar').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(E.ler(),null,2)],{type:'application/json'}));a.download='progresso-estudos-'+E.hoje()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);$('aviso').textContent='Cópia gerada.';};
+  $('arquivo').addEventListener('change',async ev=>{
+    const f=ev.target.files[0];if(!f)return;
+    try{const o=JSON.parse(await f.text());if(!E.valido(o))throw 0;const n=Object.assign(E.vazio(),o);n.meta=Number(n.meta)||30;E.gravar(n);pintar();$('aviso').textContent='Progresso restaurado.';}
+    catch(e){$('aviso').textContent='Não foi possível ler o arquivo. Escolha uma cópia baixada por esta página.';}
+    ev.target.value='';
+  });
+  $('apagar').onclick=()=>$('confirma').hidden=false;
+  $('nao').onclick=()=>$('confirma').hidden=true;
+  $('sim').onclick=()=>{E.gravar(E.vazio());try{localStorage.removeItem('vga-progress-v1');}catch(e){}$('confirma').hidden=true;pintar();$('aviso').textContent='Progresso apagado.';};
+  document.addEventListener('estudo',pintar);
+  pintar();
+})();
+</script>
+
+</body>
+</html>

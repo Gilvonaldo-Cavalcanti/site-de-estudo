@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+<title>Matemática básica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css">
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},
+ startup:{ready(){MathJax.startup.defaultReady();}}};
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
+<script src="progresso.js"></script>
+</head>
+<body>
+<div class="mobilenav"><nav class="pages" aria-label="Páginas do site"><a class="btn" href="index.html">Vetores e GA</a><a class="btn" href="pre-calculo.html">Pré-Cálculo</a><a class="btn solid" href="matematica-basica.html" aria-current="page">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav><label for="mnav" class="navlabel" style="display:block;margin:0 0 4px">Ir para</label><select id="mnav"></select></div>
+<div class="shell">
+<aside class="side" aria-label="Índice">
+  <a class="brand" href="#inicio"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 29 L27 7" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M19 6 L28 6 L28 15" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 29 L29 29" stroke="var(--accent)" stroke-width="2" fill="none"/><path d="M5 29 L5 5" stroke="var(--accent)" stroke-width="2" fill="none"/></svg><span><b>Matemática básica</b><small>Fundamental e médio</small></span></a>
+  <nav class="pages" aria-label="Páginas do site"><a class="btn" href="index.html">Vetores e GA</a><a class="btn" href="pre-calculo.html">Pré-Cálculo</a><a class="btn solid" href="matematica-basica.html" aria-current="page">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav>
+  <label for="q" class="navlabel" style="display:block">Buscar assunto</label>
+  <input id="q" class="search" type="search" placeholder="ex.: fração, raiz, função…" autocomplete="off">
+  <ul class="nav" id="nav"></ul>
+</aside>
+<main><div class="wrap">
+<section class="view" id="v-inicio" data-title="Início">
+  <div class="chap-head"><div class="eyebrow">Revisão de fundamentos</div><h1>Matemática do 1º ano do fundamental ao fim do médio</h1>
+  <p>44 unidades, cada uma com explicação, passo a passo de como fazer, exemplos resolvidos e exercícios com resolução. Os assuntos estão agrupados por etapa; a série exata de cada um varia entre escolas.</p></div>
+  <div class="how"><b>Por onde começar</b><p>Abra uma unidade que você acha fácil e tente os exercícios sem ler a explicação. Se errar, marque "Preciso estudar" e volte a ela. Frações, potências e equações são a base para Vetores e Geometria Analítica.</p></div>
+  <h2 style="font-size:20px">Fundamental · 1º ao 5º ano</h2><div class="cards"><a class="card" href="#numeros" data-card="numeros"><span class="n">Unidade 1</span><h3>Números e valor posicional</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#soma-sub" data-card="soma-sub"><span class="n">Unidade 2</span><h3>Adição e subtração</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#mult-div" data-card="mult-div"><span class="n">Unidade 3</span><h3>Multiplicação e divisão</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#expressoes" data-card="expressoes"><span class="n">Unidade 4</span><h3>Expressões numéricas</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#fracoes" data-card="fracoes"><span class="n">Unidade 5</span><h3>Frações: conceito e simplificação</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#fracoes-op" data-card="fracoes-op"><span class="n">Unidade 6</span><h3>Operações com frações</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#decimais" data-card="decimais"><span class="n">Unidade 7</span><h3>Números decimais</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#medidas" data-card="medidas"><span class="n">Unidade 8</span><h3>Unidades de medida</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#perimetro-area" data-card="perimetro-area"><span class="n">Unidade 9</span><h3>Perímetro e área</h3><p class="sit"></p><div class="bar"><i></i></div></a></div><h2 style="font-size:20px">Fundamental · 6º ao 9º ano</h2><div class="cards"><a class="card" href="#mmc-mdc" data-card="mmc-mdc"><span class="n">Unidade 10</span><h3>Divisibilidade, primos, MMC e MDC</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#inteiros" data-card="inteiros"><span class="n">Unidade 11</span><h3>Números inteiros (positivos e negativos)</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#potencias" data-card="potencias"><span class="n">Unidade 12</span><h3>Potenciação</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#raizes" data-card="raizes"><span class="n">Unidade 13</span><h3>Raiz quadrada e radiciação</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#proporcao" data-card="proporcao"><span class="n">Unidade 14</span><h3>Razão, proporção e regra de três</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#porcentagem" data-card="porcentagem"><span class="n">Unidade 15</span><h3>Porcentagem e juros simples</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#algebra" data-card="algebra"><span class="n">Unidade 16</span><h3>Expressões algébricas</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#eq1" data-card="eq1"><span class="n">Unidade 17</span><h3>Equações e inequações do 1º grau</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#sistemas" data-card="sistemas"><span class="n">Unidade 18</span><h3>Sistemas de equações do 1º grau</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#produtos-notaveis" data-card="produtos-notaveis"><span class="n">Unidade 19</span><h3>Produtos notáveis e fatoração</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#eq2" data-card="eq2"><span class="n">Unidade 20</span><h3>Equação do 2º grau</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#angulos" data-card="angulos"><span class="n">Unidade 21</span><h3>Ângulos, triângulos e semelhança</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#pitagoras" data-card="pitagoras"><span class="n">Unidade 22</span><h3>Teorema de Pitágoras</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#estatistica-fund" data-card="estatistica-fund"><span class="n">Unidade 23</span><h3>Média, mediana, moda e gráficos</h3><p class="sit"></p><div class="bar"><i></i></div></a></div><h2 style="font-size:20px">Ensino médio</h2><div class="cards"><a class="card" href="#conjuntos" data-card="conjuntos"><span class="n">Unidade 24</span><h3>Conjuntos e intervalos</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#funcoes" data-card="funcoes"><span class="n">Unidade 25</span><h3>Funções: conceito, domínio e gráfico</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#func-afim" data-card="func-afim"><span class="n">Unidade 26</span><h3>Função afim (1º grau)</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#func-quad" data-card="func-quad"><span class="n">Unidade 27</span><h3>Função quadrática</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#modular" data-card="modular"><span class="n">Unidade 28</span><h3>Módulo, função e equação modular</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#exponencial" data-card="exponencial"><span class="n">Unidade 29</span><h3>Função e equação exponencial</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#logaritmos" data-card="logaritmos"><span class="n">Unidade 30</span><h3>Logaritmos</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#pa-pg" data-card="pa-pg"><span class="n">Unidade 31</span><h3>Progressões aritmética e geométrica</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#financeira" data-card="financeira"><span class="n">Unidade 32</span><h3>Matemática financeira: juros compostos</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#trig-triangulo" data-card="trig-triangulo"><span class="n">Unidade 33</span><h3>Trigonometria no triângulo</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#ciclo" data-card="ciclo"><span class="n">Unidade 34</span><h3>Ciclo trigonométrico e funções trigonométricas</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#matrizes" data-card="matrizes"><span class="n">Unidade 35</span><h3>Matrizes e determinantes</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#sistemas-lineares" data-card="sistemas-lineares"><span class="n">Unidade 36</span><h3>Sistemas lineares: escalonamento</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#combinatoria" data-card="combinatoria"><span class="n">Unidade 37</span><h3>Análise combinatória</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#probabilidade" data-card="probabilidade"><span class="n">Unidade 38</span><h3>Probabilidade</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#estatistica-medio" data-card="estatistica-medio"><span class="n">Unidade 39</span><h3>Estatística: dispersão</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#geo-plana" data-card="geo-plana"><span class="n">Unidade 40</span><h3>Geometria plana: áreas e círculo</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#geo-espacial" data-card="geo-espacial"><span class="n">Unidade 41</span><h3>Geometria espacial: volumes</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#geo-analitica" data-card="geo-analitica"><span class="n">Unidade 42</span><h3>Geometria analítica no plano</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#complexos" data-card="complexos"><span class="n">Unidade 43</span><h3>Números complexos</h3><p class="sit"></p><div class="bar"><i></i></div></a><a class="card" href="#polinomios" data-card="polinomios"><span class="n">Unidade 44</span><h3>Polinômios</h3><p class="sit"></p><div class="bar"><i></i></div></a></div>
+</section>
+<section class="view" id="v-numeros" data-title="Números e valor posicional" data-g="1" data-n="1" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 1</div><h1>Números e valor posicional</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Nosso sistema é decimal: usa os algarismos de 0 a 9, e o valor de cada um depende da posição. Cada casa vale 10 vezes a casa à sua direita. No número 4.582, o 4 vale 4.000, o 5 vale 500, o 8 vale 80 e o 2 vale 2.</p>
+<div class="formula"><span class="lbl">Decomposição</span>\[4582=4\times1000+5\times100+8\times10+2\times1\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Separar em classes</strong><div>Da direita para a esquerda, forme grupos de 3 algarismos: unidades, milhares, milhões.</div></li><li><strong class="st">Comparar</strong><div>Tem mais algarismos o número maior. Com a mesma quantidade, compare da esquerda para a direita até achar o primeiro algarismo diferente.</div></li><li><strong class="st">Arredondar</strong><div>Olhe o algarismo à direita da casa desejada. De 0 a 4, mantenha a casa. De 5 a 9, some 1. Troque o que vem depois por zeros.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Arredondar 3.768 para a centena</p><ol class="steps"><li><strong class="st">Achar a casa das centenas</strong><div>É o algarismo 7.</div></li><li><strong class="st">Olhar o vizinho da direita</strong><div>É o 6, que é 5 ou mais. Então 7 vira 8.</div></li><li><strong class="st">Completar com zeros</strong><div>Resultado: 3.800.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é o valor do algarismo 6 em 26.095?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Contar as posições</strong><div>Da direita: 5 (unidades), 9 (dezenas), 0 (centenas), 6 (milhares).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">6.000</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Coloque em ordem crescente: 908, 1.020, 980, 899.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Contar algarismos</strong><div>1.020 tem 4 algarismos, então é o maior.</div></li><li><strong class="st">Comparar os de 3 algarismos</strong><div>Nas centenas, 8 vem antes de 9, então 899 é o menor. Entre 908 e 980, compare as dezenas: 0 vem antes de 8.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">899, 908, 980, 1.020</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn solid" href="#soma-sub">Adição e subtração →</a>
+</nav></section>
+<section class="view" id="v-soma-sub" data-title="Adição e subtração" data-g="1" data-n="2" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 2</div><h1>Adição e subtração</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Adicionar é juntar quantidades. Subtrair é tirar, ou achar a diferença. São operações inversas: se 8 + 5 = 13, então 13 − 5 = 8.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Alinhar</strong><div>Escreva unidade embaixo de unidade, dezena embaixo de dezena.</div></li><li><strong class="st">Começar pela direita</strong><div>Calcule coluna por coluna.</div></li><li><strong class="st">Reagrupar na soma</strong><div>Se a coluna der 10 ou mais, escreva a unidade e leve 1 para a coluna seguinte (o "vai um").</div></li><li><strong class="st">Reagrupar na subtração</strong><div>Se o de cima for menor, pegue 1 da casa à esquerda, que vale 10 na casa atual.</div></li><li><strong class="st">Conferir</strong><div>Na subtração, resultado + número retirado deve dar o número inicial.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Calcular 478 + 356</p><ol class="steps"><li><strong class="st">Unidades</strong><div>8 + 6 = 14. Escreve 4 e vai 1.</div></li><li><strong class="st">Dezenas</strong><div>7 + 5 + 1 = 13. Escreve 3 e vai 1.</div></li><li><strong class="st">Centenas</strong><div>4 + 3 + 1 = 8.</div></li><li><strong class="st">Resultado</strong><div>834.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Calcular 503 − 267</p><ol class="steps"><li><strong class="st">Unidades</strong><div>3 é menor que 7. As dezenas têm 0, então pegamos 1 centena: ficam 4 centenas e 10 dezenas. Pegamos 1 dezena: ficam 9 dezenas e 13 unidades. 13 − 7 = 6.</div></li><li><strong class="st">Dezenas</strong><div>9 − 6 = 3.</div></li><li><strong class="st">Centenas</strong><div>4 − 2 = 2.</div></li><li><strong class="st">Conferir</strong><div>236 + 267 = 503.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>1.289 + 745<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Colunas</strong><div>9+5=14 (vai 1). 8+4+1=13 (vai 1). 2+7+1=10 (vai 1). 1+1=2.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">2.034</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>1.000 − 384<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Truque</strong><div>Subtraia 1 dos dois números, o que não muda a diferença: 999 − 383.</div></li><li><strong class="st">Calcular</strong><div>Sem precisar reagrupar, 999 − 383 = 616.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">616</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#numeros">← Números e valor posicional</a>
+<a class="btn solid" href="#mult-div">Multiplicação e divisão →</a>
+</nav></section>
+<section class="view" id="v-mult-div" data-title="Multiplicação e divisão" data-g="1" data-n="3" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 3</div><h1>Multiplicação e divisão</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Multiplicar é somar parcelas iguais: 4 × 3 = 3 + 3 + 3 + 3. Dividir é repartir em partes iguais. São inversas. Não existe divisão por zero.</p>
+<div class="formula"><span class="lbl">Relação da divisão</span>\[\text{dividendo}=\text{divisor}\times\text{quociente}+\text{resto},\qquad 0\le\text{resto}\lt\text{divisor}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Tabuada</strong><div>Decore as tabuadas de 1 a 10. A ordem não muda o produto: 7 × 8 = 8 × 7.</div></li><li><strong class="st">Multiplicar por 2 algarismos</strong><div>Multiplique pela unidade, depois pela dezena (um número com zero no final) e some os dois resultados.</div></li><li><strong class="st">Dividir na chave</strong><div>Separe os primeiros algarismos que formem um número maior ou igual ao divisor. Veja quantas vezes o divisor cabe, multiplique, subtraia e baixe o próximo algarismo.</div></li><li><strong class="st">Conferir</strong><div>Use a relação da divisão.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Calcular 47 × 36</p><ol class="steps"><li><strong class="st">Pela unidade</strong><div>47 × 6 = 282.</div></li><li><strong class="st">Pela dezena</strong><div>47 × 30 = 1.410.</div></li><li><strong class="st">Somar</strong><div>282 + 1.410 = 1.692.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Calcular 938 ÷ 4</p><ol class="steps"><li><strong class="st">Centenas</strong><div>9 ÷ 4 = 2, e sobra 1.</div></li><li><strong class="st">Dezenas</strong><div>Baixa o 3, formando 13. 13 ÷ 4 = 3, e sobra 1.</div></li><li><strong class="st">Unidades</strong><div>Baixa o 8, formando 18. 18 ÷ 4 = 4, e sobra 2.</div></li><li><strong class="st">Conferir</strong><div>Quociente 234 e resto 2: 4 × 234 + 2 = 938.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>125 × 24<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Separar</strong><div>125 × 4 = 500 e 125 × 20 = 2.500.</div></li><li><strong class="st">Somar</strong><div>500 + 2.500 = 3.000.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">3.000</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>1.575 ÷ 15<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Primeira parte</strong><div>15 ÷ 15 = 1, resto 0.</div></li><li><strong class="st">Baixar o 7</strong><div>7 é menor que 15, então entra 0 no quociente.</div></li><li><strong class="st">Baixar o 5</strong><div>75 ÷ 15 = 5, resto 0.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">105</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#soma-sub">← Adição e subtração</a>
+<a class="btn solid" href="#expressoes">Expressões numéricas →</a>
+</nav></section>
+<section class="view" id="v-expressoes" data-title="Expressões numéricas" data-g="1" data-n="4" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 4</div><h1>Expressões numéricas</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Em uma expressão com várias operações, existe uma ordem obrigatória. Sem ela, cada pessoa chegaria a um resultado diferente.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Agrupamentos</strong><div>Resolva primeiro os parênteses ( ), depois os colchetes [ ] e depois as chaves { }.</div></li><li><strong class="st">Potências e raízes</strong><div>São as primeiras operações dentro de cada nível.</div></li><li><strong class="st">Multiplicação e divisão</strong><div>Da esquerda para a direita, na ordem em que aparecem.</div></li><li><strong class="st">Adição e subtração</strong><div>Por último, da esquerda para a direita.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>20 − 3 × [2 + (8 − 6) ÷ 2]</p><ol class="steps"><li><strong class="st">Parênteses</strong><div>8 − 6 = 2, ficando 20 − 3 × [2 + 2 ÷ 2].</div></li><li><strong class="st">Dentro do colchete</strong><div>Primeiro a divisão: 2 ÷ 2 = 1. Depois 2 + 1 = 3.</div></li><li><strong class="st">Multiplicação</strong><div>3 × 3 = 9.</div></li><li><strong class="st">Subtração</strong><div>20 − 9 = 11.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>5 + 6 × 4 − 18 ÷ 3<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar e dividir</strong><div>6 × 4 = 24 e 18 ÷ 3 = 6.</div></li><li><strong class="st">Somar e subtrair</strong><div>5 + 24 − 6 = 23.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">23</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>48 ÷ 6 × 2 + 3²<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Potência</strong><div>3² = 9.</div></li><li><strong class="st">Esquerda para a direita</strong><div>48 ÷ 6 = 8, depois 8 × 2 = 16.</div></li><li><strong class="st">Somar</strong><div>16 + 9 = 25.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">25</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#mult-div">← Multiplicação e divisão</a>
+<a class="btn solid" href="#fracoes">Frações: conceito e simplificação →</a>
+</nav></section>
+<section class="view" id="v-fracoes" data-title="Frações: conceito e simplificação" data-g="1" data-n="5" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 5</div><h1>Frações: conceito e simplificação</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>A fração \(\frac ab\) indica um todo dividido em \(b\) partes iguais (denominador, que nunca é zero), das quais tomamos \(a\) (numerador). Também significa \(a\div b\). Frações equivalentes representam a mesma quantidade: \(\frac12=\frac24=\frac36\). Fração própria é menor que 1, e imprópria é maior ou igual a 1.</p>
+<div class="formula"><span class="lbl">Equivalência</span>\[\frac ab=\frac{a\times k}{b\times k}=\frac{a\div k}{b\div k},\qquad k\ne0\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Simplificar</strong><div>Divida numerador e denominador pelo mesmo número até não haver mais divisor comum. Dividir pelo MDC faz isso de uma vez.</div></li><li><strong class="st">Imprópria para número misto</strong><div>Divida o numerador pelo denominador. O quociente é a parte inteira e o resto é o novo numerador.</div></li><li><strong class="st">Misto para imprópria</strong><div>Multiplique o inteiro pelo denominador e some o numerador.</div></li><li><strong class="st">Fração de uma quantidade</strong><div>Divida pelo denominador e multiplique pelo numerador.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Simplificar 36/48</p><ol class="steps"><li><strong class="st">Dividir por 2</strong><div>\(\frac{36}{48}=\frac{18}{24}\)</div></li><li><strong class="st">Dividir por 6</strong><div>\(\frac{18}{24}=\frac34\). Não há mais divisor comum.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Calcular 3/5 de 40</p><ol class="steps"><li><strong class="st">Uma parte</strong><div>40 ÷ 5 = 8.</div></li><li><strong class="st">Três partes</strong><div>8 × 3 = 24.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Transforme \(\frac{17}{5}\) em número misto.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dividir</strong><div>17 ÷ 5 = 3, com resto 2.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(3\frac25\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é maior: \(\frac35\) ou \(\frac58\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Mesmo denominador</strong><div>\(\frac35=\frac{24}{40}\) e \(\frac58=\frac{25}{40}\).</div></li><li><strong class="st">Comparar</strong><div>25 é maior que 24.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac58\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#expressoes">← Expressões numéricas</a>
+<a class="btn solid" href="#fracoes-op">Operações com frações →</a>
+</nav></section>
+<section class="view" id="v-fracoes-op" data-title="Operações com frações" data-g="1" data-n="6" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 6</div><h1>Operações com frações</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Somar e subtrair exige partes do mesmo tamanho, ou seja, denominadores iguais. Multiplicar e dividir não exige isso.</p>
+<div class="formula"><span class="lbl">As quatro operações</span>\[\frac ac\pm\frac bc=\frac{a\pm b}{c}\qquad\frac ab\times\frac cd=\frac{ac}{bd}\qquad\frac ab\div\frac cd=\frac ab\times\frac dc\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Somar ou subtrair</strong><div>Se os denominadores forem diferentes, calcule o MMC deles. Para cada fração, divida o MMC pelo denominador e multiplique o resultado pelo numerador. Some os numeradores e mantenha o MMC.</div></li><li><strong class="st">Multiplicar</strong><div>Numerador vezes numerador, denominador vezes denominador. Se puder, simplifique cruzado antes.</div></li><li><strong class="st">Dividir</strong><div>Mantenha a primeira e multiplique pelo inverso da segunda.</div></li><li><strong class="st">Finalizar</strong><div>Simplifique o resultado.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>2/3 + 1/4</p><ol class="steps"><li><strong class="st">MMC de 3 e 4</strong><div>É 12.</div></li><li><strong class="st">Converter</strong><div>12÷3=4 e 4×2=8, então \(\frac23=\frac8{12}\). 12÷4=3 e 3×1=3, então \(\frac14=\frac3{12}\).</div></li><li><strong class="st">Somar</strong><div>\(\frac8{12}+\frac3{12}=\frac{11}{12}\)</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>5/6 − 3/8</p><ol class="steps"><li><strong class="st">MMC de 6 e 8</strong><div>É 24.</div></li><li><strong class="st">Converter</strong><div>\(\frac56=\frac{20}{24}\) e \(\frac38=\frac9{24}\).</div></li><li><strong class="st">Subtrair</strong><div>\(\frac{20-9}{24}=\frac{11}{24}\)</div></li></ol></div>
+<div class="example"><b>Exemplo 3</b><p>(4/9) ÷ (2/3)</p><ol class="steps"><li><strong class="st">Inverter a segunda</strong><div>\(\frac49\times\frac32\)</div></li><li><strong class="st">Multiplicar</strong><div>\(\frac{12}{18}\)</div></li><li><strong class="st">Simplificar por 6</strong><div>\(\frac23\)</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(\frac12+\frac13+\frac16\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">MMC</strong><div>6.</div></li><li><strong class="st">Converter e somar</strong><div>\(\frac36+\frac26+\frac16=\frac66\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">1</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(\frac{7}{10}\times\frac{5}{14}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Simplificar cruzado</strong><div>7 com 14 (dividir por 7) e 5 com 10 (dividir por 5): \(\frac12\times\frac12\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac14\)</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>\(2\frac13-\frac56\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Misto para imprópria</strong><div>\(2\frac13=\frac73\).</div></li><li><strong class="st">MMC 6</strong><div>\(\frac{14}6-\frac56=\frac96\).</div></li><li><strong class="st">Simplificar por 3</strong><div>\(\frac32\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac32\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#fracoes">← Frações: conceito e simplificação</a>
+<a class="btn solid" href="#decimais">Números decimais →</a>
+</nav></section>
+<section class="view" id="v-decimais" data-title="Números decimais" data-g="1" data-n="7" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 7</div><h1>Números decimais</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>A vírgula separa a parte inteira da parte decimal: décimos, centésimos, milésimos. Zeros no final da parte decimal não mudam o valor: 0,5 = 0,50.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Somar e subtrair</strong><div>Alinhe vírgula com vírgula e complete com zeros.</div></li><li><strong class="st">Multiplicar</strong><div>Ignore as vírgulas, multiplique e depois conte o total de casas decimais dos dois fatores.</div></li><li><strong class="st">Dividir</strong><div>Multiplique dividendo e divisor por 10, 100... até o divisor ficar inteiro. Depois divida, colocando a vírgula no quociente ao baixar a primeira casa decimal.</div></li><li><strong class="st">Decimal para fração</strong><div>Escreva sem vírgula sobre 1 seguido de tantos zeros quantas forem as casas decimais.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>2,35 × 1,4</p><ol class="steps"><li><strong class="st">Sem vírgulas</strong><div>235 × 14 = 3.290.</div></li><li><strong class="st">Casas decimais</strong><div>2 + 1 = 3 casas: 3,290 = 3,29.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>7,5 ÷ 0,25</p><ol class="steps"><li><strong class="st">Eliminar vírgulas</strong><div>Multiplique os dois por 100: 750 ÷ 25.</div></li><li><strong class="st">Dividir</strong><div>30.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>12,4 + 3,75 − 0,9<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Somar</strong><div>12,40 + 3,75 = 16,15.</div></li><li><strong class="st">Subtrair</strong><div>16,15 − 0,90 = 15,25.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">15,25</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Escreva 0,375 como fração irredutível.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Montar</strong><div>\(\frac{375}{1000}\).</div></li><li><strong class="st">Simplificar por 125</strong><div>\(\frac38\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac38\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#fracoes-op">← Operações com frações</a>
+<a class="btn solid" href="#medidas">Unidades de medida →</a>
+</nav></section>
+<section class="view" id="v-medidas" data-title="Unidades de medida" data-g="1" data-n="8" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 8</div><h1>Unidades de medida</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Medir é comparar com uma unidade. As principais são metro (comprimento), grama (massa), litro (capacidade) e segundo (tempo).</p>
+<div class="formula"><span class="lbl">Relações importantes</span>\[1\,km=1000\,m\quad 1\,m=100\,cm\quad 1\,kg=1000\,g\quad 1\,L=1000\,mL\quad 1\,m^3=1000\,L\quad 1\,h=3600\,s\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Comprimento</strong><div>Na escada km, hm, dam, m, dm, cm, mm, cada degrau para baixo multiplica por 10, e cada degrau para cima divide por 10.</div></li><li><strong class="st">Área e volume</strong><div>Em área cada degrau vale 100. Em volume, vale 1.000.</div></li><li><strong class="st">Tempo</strong><div>Usa base 60: 1 h = 60 min e 1 min = 60 s.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Converter 2,5 h em horas e minutos</p><ol class="steps"><li><strong class="st">Parte inteira</strong><div>2 horas.</div></li><li><strong class="st">Parte decimal</strong><div>0,5 × 60 = 30 minutos. Resultado: 2 h 30 min.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Quantos centímetros há em 3,2 km?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Para metros</strong><div>3,2 × 1000 = 3.200 m.</div></li><li><strong class="st">Para centímetros</strong><div>3.200 × 100 = 320.000 cm.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">320.000 cm</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Converta 2 m² em cm².<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fator</strong><div>1 m² = 100 × 100 = 10.000 cm².</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">20.000 cm²</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#decimais">← Números decimais</a>
+<a class="btn solid" href="#perimetro-area">Perímetro e área →</a>
+</nav></section>
+<section class="view" id="v-perimetro-area" data-title="Perímetro e área" data-g="1" data-n="9" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 1º ao 5º ano · unidade 9</div><h1>Perímetro e área</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Perímetro é o comprimento do contorno de uma figura. Área é a medida da superfície, em unidades quadradas.</p>
+<div class="formula"><span class="lbl">Fórmulas básicas</span>\[A_{ret}=b\cdot h\quad A_{quad}=l^2\quad A_{tri}=\frac{b\cdot h}{2}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Conferir unidades</strong><div>Todas as medidas devem estar na mesma unidade.</div></li><li><strong class="st">Perímetro</strong><div>Some todos os lados.</div></li><li><strong class="st">Área</strong><div>Identifique a figura, a base e a altura (perpendicular à base) e aplique a fórmula. Figuras compostas podem ser divididas em partes.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Retângulo de 8 m por 5 m</p><ol class="steps"><li><strong class="st">Perímetro</strong><div>8 + 5 + 8 + 5 = 26 m.</div></li><li><strong class="st">Área</strong><div>8 × 5 = 40 m².</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Um triângulo tem base 10 cm e altura 7 cm. Qual é a área?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar</strong><div>\(\frac{10\cdot7}{2}=35\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">35 cm²</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Um quadrado tem perímetro 36 cm. Qual é a área?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Lado</strong><div>36 ÷ 4 = 9 cm.</div></li><li><strong class="st">Área</strong><div>9² = 81.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">81 cm²</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#medidas">← Unidades de medida</a>
+<a class="btn solid" href="#mmc-mdc">Divisibilidade, primos, MMC e MDC →</a>
+</nav></section>
+<section class="view" id="v-mmc-mdc" data-title="Divisibilidade, primos, MMC e MDC" data-g="2" data-n="10" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 10</div><h1>Divisibilidade, primos, MMC e MDC</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Um número primo tem exatamente dois divisores: 1 e ele mesmo (2, 3, 5, 7, 11, 13...). O MMC é o menor múltiplo positivo comum. O MDC é o maior divisor comum.</p>
+<div class="formula"><span class="lbl">Critérios de divisibilidade</span>\[\begin{array}{l}2:\text{ termina em número par}\qquad 3:\text{ soma dos algarismos é múltiplo de }3\\5:\text{ termina em 0 ou 5}\qquad 9:\text{ soma é múltiplo de }9\qquad 10:\text{ termina em 0}\end{array}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Fatorar</strong><div>Divida sucessivamente pelos primos 2, 3, 5, 7... até chegar a 1.</div></li><li><strong class="st">MMC</strong><div>Multiplique todos os fatores primos que aparecem, cada um com o maior expoente.</div></li><li><strong class="st">MDC</strong><div>Multiplique só os fatores comuns, cada um com o menor expoente.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>MMC e MDC de 24 e 90</p><ol class="steps"><li><strong class="st">Fatorar 24</strong><div>\(24=2^3\cdot3\)</div></li><li><strong class="st">Fatorar 90</strong><div>\(90=2\cdot3^2\cdot5\)</div></li><li><strong class="st">MMC</strong><div>\(2^3\cdot3^2\cdot5=360\)</div></li><li><strong class="st">MDC</strong><div>\(2\cdot3=6\)</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Ache o MMC de 12, 15 e 20.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatorar</strong><div>\(12=2^2\cdot3\), \(15=3\cdot5\), \(20=2^2\cdot5\).</div></li><li><strong class="st">Maiores expoentes</strong><div>\(2^2\cdot3\cdot5=60\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">60</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Duas fitas de 48 cm e 60 cm serão cortadas em pedaços iguais, do maior tamanho possível, sem sobras. Qual é o tamanho?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ideia</strong><div>Procuramos o MDC.</div></li><li><strong class="st">Fatorar</strong><div>\(48=2^4\cdot3\) e \(60=2^2\cdot3\cdot5\).</div></li><li><strong class="st">MDC</strong><div>\(2^2\cdot3=12\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">12 cm</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#perimetro-area">← Perímetro e área</a>
+<a class="btn solid" href="#inteiros">Números inteiros (positivos e negativos) →</a>
+</nav></section>
+<section class="view" id="v-inteiros" data-title="Números inteiros (positivos e negativos)" data-g="2" data-n="11" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 11</div><h1>Números inteiros (positivos e negativos)</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Os inteiros são ..., −3, −2, −1, 0, 1, 2, 3, ... Na reta numérica, quanto mais à direita, maior o número, então −2 é maior que −7. O módulo é a distância até o zero: |−5| = 5.</p>
+<div class="formula"><span class="lbl">Regra de sinais (multiplicação e divisão)</span>\[(+)(+)=+\quad(-)(-)=+\quad(+)(-)=-\quad(-)(+)=-\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Somar com sinais iguais</strong><div>Some os módulos e mantenha o sinal.</div></li><li><strong class="st">Somar com sinais diferentes</strong><div>Subtraia os módulos e use o sinal do número de maior módulo.</div></li><li><strong class="st">Subtrair</strong><div>Some o oposto: a − (−b) = a + b.</div></li><li><strong class="st">Multiplicar e dividir</strong><div>Opere os módulos e aplique a regra de sinais. Ela não vale para a soma.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>(−8) + 3 − (−10)</p><ol class="steps"><li><strong class="st">Trocar a subtração</strong><div>−8 + 3 + 10.</div></li><li><strong class="st">Primeira soma</strong><div>−8 + 3 = −5 (sinais diferentes).</div></li><li><strong class="st">Segunda soma</strong><div>−5 + 10 = 5.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>(−6) × (−4) ÷ (−3)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar</strong><div>(−6)(−4) = 24.</div></li><li><strong class="st">Dividir</strong><div>24 ÷ (−3) = −8.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">−8</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>A temperatura era −4 °C e subiu 11 graus. Qual é a nova temperatura?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Somar</strong><div>−4 + 11 = 7.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">7 °C</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#mmc-mdc">← Divisibilidade, primos, MMC e MDC</a>
+<a class="btn solid" href="#potencias">Potenciação →</a>
+</nav></section>
+<section class="view" id="v-potencias" data-title="Potenciação" data-g="2" data-n="12" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 12</div><h1>Potenciação</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Em \(a^n\), a base \(a\) é multiplicada por ela mesma \(n\) vezes. Atenção: \((-3)^2=9\), mas \(-3^2=-9\), porque no segundo caso o sinal fica fora da potência.</p>
+<div class="formula"><span class="lbl">Propriedades</span>\[a^m a^n=a^{m+n}\quad\frac{a^m}{a^n}=a^{m-n}\quad(a^m)^n=a^{mn}\quad(ab)^n=a^nb^n\quad a^0=1\quad a^{-n}=\frac1{a^n}\]</div>
+<p class="note">Vale para bases não nulas quando há divisão, expoente zero ou expoente negativo.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Mesma base</strong><div>No produto, some os expoentes. No quociente, subtraia.</div></li><li><strong class="st">Expoente negativo</strong><div>Inverta a base e troque o sinal do expoente.</div></li><li><strong class="st">Notação científica</strong><div>Escreva como número entre 1 e 10 vezes uma potência de 10.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Simplificar (2³ · 2⁵) ÷ 2⁶</p><ol class="steps"><li><strong class="st">Numerador</strong><div>\(2^{3+5}=2^8\)</div></li><li><strong class="st">Quociente</strong><div>\(2^{8-6}=2^2=4\)</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(\left(\frac23\right)^{-2}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Inverter</strong><div>\(\left(\frac32\right)^2\).</div></li><li><strong class="st">Elevar</strong><div>\(\frac94\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac94\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Escreva 0,00052 em notação científica.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Mover a vírgula</strong><div>4 casas para a direita, até 5,2.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(5{,}2\times10^{-4}\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#inteiros">← Números inteiros (positivos e negativos)</a>
+<a class="btn solid" href="#raizes">Raiz quadrada e radiciação →</a>
+</nav></section>
+<section class="view" id="v-raizes" data-title="Raiz quadrada e radiciação" data-g="2" data-n="13" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 13</div><h1>Raiz quadrada e radiciação</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>A raiz quadrada de um número \(a\ge0\) é o número não negativo que, elevado ao quadrado, dá \(a\). Exemplo: \(\sqrt{49}=7\), pois \(7^2=49\). Nos números reais não há raiz quadrada de número negativo.</p>
+<div class="formula"><span class="lbl">Propriedades (a e b não negativos)</span>\[\sqrt{ab}=\sqrt a\sqrt b\quad\sqrt{\tfrac ab}=\frac{\sqrt a}{\sqrt b}\ (b>0)\quad\sqrt[n]{a^m}=a^{m/n}\quad\sqrt{x^2}=|x|\]</div>
+<p class="note">Cuidado: em geral \(\sqrt{a+b}\ne\sqrt a+\sqrt b\). Ex.: \(\sqrt{9+16}=5\), e não 7.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Quadrados perfeitos</strong><div>Decore 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225.</div></li><li><strong class="st">Por fatoração</strong><div>Fatore em primos e forme pares. Cada par sai da raiz como um único fator. O que ficar sem par permanece dentro.</div></li><li><strong class="st">Aproximar raiz não exata</strong><div>Ache os quadrados vizinhos. Depois teste decimais e eleve ao quadrado para ver quem chega mais perto.</div></li><li><strong class="st">Método de aproximações sucessivas</strong><div>Com um palpite x, calcule (x + a ÷ x) ÷ 2. Repita com o novo valor.</div></li><li><strong class="st">Racionalizar</strong><div>Para tirar a raiz do denominador, multiplique numerador e denominador por ela.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Raiz de 576 por fatoração</p><ol class="steps"><li><strong class="st">Fatorar</strong><div>\(576=2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot3\cdot3\)</div></li><li><strong class="st">Formar pares</strong><div>São 3 pares de 2 e 1 par de 3.</div></li><li><strong class="st">Retirar</strong><div>\(2\cdot2\cdot2\cdot3=24\)</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Aproximar a raiz de 20</p><ol class="steps"><li><strong class="st">Localizar</strong><div>Como 16 é menor que 20, que é menor que 25, a raiz fica entre 4 e 5.</div></li><li><strong class="st">Testar</strong><div>\(4{,}4^2=19{,}36\) e \(4{,}5^2=20{,}25\).</div></li><li><strong class="st">Refinar com o método</strong><div>Palpite 4,5: \((4{,}5+20\div4{,}5)\div2\approx4{,}4722\).</div></li></ol></div>
+<div class="example"><b>Exemplo 3</b><p>Simplificar a raiz de 72</p><ol class="steps"><li><strong class="st">Fatorar</strong><div>\(72=36\cdot2\)</div></li><li><strong class="st">Separar</strong><div>\(\sqrt{36}\sqrt2=6\sqrt2\)</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(\sqrt{50}+\sqrt{18}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Simplificar cada uma</strong><div>\(5\sqrt2+3\sqrt2\).</div></li><li><strong class="st">Somar radicais iguais</strong><div>\(8\sqrt2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(8\sqrt2\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Racionalize \(\dfrac{6}{\sqrt3}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar</strong><div>\(\dfrac{6\sqrt3}{3}\).</div></li><li><strong class="st">Simplificar</strong><div>\(2\sqrt3\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(2\sqrt3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>\(\sqrt[3]{216}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatorar</strong><div>\(216=2^3\cdot3^3\).</div></li><li><strong class="st">Formar trios</strong><div>\(2\cdot3=6\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">6</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#potencias">← Potenciação</a>
+<a class="btn solid" href="#proporcao">Razão, proporção e regra de três →</a>
+</nav></section>
+<section class="view" id="v-proporcao" data-title="Razão, proporção e regra de três" data-g="2" data-n="14" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 14</div><h1>Razão, proporção e regra de três</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Razão é o quociente entre duas grandezas. Proporção é a igualdade de duas razões. Duas grandezas são diretamente proporcionais quando crescem no mesmo fator, e inversamente proporcionais quando uma dobra e a outra cai pela metade.</p>
+<div class="formula"><span class="lbl">Propriedade fundamental</span>\[\frac ab=\frac cd\iff a\cdot d=b\cdot c\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Montar a tabela</strong><div>Uma coluna para cada grandeza, com unidades iguais em cada coluna.</div></li><li><strong class="st">Classificar</strong><div>Pergunte: se uma aumenta, a outra aumenta (direta) ou diminui (inversa)?</div></li><li><strong class="st">Resolver</strong><div>Na direta, multiplique em cruz. Na inversa, inverta uma das razões antes.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Direta: 3 cadernos custam R$ 24. Quanto custam 7?</p><ol class="steps"><li><strong class="st">Proporção</strong><div>\(\frac3{7}=\frac{24}{x}\)</div></li><li><strong class="st">Cruzar</strong><div>\(3x=168\), então \(x=56\). São R$ 56.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Inversa: 4 pedreiros fazem um muro em 12 dias. E 6 pedreiros?</p><ol class="steps"><li><strong class="st">Classificar</strong><div>Mais pedreiros, menos dias: é inversa.</div></li><li><strong class="st">Inverter</strong><div>\(\frac46=\frac{x}{12}\)</div></li><li><strong class="st">Resolver</strong><div>\(6x=48\), então \(x=8\) dias.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Um carro percorre 240 km em 3 h. No mesmo ritmo, quanto percorre em 5 h?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Taxa</strong><div>240 ÷ 3 = 80 km/h.</div></li><li><strong class="st">Multiplicar</strong><div>80 × 5 = 400.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">400 km</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>A 60 km/h, uma viagem dura 4 h. A 80 km/h, quanto dura?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Distância constante</strong><div>60 × 4 = 240 km.</div></li><li><strong class="st">Dividir</strong><div>240 ÷ 80 = 3.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">3 h</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#raizes">← Raiz quadrada e radiciação</a>
+<a class="btn solid" href="#porcentagem">Porcentagem e juros simples →</a>
+</nav></section>
+<section class="view" id="v-porcentagem" data-title="Porcentagem e juros simples" data-g="2" data-n="15" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 15</div><h1>Porcentagem e juros simples</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Porcentagem é uma fração de denominador 100: 35% = 35/100 = 0,35.</p>
+<div class="formula"><span class="lbl">Fórmulas</span>\[\text{parte}=\frac{p}{100}\cdot\text{total}\qquad V_{novo}=V\left(1\pm\tfrac p{100}\right)\qquad J=C\cdot i\cdot t\qquad M=C+J\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Calcular p%</strong><div>Transforme em decimal e multiplique.</div></li><li><strong class="st">Descobrir a porcentagem</strong><div>Divida a parte pelo total e multiplique por 100.</div></li><li><strong class="st">Aumento e desconto</strong><div>Aumento de 15% é multiplicar por 1,15. Desconto de 15% é multiplicar por 0,85.</div></li><li><strong class="st">Juros simples</strong><div>A taxa (em decimal) e o tempo devem estar na mesma unidade.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Produto de R$ 180 com 15% de desconto</p><ol class="steps"><li><strong class="st">Fator</strong><div>1 − 0,15 = 0,85.</div></li><li><strong class="st">Multiplicar</strong><div>180 × 0,85 = 153. Paga-se R$ 153.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Juros de R$ 2.000 a 3% ao mês por 5 meses</p><ol class="steps"><li><strong class="st">Juros</strong><div>2000 × 0,03 × 5 = 300.</div></li><li><strong class="st">Montante</strong><div>R$ 2.300.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Em uma turma de 40 alunos, 26 foram aprovados. Qual é a porcentagem?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dividir</strong><div>26 ÷ 40 = 0,65.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">65%</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Um preço subiu 20% e depois caiu 20%. Qual foi a variação total?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatores</strong><div>1,2 × 0,8 = 0,96.</div></li><li><strong class="st">Interpretar</strong><div>Sobrou 96% do valor inicial.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">queda de 4%</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#proporcao">← Razão, proporção e regra de três</a>
+<a class="btn solid" href="#algebra">Expressões algébricas →</a>
+</nav></section>
+<section class="view" id="v-algebra" data-title="Expressões algébricas" data-g="2" data-n="16" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 16</div><h1>Expressões algébricas</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Letras (variáveis) representam números. Termos semelhantes têm exatamente a mesma parte literal, e só eles podem ser somados: 3x + 5x = 8x, mas 3x + 5x² não se juntam.</p>
+<div class="formula"><span class="lbl">Distributiva</span>\[a(b+c)=ab+ac\qquad(a+b)(c+d)=ac+ad+bc+bd\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Eliminar parênteses</strong><div>Se houver sinal de menos antes, troque o sinal de todos os termos de dentro.</div></li><li><strong class="st">Distribuir</strong><div>Multiplique o fator de fora por cada termo.</div></li><li><strong class="st">Reduzir</strong><div>Junte os termos semelhantes.</div></li><li><strong class="st">Valor numérico</strong><div>Troque a letra pelo número, usando parênteses.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Simplificar 3(2x − 1) − (x − 5)</p><ol class="steps"><li><strong class="st">Distribuir</strong><div>6x − 3 − x + 5.</div></li><li><strong class="st">Juntar</strong><div>5x + 2.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Calcule \(x^2-4x+1\) para \(x=-2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir</strong><div>\((-2)^2-4(-2)+1\).</div></li><li><strong class="st">Calcular</strong><div>\(4+8+1=13\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">13</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Desenvolva \((x+3)(x-5)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Distribuir</strong><div>\(x^2-5x+3x-15\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x^2-2x-15\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#porcentagem">← Porcentagem e juros simples</a>
+<a class="btn solid" href="#eq1">Equações e inequações do 1º grau →</a>
+</nav></section>
+<section class="view" id="v-eq1" data-title="Equações e inequações do 1º grau" data-g="2" data-n="17" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 17</div><h1>Equações e inequações do 1º grau</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Equação é uma igualdade com incógnita. Resolver é achar o valor que a torna verdadeira. A ideia é fazer a mesma operação nos dois lados até isolar a incógnita.</p>
+<div class="formula"><span class="lbl">Forma geral</span>\[ax+b=0\ (a\ne0)\ \Rightarrow\ x=-\frac ba\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Tirar denominadores</strong><div>Multiplique todos os termos pelo MMC.</div></li><li><strong class="st">Distribuir</strong><div>Elimine os parênteses.</div></li><li><strong class="st">Separar</strong><div>Termos com x de um lado, números do outro. Quem muda de lado recebe a operação inversa.</div></li><li><strong class="st">Isolar e conferir</strong><div>Divida pelo coeficiente e teste na equação original.</div></li><li><strong class="st">Inequação</strong><div>Os passos são os mesmos, mas ao multiplicar ou dividir por número negativo o sinal da desigualdade se inverte.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>x/2 + 3 = x/3 + 5</p><ol class="steps"><li><strong class="st">MMC 6</strong><div>3x + 18 = 2x + 30.</div></li><li><strong class="st">Separar</strong><div>3x − 2x = 30 − 18.</div></li><li><strong class="st">Resultado</strong><div>x = 12. Teste: 6 + 3 = 9 e 4 + 5 = 9.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Inequação −2x + 4 > 10</p><ol class="steps"><li><strong class="st">Passar o 4</strong><div>−2x > 6.</div></li><li><strong class="st">Dividir por −2 e inverter</strong><div>\(x\lt-3\).</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(5(x-2)=2x+8\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Distribuir</strong><div>\(5x-10=2x+8\).</div></li><li><strong class="st">Separar</strong><div>\(3x=18\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=6\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>O dobro de um número somado a 7 é igual a 31. Qual é o número?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Equacionar</strong><div>\(2x+7=31\).</div></li><li><strong class="st">Resolver</strong><div>\(2x=24\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">12</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#algebra">← Expressões algébricas</a>
+<a class="btn solid" href="#sistemas">Sistemas de equações do 1º grau →</a>
+</nav></section>
+<section class="view" id="v-sistemas" data-title="Sistemas de equações do 1º grau" data-g="2" data-n="18" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 18</div><h1>Sistemas de equações do 1º grau</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Um sistema reúne equações que devem valer ao mesmo tempo. Com duas incógnitas, a solução é um par (x, y), o ponto onde as duas retas se cruzam.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Substituição</strong><div>Isole uma incógnita em uma equação, substitua na outra, resolva e volte.</div></li><li><strong class="st">Adição</strong><div>Multiplique as equações para que uma incógnita fique com coeficientes opostos e some.</div></li><li><strong class="st">Classificar</strong><div>Se surgir algo impossível (0 = 5), não há solução. Se surgir 0 = 0, há infinitas.</div></li><li><strong class="st">Conferir</strong><div>Teste o par nas duas equações.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>x + y = 10 e 2x − y = 5</p><ol class="steps"><li><strong class="st">Somar</strong><div>3x = 15, então x = 5.</div></li><li><strong class="st">Voltar</strong><div>5 + y = 10, então y = 5.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Resolva \(3x+2y=16\) e \(x-y=2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Isolar</strong><div>\(x=y+2\).</div></li><li><strong class="st">Substituir</strong><div>\(3(y+2)+2y=16\Rightarrow5y=10\Rightarrow y=2\).</div></li><li><strong class="st">Voltar</strong><div>\(x=4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">(4, 2)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Há 20 animais entre galinhas e coelhos, com 56 pés. Quantos são os coelhos?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Montar</strong><div>\(g+c=20\) e \(2g+4c=56\).</div></li><li><strong class="st">Substituir</strong><div>\(2(20-c)+4c=56\Rightarrow40+2c=56\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">8 coelhos</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#eq1">← Equações e inequações do 1º grau</a>
+<a class="btn solid" href="#produtos-notaveis">Produtos notáveis e fatoração →</a>
+</nav></section>
+<section class="view" id="v-produtos-notaveis" data-title="Produtos notáveis e fatoração" data-g="2" data-n="19" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 19</div><h1>Produtos notáveis e fatoração</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>São multiplicações que aparecem tanto que vale a pena decorar. Fatorar é o caminho inverso: transformar uma soma em produto.</p>
+<div class="formula"><span class="lbl">Identidades</span>\[(a+b)^2=a^2+2ab+b^2\quad(a-b)^2=a^2-2ab+b^2\quad(a+b)(a-b)=a^2-b^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Fator comum</strong><div>Coloque em evidência o que se repete em todos os termos.</div></li><li><strong class="st">Agrupamento</strong><div>Evidencie em pares até surgir um fator comum.</div></li><li><strong class="st">Diferença de quadrados</strong><div>\(a^2-b^2=(a-b)(a+b)\).</div></li><li><strong class="st">Trinômio</strong><div>\(x^2+Sx+P\) com raízes por soma e produto: procure dois números cuja soma seja S e o produto P, e escreva (x + m)(x + n).</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Fatorar 6x² + 9x</p><ol class="steps"><li><strong class="st">Fator comum</strong><div>3x.</div></li><li><strong class="st">Resultado</strong><div>3x(2x + 3).</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Fatorar x² + 7x + 12</p><ol class="steps"><li><strong class="st">Procurar</strong><div>Soma 7 e produto 12: são 3 e 4.</div></li><li><strong class="st">Resultado</strong><div>(x + 3)(x + 4).</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Desenvolva \((2x-3)^2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar</strong><div>\((2x)^2-2\cdot2x\cdot3+3^2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(4x^2-12x+9\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Simplifique \(\dfrac{x^2-25}{x-5}\), com \(x\ne5\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatorar</strong><div>\(\dfrac{(x-5)(x+5)}{x-5}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x+5\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#sistemas">← Sistemas de equações do 1º grau</a>
+<a class="btn solid" href="#eq2">Equação do 2º grau →</a>
+</nav></section>
+<section class="view" id="v-eq2" data-title="Equação do 2º grau" data-g="2" data-n="20" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 20</div><h1>Equação do 2º grau</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Tem a forma \(ax^2+bx+c=0\), com \(a\ne0\). O discriminante \(\Delta\) mostra quantas raízes reais existem: duas se \(\Delta>0\), uma (dupla) se \(\Delta=0\) e nenhuma se \(\Delta\lt0\).</p>
+<div class="formula"><span class="lbl">Bhaskara, soma e produto</span>\[\Delta=b^2-4ac\qquad x=\frac{-b\pm\sqrt\Delta}{2a}\qquad x_1+x_2=-\frac ba\qquad x_1x_2=\frac ca\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Organizar</strong><div>Deixe um lado igual a zero.</div></li><li><strong class="st">Identificar</strong><div>Anote a, b e c com os sinais.</div></li><li><strong class="st">Calcular delta</strong><div>Use parênteses nos números negativos.</div></li><li><strong class="st">Aplicar Bhaskara</strong><div>Calcule uma raiz com + e outra com −.</div></li><li><strong class="st">Casos incompletos</strong><div>Se c = 0, coloque x em evidência. Se b = 0, isole x² e lembre das duas raízes ±.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>2x² − 4x − 6 = 0</p><ol class="steps"><li><strong class="st">Coeficientes</strong><div>a = 2, b = −4, c = −6.</div></li><li><strong class="st">Delta</strong><div>\((-4)^2-4\cdot2\cdot(-6)=16+48=64\)</div></li><li><strong class="st">Raízes</strong><div>\(x=\frac{4\pm8}{4}\), então x = 3 ou x = −1.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(x^2-5x+6=0\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Delta</strong><div>\(25-24=1\).</div></li><li><strong class="st">Raízes</strong><div>\(\frac{5\pm1}{2}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">2 e 3</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(3x^2-12x=0\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Evidência</strong><div>\(3x(x-4)=0\).</div></li><li><strong class="st">Produto nulo</strong><div>\(x=0\) ou \(x=4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">0 e 4</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#produtos-notaveis">← Produtos notáveis e fatoração</a>
+<a class="btn solid" href="#angulos">Ângulos, triângulos e semelhança →</a>
+</nav></section>
+<section class="view" id="v-angulos" data-title="Ângulos, triângulos e semelhança" data-g="2" data-n="21" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 21</div><h1>Ângulos, triângulos e semelhança</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Ângulo reto mede 90° e raso mede 180°. Complementares somam 90° e suplementares somam 180°. Figuras semelhantes têm ângulos iguais e lados proporcionais.</p>
+<div class="formula"><span class="lbl">Relações</span>\[\hat A+\hat B+\hat C=180^\circ\qquad S_{poligono}=(n-2)\cdot180^\circ\qquad\frac{a}{a'}=\frac{b}{b'}=\frac{c}{c'}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Triângulos</strong><div>Some os ângulos conhecidos e subtraia de 180°.</div></li><li><strong class="st">Semelhança</strong><div>Basta ter dois ângulos iguais. Relacione lados opostos a ângulos iguais.</div></li><li><strong class="st">Tales</strong><div>Retas paralelas cortadas por transversais formam segmentos proporcionais.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Sombra: um poste faz sombra de 6 m e uma vara de 1,5 m faz sombra de 1 m</p><ol class="steps"><li><strong class="st">Semelhança</strong><div>\(\frac{h}{1{,}5}=\frac61\)</div></li><li><strong class="st">Resolver</strong><div>h = 9 m.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Um triângulo tem ângulos de 48° e 67°. Qual é o terceiro?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular</strong><div>180 − 48 − 67 = 65.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">65°</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é a soma dos ângulos internos de um hexágono?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar</strong><div>(6 − 2) × 180 = 720.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">720°</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#eq2">← Equação do 2º grau</a>
+<a class="btn solid" href="#pitagoras">Teorema de Pitágoras →</a>
+</nav></section>
+<section class="view" id="v-pitagoras" data-title="Teorema de Pitágoras" data-g="2" data-n="22" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 22</div><h1>Teorema de Pitágoras</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Vale somente para triângulos retângulos. A hipotenusa é o lado oposto ao ângulo reto (o maior), e os outros dois são os catetos.</p>
+<div class="formula"><span class="lbl">Teorema</span>\[a^2=b^2+c^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Identificar</strong><div>Marque a hipotenusa.</div></li><li><strong class="st">Substituir</strong><div>Se procura a hipotenusa, some os quadrados. Se procura um cateto, subtraia.</div></li><li><strong class="st">Raiz</strong><div>Extraia a raiz positiva.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Catetos 6 e 8</p><ol class="steps"><li><strong class="st">Quadrados</strong><div>36 + 64 = 100.</div></li><li><strong class="st">Raiz</strong><div>a = 10.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>A hipotenusa mede 13 e um cateto mede 5. Qual é o outro?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Isolar</strong><div>\(c^2=169-25=144\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">12</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é a diagonal de um quadrado de lado 5?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Pitágoras</strong><div>\(d^2=25+25=50\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(5\sqrt2\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#angulos">← Ângulos, triângulos e semelhança</a>
+<a class="btn solid" href="#estatistica-fund">Média, mediana, moda e gráficos →</a>
+</nav></section>
+<section class="view" id="v-estatistica-fund" data-title="Média, mediana, moda e gráficos" data-g="2" data-n="23" hidden>
+<div class="chap-head"><div class="eyebrow">Fundamental · 6º ao 9º ano · unidade 23</div><h1>Média, mediana, moda e gráficos</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Medidas de tendência central resumem um conjunto de dados em um valor. Em gráficos, leia primeiro o título, os eixos e as unidades.</p>
+<div class="formula"><span class="lbl">Média aritmética e ponderada</span>\[\bar x=\frac{x_1+\dots+x_n}{n}\qquad\bar x_p=\frac{x_1p_1+\dots+x_np_n}{p_1+\dots+p_n}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Média</strong><div>Some tudo e divida pela quantidade.</div></li><li><strong class="st">Mediana</strong><div>Ordene. Com quantidade ímpar, é o do meio. Com par, é a média dos dois centrais.</div></li><li><strong class="st">Moda</strong><div>É o valor que mais se repete.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Dados 7, 4, 9, 7, 8</p><ol class="steps"><li><strong class="st">Média</strong><div>35 ÷ 5 = 7.</div></li><li><strong class="st">Mediana</strong><div>Ordenados 4, 7, 7, 8, 9: o do meio é 7.</div></li><li><strong class="st">Moda</strong><div>7.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Notas 6 (peso 2) e 9 (peso 3). Qual é a média ponderada?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular</strong><div>(6·2 + 9·3) ÷ 5 = 39 ÷ 5.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">7,8</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é a mediana de 3, 10, 5, 8?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ordenar</strong><div>3, 5, 8, 10.</div></li><li><strong class="st">Centrais</strong><div>(5 + 8) ÷ 2.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">6,5</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#pitagoras">← Teorema de Pitágoras</a>
+<a class="btn solid" href="#conjuntos">Conjuntos e intervalos →</a>
+</nav></section>
+<section class="view" id="v-conjuntos" data-title="Conjuntos e intervalos" data-g="3" data-n="24" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 24</div><h1>Conjuntos e intervalos</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Conjunto é uma coleção de elementos. Os conjuntos numéricos se encaixam: naturais, dentro dos inteiros, dentro dos racionais, dentro dos reais. Os reais também incluem os irracionais, como π e √2.</p>
+<div class="formula"><span class="lbl">Operações</span>\[A\cup B\ (\text{em A ou B})\quad A\cap B\ (\text{nos dois})\quad A-B\ (\text{em A e não em B})\quad n(A\cup B)=n(A)+n(B)-n(A\cap B)\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Diagrama</strong><div>Em problemas com contagem, preencha primeiro a interseção.</div></li><li><strong class="st">Intervalos</strong><div>Colchete fechado [2, 5] inclui os extremos. Aberto ]2, 5[ não inclui.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>A = {1,2,3,4} e B = {3,4,5}</p><ol class="steps"><li><strong class="st">União</strong><div>{1,2,3,4,5}.</div></li><li><strong class="st">Interseção</strong><div>{3,4}.</div></li><li><strong class="st">Diferença A − B</strong><div>{1,2}.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Em um grupo, 20 gostam de futebol, 15 de vôlei e 8 dos dois. Quantos gostam de pelo menos um?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula</strong><div>20 + 15 − 8.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">27</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Calcule \([1,6]\cap\,]4,9]\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Parte comum</strong><div>Começa depois de 4 e termina em 6.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(]4,6]\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#estatistica-fund">← Média, mediana, moda e gráficos</a>
+<a class="btn solid" href="#funcoes">Funções: conceito, domínio e gráfico →</a>
+</nav></section>
+<section class="view" id="v-funcoes" data-title="Funções: conceito, domínio e gráfico" data-g="3" data-n="25" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 25</div><h1>Funções: conceito, domínio e gráfico</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Uma função associa a cada elemento do domínio exatamente um elemento do contradomínio. O conjunto dos valores obtidos é a imagem. No gráfico, uma reta vertical não pode cortar a curva mais de uma vez.</p>
+<div class="formula"><span class="lbl">Notação</span>\[f:A\to B,\qquad y=f(x)\qquad(f\circ g)(x)=f(g(x))\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Calcular f(a)</strong><div>Troque todo x por a, entre parênteses.</div></li><li><strong class="st">Achar x dado y</strong><div>Iguale a lei ao valor e resolva.</div></li><li><strong class="st">Domínio</strong><div>Exclua o que zera denominador. Em raiz de índice par, o que está dentro deve ser maior ou igual a zero. Em logaritmo, o logaritmando deve ser positivo.</div></li><li><strong class="st">Composta</strong><div>Calcule primeiro a função de dentro.</div></li><li><strong class="st">Inversa</strong><div>Escreva y = f(x), troque x por y e isole y. Só existe se a função for bijetora.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>f(x) = 2x² − 3</p><ol class="steps"><li><strong class="st">f(−2)</strong><div>2·4 − 3 = 5.</div></li><li><strong class="st">Quando f(x) = 15?</strong><div>2x² = 18, então x = ±3.</div></li></ol></div>
+<div class="example"><b>Exemplo 2</b><p>Inversa de f(x) = 3x − 6</p><ol class="steps"><li><strong class="st">Trocar</strong><div>x = 3y − 6.</div></li><li><strong class="st">Isolar</strong><div>y = (x + 6)/3.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é o domínio de \(f(x)=\sqrt{2x-8}\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição</strong><div>\(2x-8\ge0\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x\ge4\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Dadas \(f(x)=x+1\) e \(g(x)=x^2\), calcule \(f(g(3))\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dentro</strong><div>\(g(3)=9\).</div></li><li><strong class="st">Fora</strong><div>\(f(9)=10\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">10</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#conjuntos">← Conjuntos e intervalos</a>
+<a class="btn solid" href="#func-afim">Função afim (1º grau) →</a>
+</nav></section>
+<section class="view" id="v-func-afim" data-title="Função afim (1º grau)" data-g="3" data-n="26" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 26</div><h1>Função afim (1º grau)</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Tem a forma \(f(x)=ax+b\) e seu gráfico é uma reta. O coeficiente \(a\) é a taxa de variação (crescente se \(a>0\), decrescente se \(a\lt0\)) e \(b\) é onde a reta corta o eixo y.</p>
+<div class="formula"><span class="lbl">Coeficiente angular e raiz</span>\[a=\frac{y_2-y_1}{x_2-x_1}\qquad\text{raiz: }x=-\frac ba\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Esboçar</strong><div>Marque (0, b) e a raiz, e trace a reta.</div></li><li><strong class="st">Achar a lei por dois pontos</strong><div>Calcule a, depois substitua um ponto para achar b.</div></li><li><strong class="st">Estudo do sinal</strong><div>Ache a raiz e veja se a função é crescente ou decrescente.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Reta por (1, 3) e (4, 12)</p><ol class="steps"><li><strong class="st">Taxa</strong><div>a = (12 − 3)/(4 − 1) = 3.</div></li><li><strong class="st">Achar b</strong><div>3 = 3·1 + b, então b = 0. Lei: f(x) = 3x.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Um táxi cobra R$ 5 mais R$ 3 por km. Quanto custam 12 km?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Lei</strong><div>\(f(x)=3x+5\).</div></li><li><strong class="st">Substituir</strong><div>\(36+5=41\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">R$ 41</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Para quais x a função \(f(x)=-2x+8\) é positiva?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Resolver</strong><div>\(-2x+8>0\Rightarrow-2x>-8\).</div></li><li><strong class="st">Inverter</strong><div>\(x\lt4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x\lt4\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#funcoes">← Funções: conceito, domínio e gráfico</a>
+<a class="btn solid" href="#func-quad">Função quadrática →</a>
+</nav></section>
+<section class="view" id="v-func-quad" data-title="Função quadrática" data-g="3" data-n="27" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 27</div><h1>Função quadrática</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Tem a forma \(f(x)=ax^2+bx+c\), com \(a\ne0\). O gráfico é uma parábola: concavidade para cima se \(a>0\) (tem mínimo) e para baixo se \(a\lt0\) (tem máximo).</p>
+<div class="formula"><span class="lbl">Vértice</span>\[x_v=-\frac{b}{2a}\qquad y_v=-\frac{\Delta}{4a}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Raízes</strong><div>Resolva f(x) = 0.</div></li><li><strong class="st">Vértice</strong><div>Calcule x do vértice e substitua na função.</div></li><li><strong class="st">Intercepto</strong><div>Em x = 0, y = c.</div></li><li><strong class="st">Esboço</strong><div>Marque raízes, vértice e c, respeitando a concavidade.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>f(x) = x² − 6x + 5</p><ol class="steps"><li><strong class="st">Raízes</strong><div>1 e 5.</div></li><li><strong class="st">x do vértice</strong><div>6/2 = 3.</div></li><li><strong class="st">y do vértice</strong><div>f(3) = 9 − 18 + 5 = −4. É o mínimo.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>A altura de uma bola é \(h(t)=-5t^2+20t\). Qual é a altura máxima?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Instante</strong><div>\(t_v=-20/(-10)=2\).</div></li><li><strong class="st">Substituir</strong><div>\(h(2)=-20+40=20\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">20 m</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é a imagem de \(f(x)=x^2+2x+3\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vértice</strong><div>\(x_v=-1\), \(f(-1)=2\).</div></li><li><strong class="st">Concavidade</strong><div>Para cima, então 2 é o mínimo.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\([2,+\infty[\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#func-afim">← Função afim (1º grau)</a>
+<a class="btn solid" href="#modular">Módulo, função e equação modular →</a>
+</nav></section>
+<section class="view" id="v-modular" data-title="Módulo, função e equação modular" data-g="3" data-n="28" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 28</div><h1>Módulo, função e equação modular</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>O módulo \(|x|\) é a distância de x até zero, por isso nunca é negativo. O gráfico de f(x) = |x| tem forma de V.</p>
+<div class="formula"><span class="lbl">Definição e regras (k positivo)</span>\[|x|=\begin{cases}x,&x\ge0\\-x,&x\lt0\end{cases}\qquad|u|=k\iff u=\pm k\qquad|u|\lt k\iff-k\lt u\lt k\qquad|u|>k\iff u\lt-k\text{ ou }u>k\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Isolar o módulo</strong><div>Deixe-o sozinho de um lado.</div></li><li><strong class="st">Verificar o sinal</strong><div>Se o outro lado for negativo, a equação não tem solução.</div></li><li><strong class="st">Separar casos</strong><div>Aplique a regra correspondente e resolva.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>|2x − 1| = 7</p><ol class="steps"><li><strong class="st">Caso 1</strong><div>2x − 1 = 7, então x = 4.</div></li><li><strong class="st">Caso 2</strong><div>2x − 1 = −7, então x = −3.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(|x-3|\lt5\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Regra</strong><div>\(-5\lt x-3\lt5\).</div></li><li><strong class="st">Somar 3</strong><div>\(-2\lt x\lt8\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(-2\lt x\lt8\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(|x+4|=-2\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Analisar</strong><div>Módulo nunca é negativo.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">sem solução</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#func-quad">← Função quadrática</a>
+<a class="btn solid" href="#exponencial">Função e equação exponencial →</a>
+</nav></section>
+<section class="view" id="v-exponencial" data-title="Função e equação exponencial" data-g="3" data-n="29" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 29</div><h1>Função e equação exponencial</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Na função \(f(x)=a^x\), com \(a>0\) e \(a\ne1\), a variável está no expoente. É crescente se \(a>1\) e decrescente se \(0\lt a\lt1\). Seus valores são sempre positivos.</p>
+<div class="formula"><span class="lbl">Igualdade de potências</span>\[a^{x}=a^{y}\iff x=y\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Mesma base</strong><div>Escreva os dois lados como potências da mesma base.</div></li><li><strong class="st">Igualar expoentes</strong><div>Resolva a equação que surgir.</div></li><li><strong class="st">Substituição</strong><div>Se aparecer a mesma potência várias vezes, chame-a de y.</div></li><li><strong class="st">Inequação</strong><div>Com base maior que 1, o sinal se mantém. Com base entre 0 e 1, inverte.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>4^(x+1) = 32</p><ol class="steps"><li><strong class="st">Base 2</strong><div>\(2^{2x+2}=2^5\)</div></li><li><strong class="st">Expoentes</strong><div>2x + 2 = 5, então x = 3/2.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(9^x=\frac1{27}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Base 3</strong><div>\(3^{2x}=3^{-3}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=-\frac32\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(4^x-6\cdot2^x+8=0\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir</strong><div>\(y=2^x\): \(y^2-6y+8=0\), então \(y=2\) ou \(y=4\).</div></li><li><strong class="st">Voltar</strong><div>\(2^x=2\) ou \(2^x=4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">1 e 2</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#modular">← Módulo, função e equação modular</a>
+<a class="btn solid" href="#logaritmos">Logaritmos →</a>
+</nav></section>
+<section class="view" id="v-logaritmos" data-title="Logaritmos" data-g="3" data-n="30" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 30</div><h1>Logaritmos</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>O logaritmo é o expoente: \(\log_a b=x\) significa \(a^x=b\). Exige \(b>0\), \(a>0\) e \(a\ne1\). Quando a base não aparece, ela é 10.</p>
+<div class="formula"><span class="lbl">Propriedades</span>\[\log_a(xy)=\log_a x+\log_a y\quad\log_a\frac xy=\log_a x-\log_a y\quad\log_a x^n=n\log_a x\quad\log_a b=\frac{\log_c b}{\log_c a}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Pela definição</strong><div>Transforme em exponencial.</div></li><li><strong class="st">Usar propriedades</strong><div>Quebre o número em fatores cujos logaritmos você conhece.</div></li><li><strong class="st">Equações</strong><div>Escreva a condição de existência e descarte as soluções que não a cumprirem.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>log de 72 com log 2 = 0,30 e log 3 = 0,48</p><ol class="steps"><li><strong class="st">Fatorar</strong><div>72 = 2³·3².</div></li><li><strong class="st">Propriedades</strong><div>3·0,30 + 2·0,48 = 1,86.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>\(\log_2 64\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Definição</strong><div>\(2^x=64=2^6\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">6</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(\log_2 x+\log_2(x-2)=3\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição</strong><div>\(x>2\).</div></li><li><strong class="st">Juntar</strong><div>\(\log_2[x(x-2)]=3\Rightarrow x^2-2x-8=0\).</div></li><li><strong class="st">Raízes</strong><div>4 e −2. Só 4 cumpre a condição.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">4</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#exponencial">← Função e equação exponencial</a>
+<a class="btn solid" href="#pa-pg">Progressões aritmética e geométrica →</a>
+</nav></section>
+<section class="view" id="v-pa-pg" data-title="Progressões aritmética e geométrica" data-g="3" data-n="31" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 31</div><h1>Progressões aritmética e geométrica</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Na PA, cada termo é o anterior somado a uma razão r. Na PG, é o anterior multiplicado por uma razão q.</p>
+<div class="formula"><span class="lbl">Termo geral e somas</span>\[a_n=a_1+(n-1)r\quad S_n=\frac{(a_1+a_n)n}{2}\qquad a_n=a_1q^{n-1}\quad S_n=\frac{a_1(q^n-1)}{q-1}\ (q\ne1)\quad S_\infty=\frac{a_1}{1-q}\ (|q|\lt1)\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Identificar</strong><div>Diferença constante indica PA. Quociente constante indica PG.</div></li><li><strong class="st">Anotar</strong><div>Escreva o primeiro termo, a razão e n.</div></li><li><strong class="st">Aplicar</strong><div>Para a soma da PA, ache antes o último termo.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Soma dos 20 primeiros termos de 3, 7, 11...</p><ol class="steps"><li><strong class="st">Razão</strong><div>4.</div></li><li><strong class="st">Último</strong><div>3 + 19·4 = 79.</div></li><li><strong class="st">Soma</strong><div>(3 + 79)·20/2 = 820.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é o 6º termo da PG 2, 6, 18...?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar</strong><div>\(2\cdot3^5=486\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">486</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Calcule \(1+\frac12+\frac14+\dots\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">PG infinita</strong><div>\(\frac{1}{1-\frac12}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">2</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#logaritmos">← Logaritmos</a>
+<a class="btn solid" href="#financeira">Matemática financeira: juros compostos →</a>
+</nav></section>
+<section class="view" id="v-financeira" data-title="Matemática financeira: juros compostos" data-g="3" data-n="32" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 32</div><h1>Matemática financeira: juros compostos</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Nos juros compostos, os juros de cada período passam a render também. O montante cresce de forma exponencial.</p>
+<div class="formula"><span class="lbl">Montante</span>\[M=C(1+i)^t\qquad J=M-C\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Padronizar</strong><div>Taxa em decimal, na mesma unidade do tempo.</div></li><li><strong class="st">Calcular o fator</strong><div>Eleve (1 + i) ao número de períodos.</div></li><li><strong class="st">Achar o tempo</strong><div>Use logaritmo.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>R$ 1.000 a 10% ao mês por 3 meses</p><ol class="steps"><li><strong class="st">Fator</strong><div>1,1³ = 1,331.</div></li><li><strong class="st">Montante</strong><div>R$ 1.331. Os juros são R$ 331.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>R$ 5.000 a 2% ao mês por 2 meses. Qual é o montante?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular</strong><div>\(5000\cdot1{,}0404\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">R$ 5.202</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Em quanto tempo um capital dobra a 8% ao ano? Use \(\log2=0{,}3010\) e \(\log1{,}08=0{,}0334\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Equação</strong><div>\(1{,}08^t=2\).</div></li><li><strong class="st">Logaritmo</strong><div>\(t=0{,}3010/0{,}0334\approx9{,}01\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">cerca de 9 anos</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#pa-pg">← Progressões aritmética e geométrica</a>
+<a class="btn solid" href="#trig-triangulo">Trigonometria no triângulo →</a>
+</nav></section>
+<section class="view" id="v-trig-triangulo" data-title="Trigonometria no triângulo" data-g="3" data-n="33" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 33</div><h1>Trigonometria no triângulo</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>No triângulo retângulo, seno, cosseno e tangente são razões entre lados. Para um triângulo qualquer, usam-se a lei dos senos e a dos cossenos.</p>
+<div class="formula"><span class="lbl">Razões, leis e ângulos notáveis</span>\[\operatorname{sen}\theta=\frac{co}{hip}\quad\cos\theta=\frac{ca}{hip}\quad\tan\theta=\frac{co}{ca}\qquad\frac a{\operatorname{sen}A}=\frac b{\operatorname{sen}B}=\frac c{\operatorname{sen}C}\qquad a^2=b^2+c^2-2bc\cos A\]</div>
+<div class="tbl"><table><tr><th>Ângulo</th><th>30°</th><th>45°</th><th>60°</th></tr><tr><td>sen</td><td>1/2</td><td>√2/2</td><td>√3/2</td></tr><tr><td>cos</td><td>√3/2</td><td>√2/2</td><td>1/2</td></tr><tr><td>tan</td><td>√3/3</td><td>1</td><td>√3</td></tr></table></div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Nomear os lados</strong><div>Em relação ao ângulo escolhido, identifique cateto oposto, adjacente e hipotenusa.</div></li><li><strong class="st">Escolher a razão</strong><div>Use a que liga o lado conhecido ao procurado.</div></li><li><strong class="st">Triângulo qualquer</strong><div>Com dois lados e o ângulo entre eles, use cossenos. Com um lado e seu ângulo oposto, use senos.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Escada de 10 m a 60° do chão: que altura alcança?</p><ol class="steps"><li><strong class="st">Razão</strong><div>sen 60° = h/10.</div></li><li><strong class="st">Calcular</strong><div>h = 5√3 ≈ 8,66 m.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>A 20 m de um prédio, o topo é visto sob 45°. Qual é a altura (desconsidere a altura do observador)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Tangente</strong><div>\(\tan45^\circ=h/20=1\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">20 m</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Os lados 5 e 8 formam 60°. Qual é o terceiro lado?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Cossenos</strong><div>\(a^2=25+64-2\cdot5\cdot8\cdot\tfrac12=49\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">7</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#financeira">← Matemática financeira: juros compostos</a>
+<a class="btn solid" href="#ciclo">Ciclo trigonométrico e funções trigonométricas →</a>
+</nav></section>
+<section class="view" id="v-ciclo" data-title="Ciclo trigonométrico e funções trigonométricas" data-g="3" data-n="34" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 34</div><h1>Ciclo trigonométrico e funções trigonométricas</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>No círculo de raio 1, o ponto do ângulo θ tem coordenadas (cos θ, sen θ). Uma volta mede 360°, ou 2π radianos. Seno e cosseno variam de −1 a 1 e têm período 2π. A tangente tem período π.</p>
+<div class="formula"><span class="lbl">Relações</span>\[180^\circ=\pi\text{ rad}\qquad\operatorname{sen}^2\theta+\cos^2\theta=1\qquad\tan\theta=\frac{\operatorname{sen}\theta}{\cos\theta}\ (\cos\theta\ne0)\]</div>
+<p class="note">Sinais por quadrante: no 1º todos positivos, no 2º só o seno, no 3º só a tangente, no 4º só o cosseno.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Converter</strong><div>De graus para radianos, multiplique por π/180.</div></li><li><strong class="st">Redução ao 1º quadrante</strong><div>Ache o ângulo de referência (180−θ, θ−180 ou 360−θ), calcule e coloque o sinal do quadrante.</div></li><li><strong class="st">Equações</strong><div>Ache as soluções em uma volta e some 2kπ para a solução geral.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Calcular sen 210°</p><ol class="steps"><li><strong class="st">Quadrante</strong><div>3º, onde o seno é negativo.</div></li><li><strong class="st">Referência</strong><div>210 − 180 = 30. Então sen 210° = −1/2.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Converta 135° para radianos.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar</strong><div>\(135\pi/180\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac{3\pi}{4}\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Resolva \(\cos x=\frac12\) para \(0\le x\lt2\pi\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Referência</strong><div>\(\pi/3\).</div></li><li><strong class="st">Quadrantes positivos</strong><div>1º e 4º.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac\pi3\) e \(\frac{5\pi}3\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#trig-triangulo">← Trigonometria no triângulo</a>
+<a class="btn solid" href="#matrizes">Matrizes e determinantes →</a>
+</nav></section>
+<section class="view" id="v-matrizes" data-title="Matrizes e determinantes" data-g="3" data-n="35" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 35</div><h1>Matrizes e determinantes</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Matriz é uma tabela de números com m linhas e n colunas. O produto AB só existe se o número de colunas de A for igual ao de linhas de B. Em geral, AB é diferente de BA.</p>
+<div class="formula"><span class="lbl">Produto e determinante</span>\[c_{ij}=\sum_k a_{ik}b_{kj}\qquad\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Somar</strong><div>Some elementos de mesma posição (matrizes de mesma ordem).</div></li><li><strong class="st">Multiplicar</strong><div>Combine linha da primeira com coluna da segunda: multiplique par a par e some.</div></li><li><strong class="st">Determinante 3×3 (Sarrus)</strong><div>Repita as duas primeiras colunas, some os produtos das diagonais principais e subtraia os das secundárias.</div></li><li><strong class="st">Inversa</strong><div>Existe só se o determinante for diferente de zero. No caso 2×2: troque a com d, mude o sinal de b e c e divida pelo determinante.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Produto de [[1,2],[3,4]] por [[5,6],[7,8]]</p><ol class="steps"><li><strong class="st">Linha 1</strong><div>1·5+2·7 = 19 e 1·6+2·8 = 22.</div></li><li><strong class="st">Linha 2</strong><div>3·5+4·7 = 43 e 3·6+4·8 = 50.</div></li><li><strong class="st">Resultado</strong><div>[[19,22],[43,50]].</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Calcule o determinante de \(\begin{pmatrix}3&5\\2&4\end{pmatrix}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar</strong><div>\(12-10\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">2</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Calcule \(\det\begin{pmatrix}1&2&3\\0&4&5\\0&0&6\end{pmatrix}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Triangular</strong><div>Basta multiplicar a diagonal: \(1\cdot4\cdot6\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">24</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#ciclo">← Ciclo trigonométrico e funções trigonométricas</a>
+<a class="btn solid" href="#sistemas-lineares">Sistemas lineares: escalonamento →</a>
+</nav></section>
+<section class="view" id="v-sistemas-lineares" data-title="Sistemas lineares: escalonamento" data-g="3" data-n="36" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 36</div><h1>Sistemas lineares: escalonamento</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Para três ou mais incógnitas, o escalonamento é o método mais geral: zeram-se coeficientes até que o sistema possa ser resolvido de baixo para cima.</p>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Operações permitidas</strong><div>Trocar equações de lugar, multiplicar uma por número não nulo e somar a uma o múltiplo de outra.</div></li><li><strong class="st">Zerar</strong><div>Elimine x da 2ª e da 3ª equação usando a 1ª. Depois elimine y da 3ª usando a 2ª.</div></li><li><strong class="st">Substituir de volta</strong><div>Resolva a última e vá subindo.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>x+y+z=6, 2x−y+z=3, x+2y−z=2</p><ol class="steps"><li><strong class="st">Eliminar x</strong><div>L2 − 2·L1: −3y − z = −9. L3 − L1: y − 2z = −4.</div></li><li><strong class="st">Eliminar y</strong><div>3·L3 + L2: −7z = −21, então z = 3.</div></li><li><strong class="st">Voltar</strong><div>y = −4 + 6 = 2 e x = 6 − 2 − 3 = 1.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Resolva \(x+y=5\), \(y+z=7\), \(x+z=6\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Somar tudo</strong><div>\(2(x+y+z)=18\), então a soma é 9.</div></li><li><strong class="st">Subtrair cada equação</strong><div>z = 4, x = 2, y = 3.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">(2, 3, 4)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Resolva \(x+2y=8\), \(y+z=5\), \(z=2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Última equação</strong><div>\(z=2\), pois o sistema já está escalonado.</div></li><li><strong class="st">Segunda</strong><div>\(y+2=5\), então \(y=3\).</div></li><li><strong class="st">Primeira</strong><div>\(x+6=8\), então \(x=2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">(2, 3, 2)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#matrizes">← Matrizes e determinantes</a>
+<a class="btn solid" href="#combinatoria">Análise combinatória →</a>
+</nav></section>
+<section class="view" id="v-combinatoria" data-title="Análise combinatória" data-g="3" data-n="37" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 37</div><h1>Análise combinatória</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Estuda como contar possibilidades sem listar todas. A pergunta decisiva é: a ordem importa?</p>
+<div class="formula"><span class="lbl">Fórmulas</span>\[n!=n(n-1)\cdots1\quad P_n=n!\quad A_{n,p}=\frac{n!}{(n-p)!}\quad C_{n,p}=\frac{n!}{p!(n-p)!}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Princípio multiplicativo</strong><div>Se há m modos para a 1ª etapa e n para a 2ª, há m·n no total.</div></li><li><strong class="st">Ordem importa</strong><div>Arranjo. Se usar todos os elementos, permutação.</div></li><li><strong class="st">Ordem não importa</strong><div>Combinação.</div></li><li><strong class="st">Letras repetidas</strong><div>Divida n! pelo fatorial de cada repetição.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Escolher 3 entre 8 pessoas para uma comissão</p><ol class="steps"><li><strong class="st">Ordem</strong><div>Não importa.</div></li><li><strong class="st">Calcular</strong><div>(8·7·6)/(3·2·1) = 56.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Quantos anagramas tem a palavra BANANA?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Contagem</strong><div>6 letras, com A três vezes e N duas.</div></li><li><strong class="st">Calcular</strong><div>\(\frac{6!}{3!\,2!}=\frac{720}{12}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">60</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>De quantos modos 10 atletas podem ocupar ouro, prata e bronze?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ordem importa</strong><div>\(10\cdot9\cdot8\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">720</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#sistemas-lineares">← Sistemas lineares: escalonamento</a>
+<a class="btn solid" href="#probabilidade">Probabilidade →</a>
+</nav></section>
+<section class="view" id="v-probabilidade" data-title="Probabilidade" data-g="3" data-n="38" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 38</div><h1>Probabilidade</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Mede a chance de um evento ocorrer, de 0 (impossível) a 1 (certo). A fórmula básica supõe resultados igualmente prováveis.</p>
+<div class="formula"><span class="lbl">Fórmulas</span>\[P(A)=\frac{\text{favoráveis}}{\text{possíveis}}\quad P(\bar A)=1-P(A)\quad P(A\cup B)=P(A)+P(B)-P(A\cap B)\quad P(A|B)=\frac{P(A\cap B)}{P(B)}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Espaço amostral</strong><div>Conte todos os resultados possíveis.</div></li><li><strong class="st">Favoráveis</strong><div>Conte os que atendem à condição.</div></li><li><strong class="st">"E" e "ou"</strong><div>Para "e" em eventos independentes, multiplique. Para "ou", some e retire a interseção.</div></li><li><strong class="st">"Pelo menos um"</strong><div>Calcule 1 menos a chance de nenhum.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Duas moedas: pelo menos uma cara</p><ol class="steps"><li><strong class="st">Complemento</strong><div>Nenhuma cara: 1/4.</div></li><li><strong class="st">Resultado</strong><div>1 − 1/4 = 3/4.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é a chance de a soma de dois dados ser 7?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Favoráveis</strong><div>(1,6),(2,5),(3,4),(4,3),(5,2),(6,1): 6 de 36.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac16\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Uma urna tem 3 bolas azuis e 2 vermelhas. Tiram-se duas sem reposição. Qual é a chance de ambas serem azuis?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar</strong><div>\(\frac35\cdot\frac24\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\frac3{10}\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#combinatoria">← Análise combinatória</a>
+<a class="btn solid" href="#estatistica-medio">Estatística: dispersão →</a>
+</nav></section>
+<section class="view" id="v-estatistica-medio" data-title="Estatística: dispersão" data-g="3" data-n="39" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 39</div><h1>Estatística: dispersão</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Medidas de dispersão mostram quanto os dados se afastam da média. Dois grupos com a mesma média podem ser bem diferentes.</p>
+<div class="formula"><span class="lbl">Variância e desvio padrão (populacionais)</span>\[\sigma^2=\frac{\sum(x_i-\bar x)^2}{n}\qquad\sigma=\sqrt{\sigma^2}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Média</strong><div>Calcule primeiro.</div></li><li><strong class="st">Desvios</strong><div>Subtraia a média de cada valor e eleve ao quadrado.</div></li><li><strong class="st">Variância</strong><div>Tire a média desses quadrados.</div></li><li><strong class="st">Desvio padrão</strong><div>Extraia a raiz.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Dados 2, 4, 6, 8</p><ol class="steps"><li><strong class="st">Média</strong><div>5.</div></li><li><strong class="st">Quadrados dos desvios</strong><div>9, 1, 1, 9.</div></li><li><strong class="st">Resultado</strong><div>Variância 5 e desvio √5 ≈ 2,24.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Calcule a variância de 7, 7, 7.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Desvios</strong><div>Todos são zero.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">0</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Calcule o desvio padrão de 1, 5.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Média</strong><div>3.</div></li><li><strong class="st">Variância</strong><div>(4 + 4)/2 = 4.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">2</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#probabilidade">← Probabilidade</a>
+<a class="btn solid" href="#geo-plana">Geometria plana: áreas e círculo →</a>
+</nav></section>
+<section class="view" id="v-geo-plana" data-title="Geometria plana: áreas e círculo" data-g="3" data-n="40" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 40</div><h1>Geometria plana: áreas e círculo</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Reúne as áreas das principais figuras. O π vale aproximadamente 3,14.</p>
+<div class="formula"><span class="lbl">Fórmulas</span>\[A_{trap}=\frac{(B+b)h}{2}\quad A_{los}=\frac{Dd}{2}\quad C=2\pi r\quad A_{circ}=\pi r^2\quad A_{eq}=\frac{l^2\sqrt3}{4}\quad A_{setor}=\frac{\theta}{360^\circ}\pi r^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Desenhar</strong><div>Marque todas as medidas.</div></li><li><strong class="st">Decompor</strong><div>Divida figuras complexas em partes conhecidas, somando ou subtraindo áreas.</div></li><li><strong class="st">Escala</strong><div>Se os lados são multiplicados por k, a área é multiplicada por k².</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Trapézio de bases 10 e 6 e altura 4</p><ol class="steps"><li><strong class="st">Somar bases</strong><div>16.</div></li><li><strong class="st">Área</strong><div>16·4/2 = 32.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é a área de um círculo de diâmetro 10? Use π ≈ 3,14.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Raio</strong><div>5.</div></li><li><strong class="st">Área</strong><div>\(3{,}14\cdot25\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">78,5</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Um quadrado de lado 4 tem um círculo inscrito. Qual é a área fora do círculo e dentro do quadrado?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Subtrair</strong><div>\(16-\pi\cdot2^2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(16-4\pi\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#estatistica-medio">← Estatística: dispersão</a>
+<a class="btn solid" href="#geo-espacial">Geometria espacial: volumes →</a>
+</nav></section>
+<section class="view" id="v-geo-espacial" data-title="Geometria espacial: volumes" data-g="3" data-n="41" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 41</div><h1>Geometria espacial: volumes</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Sólidos têm área de superfície e volume. Prismas e cilindros têm duas bases iguais. Pirâmides e cones terminam em um vértice e têm um terço do volume do prisma ou cilindro correspondente.</p>
+<div class="formula"><span class="lbl">Volumes e áreas</span>\[V_{prisma}=A_bh\quad V_{cil}=\pi r^2h\quad V_{pir}=\frac{A_bh}3\quad V_{cone}=\frac{\pi r^2h}3\quad V_{esf}=\frac43\pi r^3\quad A_{esf}=4\pi r^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Identificar o sólido</strong><div>Veja a forma da base.</div></li><li><strong class="st">Área da base</strong><div>Calcule com as fórmulas de geometria plana.</div></li><li><strong class="st">Aplicar</strong><div>Use a altura perpendicular, não a geratriz. No cone, g² = r² + h².</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Cilindro de raio 3 e altura 10</p><ol class="steps"><li><strong class="st">Base</strong><div>9π.</div></li><li><strong class="st">Volume</strong><div>90π.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Uma caixa de 50 cm × 40 cm × 30 cm comporta quantos litros?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Volume</strong><div>60.000 cm³.</div></li><li><strong class="st">Converter</strong><div>1 L = 1.000 cm³.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">60 L</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Qual é o volume de um cone de raio 3 e geratriz 5?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Altura</strong><div>\(h=\sqrt{25-9}=4\).</div></li><li><strong class="st">Volume</strong><div>\(\pi\cdot9\cdot4/3\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(12\pi\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#geo-plana">← Geometria plana: áreas e círculo</a>
+<a class="btn solid" href="#geo-analitica">Geometria analítica no plano →</a>
+</nav></section>
+<section class="view" id="v-geo-analitica" data-title="Geometria analítica no plano" data-g="3" data-n="42" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 42</div><h1>Geometria analítica no plano</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Representa pontos por coordenadas para estudar figuras com álgebra. É a base para a geometria analítica do livro de Winterle.</p>
+<div class="formula"><span class="lbl">Fórmulas</span>\[d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\quad M=\left(\tfrac{x_1+x_2}2,\tfrac{y_1+y_2}2\right)\quad y-y_0=m(x-x_0)\quad(x-a)^2+(y-b)^2=r^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Reta</strong><div>Calcule o coeficiente angular m e use um ponto.</div></li><li><strong class="st">Posições</strong><div>Retas paralelas têm o mesmo m. Perpendiculares (não verticais) têm produto dos m igual a −1.</div></li><li><strong class="st">Circunferência</strong><div>Complete quadrados para achar centro e raio.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Reta por (2, 1) com m = 3</p><ol class="steps"><li><strong class="st">Fórmula</strong><div>y − 1 = 3(x − 2).</div></li><li><strong class="st">Resultado</strong><div>y = 3x − 5.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é a distância entre (1, 2) e (4, 6)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular</strong><div>\(\sqrt{9+16}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">5</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Ache centro e raio de \(x^2+y^2-4x+6y-3=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Completar</strong><div>\((x-2)^2+(y+3)^2=3+4+9=16\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">centro (2, −3) e raio 4</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#geo-espacial">← Geometria espacial: volumes</a>
+<a class="btn solid" href="#complexos">Números complexos →</a>
+</nav></section>
+<section class="view" id="v-complexos" data-title="Números complexos" data-g="3" data-n="43" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 43</div><h1>Números complexos</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Ampliam os reais com a unidade imaginária i, em que i² = −1. Um complexo tem a forma z = a + bi: parte real a e parte imaginária b.</p>
+<div class="formula"><span class="lbl">Operações</span>\[\bar z=a-bi\qquad|z|=\sqrt{a^2+b^2}\qquad z\bar z=|z|^2\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Somar</strong><div>Junte parte real com real e imaginária com imaginária.</div></li><li><strong class="st">Multiplicar</strong><div>Use a distributiva e troque i² por −1.</div></li><li><strong class="st">Dividir</strong><div>Multiplique numerador e denominador pelo conjugado do denominador.</div></li><li><strong class="st">Potências de i</strong><div>Repetem de 4 em 4: 1, i, −1, −i. Use o resto da divisão por 4.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>(2 + 3i)(1 − i)</p><ol class="steps"><li><strong class="st">Distribuir</strong><div>2 − 2i + 3i − 3i².</div></li><li><strong class="st">Trocar i²</strong><div>5 + i.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Resolva \(x^2+9=0\) nos complexos.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Isolar</strong><div>\(x^2=-9\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\pm3i\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>\(\dfrac{2}{1+i}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Conjugado</strong><div>\(\dfrac{2(1-i)}{2}\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(1-i\)</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#geo-analitica">← Geometria analítica no plano</a>
+<a class="btn solid" href="#polinomios">Polinômios →</a>
+</nav></section>
+<section class="view" id="v-polinomios" data-title="Polinômios" data-g="3" data-n="44" hidden>
+<div class="chap-head"><div class="eyebrow">Ensino médio · unidade 44</div><h1>Polinômios</h1><div class="marks-slot"></div></div>
+<div class="topic"><h2>Entenda</h2>
+<p>Um polinômio é uma soma de termos com potências inteiras não negativas de x. O grau é o maior expoente com coeficiente não nulo. Uma raiz é um valor que zera o polinômio.</p>
+<div class="formula"><span class="lbl">Teoremas</span>\[P(x)\div(x-a)\ \text{tem resto}\ P(a)\qquad P(a)=0\iff(x-a)\ \text{é fator}\]</div>
+</div><div class="topic"><h2>Como fazer</h2><div class="how"><b>Passo a passo</b><ol class="steps"><li><strong class="st">Resto rápido</strong><div>Calcule P(a).</div></li><li><strong class="st">Briot-Ruffini</strong><div>Baixe o primeiro coeficiente, multiplique por a, some ao próximo e repita. O último número é o resto.</div></li><li><strong class="st">Raízes</strong><div>Ache uma raiz testando divisores do termo independente (quando o coeficiente líder é 1), divida e resolva o que sobrar.</div></li></ol></div></div>
+<div class="topic"><h2>Exemplos resolvidos</h2>
+<div class="example"><b>Exemplo 1</b><p>Raízes de x³ − 6x² + 11x − 6</p><ol class="steps"><li><strong class="st">Testar 1</strong><div>1 − 6 + 11 − 6 = 0.</div></li><li><strong class="st">Ruffini</strong><div>Coeficientes 1, −6, 11, −6 com a = 1 geram 1, −5, 6 e resto 0.</div></li><li><strong class="st">Resolver</strong><div>x² − 5x + 6 = 0 dá 2 e 3.</div></li></ol></div>
+</div><section class="acts"><h2>Exercícios</h2><p>Resolva no papel antes de abrir a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Qual é o resto de \(x^3+2x-5\) dividido por \(x-2\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular P(2)</strong><div>\(8+4-5\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">7</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Para que k o número 3 é raiz de \(x^2-kx+6\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir</strong><div>\(9-3k+6=0\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">5</span></div></div></details>
+</section><nav class="btnrow" aria-label="Navegação entre unidades">
+<a class="btn" href="#complexos">← Números complexos</a>
+</nav></section>
+</div></main></div>
+<script>
+(function(){
+  const views=[...document.querySelectorAll('.view')], unidades=views.filter(v=>v.dataset.n);
+  const nav=document.getElementById('nav'), mnav=document.getElementById('mnav'), G={"1": "Fundamental · 1º ao 5º ano", "2": "Fundamental · 6º ao 9º ano", "3": "Ensino médio"};
+  let grupo='';
+  function addNav(key,label,n){
+    const li=document.createElement('li');
+    li.innerHTML='<a class="long" href="#'+key+'" data-key="'+key+'"><span class="n">'+n+'</span><span>'+label+'</span><span class="p" data-p="'+key+'"></span></a>';
+    nav.appendChild(li);
+    const o=document.createElement('option');o.value=key;o.textContent=(n?n+'. ':'')+label;mnav.appendChild(o);
+  }
+  addNav('inicio','Início','');
+  unidades.forEach(v=>{
+    if(v.dataset.g!==grupo){grupo=v.dataset.g;const l=document.createElement('li');l.className='navlabel';l.textContent=G[grupo];nav.appendChild(l);}
+    addNav(v.id.slice(2),v.dataset.title,v.dataset.n);
+    v.querySelector('.marks-slot').appendChild(Estudo.controles('mb-'+v.id.slice(2)));
+  });
+  function pintar(){
+    const t=Estudo.ler().topicos;
+    unidades.forEach(v=>{
+      const k=v.id.slice(2), s=t['mb-'+k]||{};
+      const p=nav.querySelector('[data-p="'+k+'"]');p.textContent=s.feito?'✓':(s.preciso?'!':'');p.classList.toggle('full',!!s.feito);
+      const c=document.querySelector('[data-card="'+k+'"]');
+      c.querySelector('.sit').textContent=s.feito?'Estudado':(s.preciso?'Preciso estudar':'Ainda não estudado');
+      c.querySelector('.bar i').style.width=s.feito?'100%':'0';
+    });
+  }
+  document.addEventListener('estudo',pintar);pintar();
+  function route(){
+    let k=location.hash.slice(1)||'inicio';
+    if(!document.getElementById('v-'+k))k='inicio';
+    views.forEach(v=>v.hidden=v.id!=='v-'+k);
+    nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.key===k));
+    mnav.value=k;
+    const v=document.getElementById('v-'+k);
+    document.title=(k==='inicio'?'':v.dataset.title+' · ')+'Matemática básica';
+    Estudo.setContexto(k==='inicio'?null:'mb:'+k, k==='inicio'?null:{url:'matematica-basica.html#'+k,titulo:v.dataset.title});
+    window.scrollTo(0,0);
+  }
+  mnav.addEventListener('change',()=>{location.hash=mnav.value;});
+  window.addEventListener('hashchange',route);route();
+  const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const textos=new Map(unidades.map(v=>[v,norm(v.textContent)]));
+  const q=document.getElementById('q');
+  q.addEventListener('input',()=>{
+    const s=norm(q.value.trim()), curto=s.length<3;
+    const achou=new Set(unidades.filter(v=>curto||textos.get(v).includes(s)).map(v=>v.id.slice(2)));
+    nav.querySelectorAll('a[data-key]').forEach(a=>a.parentElement.hidden=a.dataset.key!=='inicio'&&!achou.has(a.dataset.key));
+    nav.querySelectorAll('.navlabel').forEach(l=>l.hidden=!curto);
+  });
+})();
+</script>
+</body>
+</html>

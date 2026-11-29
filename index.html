@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+<title>Caderno de Vetores e GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script src="progresso.js"></script>
+
+
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},
+ startup:{ready(){MathJax.startup.defaultReady();}}};
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
+
+</head>
+<body>
+<div class="mobilenav"><nav class="pages" aria-label="Páginas do site"><a class="btn solid" href="index.html" aria-current="page">Vetores e GA</a><a class="btn" href="pre-calculo.html">Pré-Cálculo</a><a class="btn" href="matematica-basica.html">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav><label for="mnav" class="navlabel" style="display:block;margin:0 0 4px">Ir para</label><select id="mnav"></select></div>
+
+<div class="shell">
+<aside class="side" aria-label="Índice">
+  <a class="brand" href="#inicio">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 29 L27 7" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M19 6 L28 6 L28 15" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 29 L29 29" stroke="var(--accent)" stroke-width="2" fill="none"/><path d="M5 29 L5 5" stroke="var(--accent)" stroke-width="2" fill="none"/></svg>
+    <span><b>Caderno de Vetores e GA</b><small>Winterle · 2ª ed.</small></span>
+  </a>
+  <nav class="pages" aria-label="Páginas do site"><a class="btn solid" href="index.html" aria-current="page">Vetores e GA</a><a class="btn" href="pre-calculo.html">Pré-Cálculo</a><a class="btn" href="matematica-basica.html">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav>
+  <label for="q" class="navlabel" style="display:block">Buscar assunto</label>
+  <input id="q" class="search" type="search" placeholder="ex.: projeção, elipse…" autocomplete="off">
+  <ul class="nav" id="nav"></ul>
+</aside>
+
+<main><div class="wrap">
+
+<!-- ============ INÍCIO ============ -->
+<section class="view" id="v-inicio" data-title="Início">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Guia de estudo · Vetores e Geometria Analítica</div>
+      <h1>Do vetor à superfície quádrica, um capítulo por vez</h1>
+      <p>Este caderno segue a ordem do livro de Paulo Winterle. Cada capítulo traz os conceitos explicados, as fórmulas em destaque, exemplos resolvidos e atividades com resolução escondida. Marque cada tópico como estudado para acompanhar seu progresso.</p>
+    </div>
+    <svg viewBox="0 0 320 240" role="img" aria-label="Regra do paralelogramo: u mais v">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--vec)"/></marker>
+        <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker>
+        <pattern id="gp" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 L0 0 0 20" fill="none" stroke="var(--line)" stroke-width="1"/></pattern>
+      </defs>
+      <rect x="0" y="0" width="320" height="240" fill="url(#gp)" rx="12"/>
+      <path d="M200 200 L280 70" stroke="var(--muted)" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/>
+      <path d="M120 70 L280 70" stroke="var(--muted)" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/>
+      <path d="M40 200 L198 200" stroke="var(--accent)" stroke-width="3" fill="none" marker-end="url(#ah2)"/>
+      <path d="M40 200 L119 72" stroke="var(--accent)" stroke-width="3" fill="none" marker-end="url(#ah2)"/>
+      <path d="M40 200 L277 72" stroke="var(--vec)" stroke-width="3.5" fill="none" marker-end="url(#ah)"/>
+      <text x="115" y="222" fill="var(--accent)" font-family="Sora,sans-serif" font-size="18" font-style="italic">u</text>
+      <text x="56" y="128" fill="var(--accent)" font-family="Sora,sans-serif" font-size="18" font-style="italic">v</text>
+      <text x="168" y="118" fill="var(--vec)" font-family="Sora,sans-serif" font-size="18" font-style="italic">u + v</text>
+    </svg>
+  </div>
+  <div class="how"><b>Precisa reforçar a base?</b><p>Revise frações, raízes, equações, funções e outros assuntos do ensino fundamental e médio, e acompanhe o que você já estudou.</p>
+    <div class="btnrow" style="margin-top:10px"><a class="btn solid" href="matematica-basica.html">Revisar matemática básica</a><a class="btn" href="pre-calculo.html">Estudar Pré-Cálculo</a><a class="btn" href="progresso.html">Ver meu progresso</a></div></div>
+  <div class="cards" id="cards"></div>
+  <h2 style="font-size:20px">Como estudar com este caderno</h2>
+  <div class="tips">
+    <div class="tip"><h3>Leia, depois calcule</h3><p>Estude o conceito e a fórmula de cada tópico, refaça o exemplo sem olhar e só então abra a resolução.</p></div>
+    <div class="tip"><h3>Pule exercícios na 1ª volta</h3><p>O autor sugere resolver os problemas propostos de dois em dois ou de três em três até o fim e depois voltar aos que ficaram.</p></div>
+    <div class="tip"><h3>Desenhe sempre</h3><p>Vetores, retas e cônicas têm interpretação geométrica. Um esboço rápido evita a maioria dos erros de sinal.</p></div>
+    <div class="tip"><h3>Confira na calculadora</h3><p>Use a aba Calculadora para verificar produtos, ângulos, áreas, volumes e distâncias das suas respostas.</p></div>
+  </div>
+</section>
+
+<!-- ============ CAPÍTULO 1 ============ -->
+<section class="view" id="v-cap-1" data-title="Vetores" data-n="1" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 1 · p. 1–46 do livro</div>
+    <h1>Vetores</h1>
+    <p>O vetor é estudado de duas maneiras que se completam: o tratamento geométrico (setas, para visualizar) e o tratamento algébrico (coordenadas, para calcular).</p>
+    <div class="toc"></div>
+  </div>
+
+  <div class="part">Tratamento geométrico</div>
+
+  <article class="topic" id="t-1-1" data-t="1.1">
+    <header><span class="tnum">1.1</span><h2>Noção intuitiva: grandezas escalares e vetoriais</h2></header>
+    <p><b>Grandezas escalares</b> ficam definidas por um número real e uma unidade: comprimento, área, massa, temperatura. <b>Grandezas vetoriais</b> precisam de três informações: <b>módulo</b> (intensidade), <b>direção</b> e <b>sentido</b>. Força, velocidade e aceleração são exemplos.</p>
+    <p>A <b>direção</b> é dada por uma reta e por todas as paralelas a ela. Cada direção admite <b>dois sentidos</b>. Só faz sentido comparar sentidos (iguais ou contrários) quando a direção é a mesma.</p>
+    <p>Um <b>vetor</b> é representado por um segmento orientado (uma seta). Segmentos orientados com mesmo módulo, direção e sentido são <b>equipolentes</b> e representam o mesmo vetor. O vetor determinado pelo segmento de origem \(A\) e extremidade \(B\) é \(\vec{AB}\), também indicado por \(B-A\).</p>
+    <div class="formula"><span class="lbl">Notação</span>\[ \vec{v}=\vec{AB}=B-A,\qquad |\vec{v}| = \text{módulo (comprimento)} \]</div>
+  </article>
+
+  <article class="topic" id="t-1-2" data-t="1.2">
+    <header><span class="tnum">1.2</span><h2>Casos particulares de vetores</h2></header>
+    <ul>
+      <li><b>Paralelos</b> (\(\vec u \parallel \vec v\)): têm a mesma direção.</li>
+      <li><b>Iguais</b> (\(\vec u=\vec v\)): mesmo módulo, direção e sentido.</li>
+      <li><b>Nulo</b> (\(\vec 0\)): módulo zero, sem direção e sentido definidos; é paralelo a qualquer vetor.</li>
+      <li><b>Oposto</b> de \(\vec v\): \(-\vec v\), mesmo módulo e direção, sentido contrário. \(\vec{BA}=-\vec{AB}\).</li>
+      <li><b>Unitário</b>: \(|\vec v|=1\). O <b>versor</b> de \(\vec v\) é o unitário de mesmo sentido.</li>
+      <li><b>Ortogonais</b> (\(\vec u\perp\vec v\)): representantes formam ângulo reto. O vetor nulo é ortogonal a todo vetor.</li>
+      <li><b>Coplanares</b>: têm representantes num mesmo plano. Dois vetores são sempre coplanares; três podem não ser.</li>
+    </ul>
+    <div class="formula"><span class="lbl">Versor</span>\[ \vec u_{\text{versor}}=\frac{\vec v}{|\vec v|},\qquad \vec v\neq\vec 0 \]</div>
+  </article>
+
+  <article class="topic" id="t-1-3" data-t="1.3">
+    <header><span class="tnum">1.3</span><h2>Operações geométricas com vetores</h2></header>
+    <p><b>Adição.</b> Pela regra do triângulo, coloca-se a origem de \(\vec v\) na extremidade de \(\vec u\); a soma vai da origem de \(\vec u\) à extremidade de \(\vec v\). Pela regra do paralelogramo, com origens comuns, a soma é a diagonal que parte dessa origem. A outra diagonal dá a diferença \(\vec u-\vec v=\vec u+(-\vec v)\).</p>
+    <p><b>Multiplicação por número real.</b> \(\alpha\vec v\) tem módulo \(|\alpha||\vec v|\), mesma direção de \(\vec v\), mesmo sentido se \(\alpha>0\) e sentido contrário se \(\alpha<0\). Se \(\alpha=0\) ou \(\vec v=\vec 0\), o resultado é \(\vec 0\).</p>
+    <div class="formula"><span class="lbl">Propriedades</span>\[ \begin{aligned} &\vec u+\vec v=\vec v+\vec u &&(\vec u+\vec v)+\vec w=\vec u+(\vec v+\vec w)\\ &\vec u+\vec 0=\vec u &&\vec u+(-\vec u)=\vec 0\\ &\alpha(\beta\vec v)=(\alpha\beta)\vec v &&(\alpha+\beta)\vec v=\alpha\vec v+\beta\vec v\\ &\alpha(\vec u+\vec v)=\alpha\vec u+\alpha\vec v &&1\vec v=\vec v \end{aligned} \]</div>
+    <div class="formula"><span class="lbl">Paralelismo geométrico</span>\[ \vec u\parallel\vec v \iff \vec u=\alpha\vec v\ \text{ para algum } \alpha\in\mathbb R \quad(\vec v\neq\vec0)\]</div>
+    <div class="example"><b>Exemplo</b><p>No paralelogramo \(ABCD\), com \(\vec u=\vec{AB}\) e \(\vec v=\vec{AD}\), as diagonais são \(\vec{AC}=\vec u+\vec v\) e \(\vec{DB}=\vec u-\vec v\). Se \(M\) é o ponto médio de \(BC\), então \(\vec{AM}=\vec u+\tfrac12\vec v\).</p></div>
+  </article>
+
+  <article class="topic" id="t-1-4" data-t="1.4">
+    <header><span class="tnum">1.4</span><h2>Ângulo de dois vetores</h2></header>
+    <p>O ângulo \(\theta\) entre \(\vec u\) e \(\vec v\) não nulos é o ângulo formado por representantes com a mesma origem, sempre com \(0\le\theta\le\pi\).</p>
+    <ul>
+      <li>\(\theta=0\): mesmo sentido; \(\theta=\pi\): sentidos contrários (em ambos, paralelos).</li>
+      <li>\(\theta=\pi/2\): ortogonais.</li>
+      <li>Se o ângulo entre \(\vec u\) e \(\vec v\) é \(\theta\), o ângulo entre \(\vec u\) e \(-\vec v\) é \(\pi-\theta\).</li>
+    </ul>
+  </article>
+
+  <div class="part">Tratamento algébrico</div>
+
+  <article class="topic" id="t-1-5" data-t="1.5">
+    <header><span class="tnum">1.5</span><h2>Vetores no plano e no espaço</h2></header>
+    <p>Todo vetor do plano é <b>combinação linear</b> de dois vetores não paralelos (uma <b>base</b>). A base canônica é \(\{\vec i,\vec j\}\), com \(\vec i=(1,0)\) e \(\vec j=(0,1)\). No espaço, a base canônica é \(\{\vec i,\vec j,\vec k\}\). As coordenadas do vetor são os coeficientes dessa combinação, e o vetor é identificado com o ponto extremidade do representante com origem em \(O\).</p>
+    <div class="formula"><span class="lbl">Expressão analítica</span>\[ \vec v=x\vec i+y\vec j+z\vec k=(x,y,z) \]</div>
+    <p>Os três planos coordenados \(xOy,\ xOz,\ yOz\) dividem o espaço em oito <b>octantes</b>. Um ponto no eixo \(Ox\) tem a forma \((x,0,0)\); no plano \(xOy\), a forma \((x,y,0)\), e assim por diante.</p>
+  </article>
+
+  <article class="topic" id="t-1-6" data-t="1.6">
+    <header><span class="tnum">1.6</span><h2>Igualdade e operações em coordenadas</h2></header>
+    <p>Com \(\vec u=(x_1,y_1,z_1)\) e \(\vec v=(x_2,y_2,z_2)\), as operações são feitas coordenada a coordenada.</p>
+    <div class="formula"><span class="lbl">Igualdade, soma e produto por escalar</span>\[ \begin{gathered}\vec u=\vec v \iff x_1=x_2,\ y_1=y_2,\ z_1=z_2\\[2pt] \vec u+\vec v=(x_1+x_2,\ y_1+y_2,\ z_1+z_2)\qquad \alpha\vec u=(\alpha x_1,\ \alpha y_1,\ \alpha z_1)\end{gathered} \]</div>
+    <div class="example"><b>Exemplo</b><p>Para \(\vec u=(3,-1)\) e \(\vec v=(-2,4)\): \(2\vec u-\vec v=(6,-2)-(-2,4)=(8,-6)\).</p></div>
+  </article>
+
+  <article class="topic" id="t-1-7" data-t="1.7">
+    <header><span class="tnum">1.7</span><h2>Vetor definido por dois pontos e ponto médio</h2></header>
+    <p>O vetor \(\vec{AB}\) é obtido subtraindo as coordenadas da origem das coordenadas da extremidade. Ele é o mesmo vetor que tem origem em \(O\) e extremidade no ponto \(P=B-A\).</p>
+    <div class="formula"><span class="lbl">Vetor por dois pontos</span>\[ A(x_1,y_1,z_1),\ B(x_2,y_2,z_2):\qquad \vec{AB}=B-A=(x_2-x_1,\ y_2-y_1,\ z_2-z_1) \]</div>
+    <div class="formula"><span class="lbl">Ponto médio</span>\[ M=\left(\frac{x_1+x_2}{2},\ \frac{y_1+y_2}{2},\ \frac{z_1+z_2}{2}\right) \]</div>
+    <div class="example"><b>Exemplo</b><p>\(A(-1,2)\) e \(B(3,6)\): \(\vec{AB}=(4,4)\) e \(M=(1,4)\). Para achar \(D\) tal que \(ABCD\) seja paralelogramo com \(C(5,1)\), use \(\vec{AD}=\vec{BC}\): \(D=A+(C-B)=(-1,2)+(2,-5)=(1,-3)\).</p></div>
+  </article>
+
+  <article class="topic" id="t-1-8" data-t="1.8">
+    <header><span class="tnum">1.8</span><h2>Paralelismo de dois vetores</h2></header>
+    <p>Dois vetores são paralelos quando um é múltiplo do outro, isto é, quando suas coordenadas são proporcionais.</p>
+    <div class="formula"><span class="lbl">Condição de paralelismo</span>\[ \vec u\parallel\vec v\iff \frac{x_1}{x_2}=\frac{y_1}{y_2}=\frac{z_1}{z_2} \]</div>
+    <p class="note">Se uma coordenada de \(\vec v\) é zero, a correspondente de \(\vec u\) também deve ser zero. Três pontos \(A,B,C\) são <b>colineares</b> quando \(\vec{AB}\parallel\vec{AC}\).</p>
+  </article>
+
+  <article class="topic" id="t-1-9" data-t="1.9">
+    <header><span class="tnum">1.9</span><h2>Módulo de um vetor e distância entre pontos</h2></header>
+    <p>O módulo vem do teorema de Pitágoras aplicado às coordenadas. A distância entre dois pontos é o módulo do vetor que os une.</p>
+    <div class="formula"><span class="lbl">Módulo</span>\[ |\vec v|=\sqrt{x^2+y^2+z^2} \]</div>
+    <div class="formula"><span class="lbl">Distância entre A e B</span>\[ d(A,B)=|\vec{AB}|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2} \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec v=(2,1,-2)\): \(|\vec v|=\sqrt{4+1+4}=3\). Versor: \(\left(\tfrac23,\tfrac13,-\tfrac23\right)\). Um vetor de módulo 6 com o sentido de \(\vec v\) é \(6\cdot\tfrac{\vec v}{3}=(4,2,-4)\).</p></div>
+  </article>
+
+  <section class="acts" id="a-1">
+    <h2>Atividades do capítulo 1</h2>
+    <p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>No paralelogramo \(ABCD\), sendo \(\vec u=\vec{AB}\) e \(\vec v=\vec{AD}\), expresse \(\vec{AC}\), \(\vec{BD}\) e \(\vec{CA}\) em função de \(\vec u\) e \(\vec v\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identificar os dados</strong><div>No paralelogramo \(ABCD\) os vértices são percorridos em ordem. Temos \(\vec u=\vec{AB}\) e \(\vec v=\vec{AD}\). Lados opostos são equipolentes: \(\vec{DC}=\vec{AB}=\vec u\) e \(\vec{BC}=\vec{AD}=\vec v\).</div></li><li><strong class="st">Calcular AC</strong><div>Vamos de \(A\) até \(C\) passando por \(B\) (regra do triângulo): \[\vec{AC}=\vec{AB}+\vec{BC}=\vec u+\vec v\]</div></li><li><strong class="st">Calcular BD</strong><div>Vamos de \(B\) até \(D\) passando por \(A\). Como \(\vec{BA}\) é o oposto de \(\vec{AB}\), temos \(\vec{BA}=-\vec u\): \[\vec{BD}=\vec{BA}+\vec{AD}=-\vec u+\vec v=\vec v-\vec u\]</div></li><li><strong class="st">Calcular CA</strong><div>\(\vec{CA}\) é o oposto de \(\vec{AC}\): \[\vec{CA}=-\vec{AC}=-(\vec u+\vec v)=-\vec u-\vec v\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\vec{AC}=\vec u+\vec v,\ \vec{BD}=\vec v-\vec u,\ \vec{CA}=-\vec u-\vec v\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Dados \(A(2,-1,3)\) e \(B(5,3,-1)\), determine \(\vec{AB}\), \(|\vec{AB}|\) e o ponto médio de \(AB\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetor AB (extremidade menos origem)</strong><div>\[\vec{AB}=B-A=(5-2,\ \ 3-(-1),\ \ -1-3)=(3,\,4,\,-4)\]</div></li><li><strong class="st">Módulo de AB</strong><div>\[\begin{aligned}|\vec{AB}|&=\sqrt{x^2+y^2+z^2}\\&=\sqrt{3^2+4^2+(-4)^2}\\&=\sqrt{9+16+16}=\sqrt{41}\approx 6{,}40\end{aligned}\]</div></li><li><strong class="st">Ponto médio</strong><div>Faz-se a média das coordenadas de \(A\) e \(B\): \[M=\left(\frac{2+5}{2},\ \frac{-1+3}{2},\ \frac{3+(-1)}{2}\right)=\left(\frac72,\ \frac22,\ \frac22\right)=\left(\frac72,\,1,\,1\right)\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\((3,4,-4),\ \sqrt{41},\ M(7/2,\,1,\,1)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Determine o versor de \(\vec u=(2,-3,6)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula do versor</strong><div>O versor é o vetor dividido pelo seu módulo: \(\dfrac{\vec u}{|\vec u|}\).</div></li><li><strong class="st">Calcular o módulo</strong><div>\[|\vec u|=\sqrt{2^2+(-3)^2+6^2}=\sqrt{4+9+36}=\sqrt{49}=7\]</div></li><li><strong class="st">Dividir cada coordenada por 7</strong><div>\[\frac{\vec u}{|\vec u|}=\frac17(2,-3,6)=\left(\frac27,\ -\frac37,\ \frac67\right)\]</div></li><li><strong class="st">Conferir: o módulo do versor deve ser 1</strong><div>\[\sqrt{\tfrac{4}{49}+\tfrac{9}{49}+\tfrac{36}{49}}=\sqrt{\tfrac{49}{49}}=1\quad\checkmark\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\left(\tfrac27,-\tfrac37,\tfrac67\right)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Calcule \(a\) e \(b\) para que \(\vec u=(a,6,-2)\) e \(\vec v=(2,b,4)\) sejam paralelos.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição de paralelismo</strong><div>Vetores paralelos têm coordenadas proporcionais: \[\frac{a}{2}=\frac{6}{b}=\frac{-2}{4}\]</div></li><li><strong class="st">Achar a razão</strong><div>A terceira fração não tem incógnita: \[\frac{-2}{4}=-\frac12\]</div></li><li><strong class="st">Calcular a</strong><div>\[\frac a2=-\frac12\ \Rightarrow\ 2a=-2\ \Rightarrow\ a=-1\]</div></li><li><strong class="st">Calcular b</strong><div>\[\frac6b=-\frac12\ \Rightarrow\ -b=6\cdot 2\ \Rightarrow\ b=-12\]</div></li><li><strong class="st">Conferir</strong><div>\(\vec u=(-1,6,-2)\) e \(-\tfrac12\vec v=-\tfrac12(2,-12,4)=(-1,6,-2)\). Logo \(\vec u=-\tfrac12\vec v\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(a=-1,\ b=-12\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Dados \(A(1,2)\) e \(B(7,-4)\), encontre o ponto \(C\) do segmento \(AB\) tal que \(\vec{AC}=\tfrac13\vec{AB}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular o vetor AB</strong><div>\[\vec{AB}=B-A=(7-1,\ -4-2)=(6,-6)\]</div></li><li><strong class="st">Interpretar a condição</strong><div>\(\vec{AC}=C-A\). Então \(C-A=\tfrac13\vec{AB}\), ou seja, \(C=A+\tfrac13\vec{AB}\).</div></li><li><strong class="st">Calcular um terço de AB</strong><div>\[\tfrac13(6,-6)=\left(\tfrac63,\ \tfrac{-6}{3}\right)=(2,-2)\]</div></li><li><strong class="st">Somar ao ponto A</strong><div>\[C=(1,2)+(2,-2)=(3,0)\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(C(3,0)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">6</span><span>Verifique se \(A(1,-1,2)\), \(B(3,1,0)\) e \(C(4,2,-1)\) são colineares.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ideia</strong><div>\(A\), \(B\) e \(C\) são colineares se \(\vec{AB}\) e \(\vec{AC}\) forem paralelos.</div></li><li><strong class="st">Calcular AB</strong><div>\[\vec{AB}=(3-1,\ 1-(-1),\ 0-2)=(2,2,-2)\]</div></li><li><strong class="st">Calcular AC</strong><div>\[\vec{AC}=(4-1,\ 2-(-1),\ -1-2)=(3,3,-3)\]</div></li><li><strong class="st">Comparar as razões</strong><div>\[\frac23=\frac23=\frac{-2}{-3}=\frac23\]</div></li><li><strong class="st">Concluir</strong><div>As três razões são iguais, então \(\vec{AB}=\tfrac23\vec{AC}\). Os vetores são paralelos e têm o ponto \(A\) em comum.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Sim, são colineares</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 13–16 (geométrico)</span><span>p. 38–46 (algébrico)</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 2 ============ -->
+<section class="view" id="v-cap-2" data-title="Produto escalar" data-n="2" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 2 · p. 47–72 do livro</div>
+    <h1>Produto escalar</h1>
+    <p>Operação entre dois vetores cujo resultado é um número. Serve para medir ângulos, testar ortogonalidade, calcular projeções e o trabalho de uma força.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-2-1" data-t="2.1">
+    <header><span class="tnum">2.1</span><h2>Definição algébrica</h2></header>
+    <p>Multiplica-se coordenada por coordenada e somam-se os resultados. Também se lê "\(\vec u\) escalar \(\vec v\)".</p>
+    <div class="formula"><span class="lbl">Produto escalar</span>\[ \vec u\cdot\vec v=x_1x_2+y_1y_2+z_1z_2 \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec u=(3,-5,8)\), \(\vec v=(4,-2,-1)\): \(\vec u\cdot\vec v=12+10-8=14\).</p></div>
+  </article>
+
+  <article class="topic" id="t-2-2" data-t="2.2">
+    <header><span class="tnum">2.2</span><h2>Propriedades do produto escalar</h2></header>
+    <div class="formula"><span class="lbl">Propriedades</span>\[ \begin{aligned} &\vec u\cdot\vec u=|\vec u|^2\ge 0,\ \ \vec u\cdot\vec u=0\iff\vec u=\vec 0\\ &\vec u\cdot\vec v=\vec v\cdot\vec u\\ &\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w\\ &(\alpha\vec u)\cdot\vec v=\alpha(\vec u\cdot\vec v)=\vec u\cdot(\alpha\vec v) \end{aligned} \]</div>
+    <div class="formula"><span class="lbl">Consequência muito usada</span>\[ |\vec u\pm\vec v|^2=|\vec u|^2\pm2\,\vec u\cdot\vec v+|\vec v|^2 \]</div>
+    <div class="example"><b>Exemplo</b><p>Se \(|\vec u|=4\), \(|\vec v|=2\) e \(\vec u\cdot\vec v=3\), então \(|\vec u+\vec v|^2=16+6+4=26\), logo \(|\vec u+\vec v|=\sqrt{26}\).</p></div>
+  </article>
+
+  <article class="topic" id="t-2-3" data-t="2.3">
+    <header><span class="tnum">2.3</span><h2>Definição geométrica</h2></header>
+    <p>O produto escalar também é o produto dos módulos pelo cosseno do ângulo entre os vetores. Daí sai o significado do sinal:</p>
+    <ul>
+      <li>\(\vec u\cdot\vec v>0\): ângulo agudo (\(0\le\theta<90^\circ\)).</li>
+      <li>\(\vec u\cdot\vec v<0\): ângulo obtuso (\(90^\circ<\theta\le180^\circ\)).</li>
+      <li>\(\vec u\cdot\vec v=0\): vetores ortogonais.</li>
+    </ul>
+    <div class="formula"><span class="lbl">Forma geométrica</span>\[ \vec u\cdot\vec v=|\vec u|\,|\vec v|\cos\theta \]</div>
+    <div class="formula"><span class="lbl">Condição de ortogonalidade</span>\[ \vec u\perp\vec v\iff\vec u\cdot\vec v=0 \]</div>
+    <p class="note">Desigualdades decorrentes: \(|\vec u\cdot\vec v|\le|\vec u||\vec v|\) (Schwarz) e \(|\vec u+\vec v|\le|\vec u|+|\vec v|\) (triangular).</p>
+  </article>
+
+  <article class="topic" id="t-2-4" data-t="2.4">
+    <header><span class="tnum">2.4</span><h2>Cálculo do ângulo de dois vetores</h2></header>
+    <div class="formula"><span class="lbl">Ângulo</span>\[ \cos\theta=\frac{\vec u\cdot\vec v}{|\vec u|\,|\vec v|},\qquad 0\le\theta\le\pi \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec u=(1,1,4)\), \(\vec v=(-1,2,2)\): \(\vec u\cdot\vec v=-1+2+8=9\), \(|\vec u|=\sqrt{18}=3\sqrt2\), \(|\vec v|=3\). \(\cos\theta=\tfrac{9}{9\sqrt2}=\tfrac{\sqrt2}{2}\Rightarrow\theta=45^\circ\).</p></div>
+    <p>Para ângulos internos de um triângulo \(ABC\), use os vetores que <b>partem</b> do vértice: no vértice \(A\), \(\vec{AB}\) e \(\vec{AC}\).</p>
+  </article>
+
+  <article class="topic" id="t-2-5" data-t="2.5">
+    <header><span class="tnum">2.5</span><h2>Ângulos diretores e cossenos diretores</h2></header>
+    <p>Os ângulos diretores \(\alpha,\beta,\gamma\) de \(\vec v=(x,y,z)\) são os ângulos que ele forma com \(\vec i,\vec j,\vec k\). Os cossenos desses ângulos são as coordenadas do versor de \(\vec v\).</p>
+    <div class="formula"><span class="lbl">Cossenos diretores</span>\[ \cos\alpha=\frac{x}{|\vec v|},\quad\cos\beta=\frac{y}{|\vec v|},\quad\cos\gamma=\frac{z}{|\vec v|} \]</div>
+    <div class="formula"><span class="lbl">Relação fundamental</span>\[ \cos^2\alpha+\cos^2\beta+\cos^2\gamma=1,\qquad \frac{\vec v}{|\vec v|}=(\cos\alpha,\cos\beta,\cos\gamma) \]</div>
+    <div class="example"><b>Exemplo</b><p>Um vetor forma \(60^\circ\) com \(Ox\) e \(45^\circ\) com \(Oy\). Então \(\cos^2\gamma=1-\tfrac14-\tfrac12=\tfrac14\), logo \(\gamma=60^\circ\) ou \(\gamma=120^\circ\).</p></div>
+  </article>
+
+  <article class="topic" id="t-2-6" data-t="2.6">
+    <header><span class="tnum">2.6</span><h2>Projeção de um vetor sobre outro</h2></header>
+    <p>Decompõe-se \(\vec u\) em uma parte paralela a \(\vec v\) (a projeção) e outra ortogonal a \(\vec v\).</p>
+    <div class="formula"><span class="lbl">Vetor projeção</span>\[ \operatorname{proj}_{\vec v}\vec u=\left(\frac{\vec u\cdot\vec v}{\vec v\cdot\vec v}\right)\vec v \]</div>
+    <div class="formula"><span class="lbl">Módulo da projeção e decomposição</span>\[ |\operatorname{proj}_{\vec v}\vec u|=\frac{|\vec u\cdot\vec v|}{|\vec v|},\qquad \vec u=\underbrace{\operatorname{proj}_{\vec v}\vec u}_{\parallel\vec v}+\underbrace{(\vec u-\operatorname{proj}_{\vec v}\vec u)}_{\perp\vec v} \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec u=(2,3,4)\), \(\vec v=(1,-1,0)\): \(\vec u\cdot\vec v=-1\), \(\vec v\cdot\vec v=2\). \(\operatorname{proj}_{\vec v}\vec u=-\tfrac12(1,-1,0)=\left(-\tfrac12,\tfrac12,0\right)\).</p></div>
+  </article>
+
+  <article class="topic" id="t-2-7" data-t="2.7">
+    <header><span class="tnum">2.7</span><h2>Interpretação geométrica e produto escalar no plano</h2></header>
+    <p>O módulo do produto escalar é o comprimento de um vetor vezes o comprimento da projeção do outro sobre ele: \(|\vec u\cdot\vec v|=|\vec u|\cdot|\operatorname{proj}_{\vec u}\vec v|\). Em particular, se \(\vec u\) é unitário, \(|\vec u\cdot\vec v|\) é o próprio comprimento da projeção.</p>
+    <p>No plano tudo vale com duas coordenadas: \(\vec u\cdot\vec v=x_1x_2+y_1y_2\), \(\vec i\cdot\vec j=0\), \(\vec i\cdot\vec i=\vec j\cdot\vec j=1\).</p>
+  </article>
+
+  <article class="topic" id="t-2-8" data-t="2.8">
+    <header><span class="tnum">2.8</span><h2>Aplicação na Física: trabalho</h2></header>
+    <p>O trabalho de uma força constante \(\vec F\) ao longo de um deslocamento \(\vec d\) é o produto escalar dos dois. Só a componente da força na direção do movimento realiza trabalho.</p>
+    <div class="formula"><span class="lbl">Trabalho</span>\[ W=\vec F\cdot\vec d=|\vec F|\,|\vec d|\cos\theta \]</div>
+    <div class="example"><b>Exemplo</b><p>Uma força de 10 N puxa um bloco por 5 m, formando \(60^\circ\) com o deslocamento: \(W=10\cdot5\cdot\tfrac12=25\ \text{J}\).</p></div>
+  </article>
+
+  <section class="acts" id="a-2">
+    <h2>Atividades do capítulo 2</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Para \(\vec u=(1,2,-2)\) e \(\vec v=(3,0,4)\), calcule \(\vec u\cdot\vec v\) e o ângulo entre eles.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Produto escalar</strong><div>Multiplicam-se as coordenadas correspondentes e somam-se os resultados: \[\vec u\cdot\vec v=1\cdot3+2\cdot0+(-2)\cdot4=3+0-8=-5\]</div></li><li><strong class="st">Módulo de u</strong><div>\[|\vec u|=\sqrt{1^2+2^2+(-2)^2}=\sqrt{1+4+4}=\sqrt9=3\]</div></li><li><strong class="st">Módulo de v</strong><div>\[|\vec v|=\sqrt{3^2+0^2+4^2}=\sqrt{9+0+16}=\sqrt{25}=5\]</div></li><li><strong class="st">Cosseno do ângulo</strong><div>\[\cos\theta=\frac{\vec u\cdot\vec v}{|\vec u|\,|\vec v|}=\frac{-5}{3\cdot5}=-\frac{5}{15}=-\frac13\]</div></li><li><strong class="st">Obter o ângulo</strong><div>\[\theta=\arccos\left(-\tfrac13\right)\approx109{,}47^\circ\] Como o cosseno é negativo, o ângulo é obtuso.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(-5;\ \theta=\arccos(-1/3)\approx109{,}47^\circ\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Determine \(m\) para que \(\vec u=(m,2,-1)\) e \(\vec v=(3,m,4)\) sejam ortogonais.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição de ortogonalidade</strong><div>\(\vec u\perp\vec v\iff\vec u\cdot\vec v=0\).</div></li><li><strong class="st">Montar o produto escalar</strong><div>\[\vec u\cdot\vec v=m\cdot3+2\cdot m+(-1)\cdot4=3m+2m-4=5m-4\]</div></li><li><strong class="st">Resolver a equação</strong><div>\[5m-4=0\ \Rightarrow\ 5m=4\ \Rightarrow\ m=\frac45\]</div></li><li><strong class="st">Conferir</strong><div>\[\left(\tfrac45,2,-1\right)\cdot\left(3,\tfrac45,4\right)=\tfrac{12}{5}+\tfrac85-4=\tfrac{20}{5}-4=0\quad\checkmark\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(m=4/5\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule os cossenos diretores de \(\vec v=(2,-1,2)\) e verifique a relação fundamental.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Módulo de v</strong><div>\[|\vec v|=\sqrt{2^2+(-1)^2+2^2}=\sqrt{4+1+4}=\sqrt9=3\]</div></li><li><strong class="st">Cossenos diretores</strong><div>Divide-se cada coordenada pelo módulo: \[\cos\alpha=\frac{x}{|\vec v|}=\frac23,\qquad\cos\beta=\frac{y}{|\vec v|}=-\frac13,\qquad\cos\gamma=\frac{z}{|\vec v|}=\frac23\]</div></li><li><strong class="st">Verificar a relação fundamental</strong><div>\[\begin{aligned}\cos^2\alpha+\cos^2\beta+\cos^2\gamma&=\left(\tfrac23\right)^2+\left(-\tfrac13\right)^2+\left(\tfrac23\right)^2\\&=\tfrac49+\tfrac19+\tfrac49=\tfrac99=1\quad\checkmark\end{aligned}\]</div></li><li><strong class="st">Ângulos diretores (complemento)</strong><div>\(\alpha=\arccos\tfrac23\approx48{,}19^\circ\), \(\beta=\arccos(-\tfrac13)\approx109{,}47^\circ\), \(\gamma\approx48{,}19^\circ\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\left(\tfrac23,-\tfrac13,\tfrac23\right)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Determine o vetor projeção de \(\vec u=(2,3,1)\) sobre \(\vec v=(1,1,0)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula</strong><div>\[\operatorname{proj}_{\vec v}\vec u=\left(\frac{\vec u\cdot\vec v}{\vec v\cdot\vec v}\right)\vec v\]</div></li><li><strong class="st">Calcular u · v</strong><div>\[\vec u\cdot\vec v=2\cdot1+3\cdot1+1\cdot0=2+3+0=5\]</div></li><li><strong class="st">Calcular v · v</strong><div>\[\vec v\cdot\vec v=1^2+1^2+0^2=2\]</div></li><li><strong class="st">Substituir</strong><div>\[\operatorname{proj}_{\vec v}\vec u=\frac52(1,1,0)=\left(\frac52,\frac52,0\right)\]</div></li><li><strong class="st">Conferir</strong><div>A parte que sobra, \(\vec u-\operatorname{proj}=(-\tfrac12,\tfrac12,1)\), deve ser ortogonal a \(\vec v\): \(-\tfrac12+\tfrac12+0=0\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\left(\tfrac52,\tfrac52,0\right)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Calcule os ângulos internos do triângulo de vértices \(A(1,0,0)\), \(B(0,1,0)\), \(C(0,0,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ideia</strong><div>Em cada vértice usam-se os dois vetores que partem dele e a fórmula \(\cos\theta=\dfrac{\vec a\cdot\vec b}{|\vec a||\vec b|}\).</div></li><li><strong class="st">Ângulo no vértice A</strong><div>\(\vec{AB}=B-A=(-1,1,0)\) e \(\vec{AC}=C-A=(-1,0,1)\). \[\vec{AB}\cdot\vec{AC}=(-1)(-1)+1\cdot0+0\cdot1=1\] \[|\vec{AB}|=\sqrt{1+1+0}=\sqrt2,\qquad|\vec{AC}|=\sqrt{1+0+1}=\sqrt2\] \[\cos\hat A=\frac{1}{\sqrt2\cdot\sqrt2}=\frac12\ \Rightarrow\ \hat A=60^\circ\]</div></li><li><strong class="st">Ângulo no vértice B</strong><div>\(\vec{BA}=(1,-1,0)\) e \(\vec{BC}=(0,-1,1)\). \[\vec{BA}\cdot\vec{BC}=0+1+0=1,\qquad|\vec{BA}|=|\vec{BC}|=\sqrt2\] \[\cos\hat B=\frac12\ \Rightarrow\ \hat B=60^\circ\]</div></li><li><strong class="st">Ângulo no vértice C</strong><div>A soma dos ângulos internos é \(180^\circ\): \[\hat C=180^\circ-60^\circ-60^\circ=60^\circ\] Portanto o triângulo é equilátero.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(60^\circ,\ 60^\circ,\ 60^\circ\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">6</span><span>A força \(\vec F=(3,2,1)\) N desloca uma partícula de \(A(1,0,0)\) até \(B(3,4,1)\) (em metros). Calcule o trabalho.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetor deslocamento</strong><div>\[\vec d=\vec{AB}=B-A=(3-1,\ 4-0,\ 1-0)=(2,4,1)\ \text{m}\]</div></li><li><strong class="st">Fórmula do trabalho</strong><div>\[W=\vec F\cdot\vec d\]</div></li><li><strong class="st">Substituir e calcular</strong><div>\[W=(3,2,1)\cdot(2,4,1)=3\cdot2+2\cdot4+1\cdot1=6+8+1=15\ \text{J}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(W=15\ \text{J}\)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 66–72</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 3 ============ -->
+<section class="view" id="v-cap-3" data-title="Produto vetorial" data-n="3" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 3 · p. 73–92 do livro</div>
+    <h1>Produto vetorial</h1>
+    <p>Operação definida só no espaço, entre dois vetores, cujo resultado é um vetor ortogonal a ambos. Seu módulo mede áreas.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-3-1" data-t="3.1">
+    <header><span class="tnum">3.1</span><h2>Preliminares: determinantes</h2></header>
+    <p>O cálculo usa determinantes de ordem 2 e 3. Propriedades que serão usadas o tempo todo:</p>
+    <ul>
+      <li>Trocar duas linhas troca o sinal do determinante.</li>
+      <li>Duas linhas iguais ou proporcionais (ou uma linha de zeros) dão determinante zero.</li>
+    </ul>
+    <div class="formula"><span class="lbl">Ordem 2 e regra de Laplace na 1ª linha</span>\[ \begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc,\qquad \begin{vmatrix}a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3\end{vmatrix}=a_1\begin{vmatrix}b_2&b_3\\c_2&c_3\end{vmatrix}-a_2\begin{vmatrix}b_1&b_3\\c_1&c_3\end{vmatrix}+a_3\begin{vmatrix}b_1&b_2\\c_1&c_2\end{vmatrix} \]</div>
+  </article>
+
+  <article class="topic" id="t-3-2" data-t="3.2">
+    <header><span class="tnum">3.2</span><h2>Definição do produto vetorial</h2></header>
+    <p>O produto \(\vec u\times\vec v\) (lê-se "\(\vec u\) vetorial \(\vec v\)") é calculado pelo determinante simbólico, com \(\vec i,\vec j,\vec k\) na primeira linha.</p>
+    <div class="formula"><span class="lbl">Produto vetorial</span>\[ \vec u\times\vec v=\begin{vmatrix}\vec i&\vec j&\vec k\\x_1&y_1&z_1\\x_2&y_2&z_2\end{vmatrix}=\begin{vmatrix}y_1&z_1\\y_2&z_2\end{vmatrix}\vec i-\begin{vmatrix}x_1&z_1\\x_2&z_2\end{vmatrix}\vec j+\begin{vmatrix}x_1&y_1\\x_2&y_2\end{vmatrix}\vec k \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec u=(5,4,3)\), \(\vec v=(1,0,1)\): \(\vec u\times\vec v=(4\cdot1-3\cdot0)\vec i-(5\cdot1-3\cdot1)\vec j+(5\cdot0-4\cdot1)\vec k=(4,-2,-4)\).</p></div>
+    <div class="formula"><span class="lbl">Produtos da base</span>\[ \vec i\times\vec j=\vec k,\quad \vec j\times\vec k=\vec i,\quad \vec k\times\vec i=\vec j,\qquad \vec i\times\vec i=\vec j\times\vec j=\vec k\times\vec k=\vec 0 \]</div>
+  </article>
+
+  <article class="topic" id="t-3-3" data-t="3.3">
+    <header><span class="tnum">3.3</span><h2>Características do vetor u × v</h2></header>
+    <ul>
+      <li><b>Direção:</b> \(\vec u\times\vec v\) é ortogonal a \(\vec u\) e a \(\vec v\) ao mesmo tempo.</li>
+      <li><b>Sentido:</b> regra da mão direita (dedos de \(\vec u\) para \(\vec v\), polegar indica \(\vec u\times\vec v\)).</li>
+      <li><b>Módulo:</b> \(|\vec u\times\vec v|=|\vec u||\vec v|\operatorname{sen}\theta\).</li>
+      <li>\(\vec u\times\vec v=\vec 0\) se e somente se \(\vec u\parallel\vec v\) (ou um deles é nulo).</li>
+      <li><b>Não é comutativo:</b> \(\vec v\times\vec u=-(\vec u\times\vec v)\). <b>Não é associativo:</b> em geral \((\vec u\times\vec v)\times\vec w\neq\vec u\times(\vec v\times\vec w)\).</li>
+      <li>Distributivo: \(\vec u\times(\vec v+\vec w)=\vec u\times\vec v+\vec u\times\vec w\); \((\alpha\vec u)\times\vec v=\alpha(\vec u\times\vec v)\).</li>
+    </ul>
+    <div class="formula"><span class="lbl">Módulo e identidade de Lagrange</span>\[ |\vec u\times\vec v|=|\vec u|\,|\vec v|\operatorname{sen}\theta,\qquad |\vec u\times\vec v|^2=|\vec u|^2|\vec v|^2-(\vec u\cdot\vec v)^2 \]</div>
+  </article>
+
+  <article class="topic" id="t-3-4" data-t="3.4">
+    <header><span class="tnum">3.4</span><h2>Interpretação geométrica: áreas</h2></header>
+    <p>O módulo do produto vetorial é a área do paralelogramo determinado por \(\vec u\) e \(\vec v\). O triângulo é metade dele.</p>
+    <div class="formula"><span class="lbl">Áreas</span>\[ A_{\text{paralelogramo}}=|\vec u\times\vec v|,\qquad A_{\triangle ABC}=\frac12\,|\vec{AB}\times\vec{AC}| \]</div>
+    <div class="example"><b>Exemplo</b><p>Para encontrar a altura de um triângulo relativa à base \(AB\), iguale as fórmulas de área: \(\tfrac12|\vec{AB}|\,h=\tfrac12|\vec{AB}\times\vec{AC}|\Rightarrow h=\dfrac{|\vec{AB}\times\vec{AC}|}{|\vec{AB}|}\).</p></div>
+  </article>
+
+  <article class="topic" id="t-3-5" data-t="3.5">
+    <header><span class="tnum">3.5</span><h2>Aplicação na Física: torque</h2></header>
+    <p>O torque (momento) mede a tendência de uma força girar um corpo em torno de um ponto. É o produto vetorial do vetor posição \(\vec r\) (do eixo ao ponto de aplicação) pela força \(\vec F\).</p>
+    <div class="formula"><span class="lbl">Torque</span>\[ \vec\tau=\vec r\times\vec F,\qquad |\vec\tau|=|\vec r|\,|\vec F|\operatorname{sen}\theta \]</div>
+  </article>
+
+  <section class="acts" id="a-3">
+    <h2>Atividades do capítulo 3</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Calcule \(\vec u\times\vec v\) para \(\vec u=(1,2,3)\) e \(\vec v=(2,-1,1)\) e confirme a ortogonalidade.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Montar o determinante</strong><div>\[\vec u\times\vec v=\begin{vmatrix}\vec i&\vec j&\vec k\\1&2&3\\2&-1&1\end{vmatrix}\]</div></li><li><strong class="st">Expandir pela 1ª linha</strong><div>\[=\begin{vmatrix}2&3\\-1&1\end{vmatrix}\vec i-\begin{vmatrix}1&3\\2&1\end{vmatrix}\vec j+\begin{vmatrix}1&2\\2&-1\end{vmatrix}\vec k\]</div></li><li><strong class="st">Calcular cada determinante 2×2</strong><div>\[\begin{aligned}\vec i:&\quad 2\cdot1-3\cdot(-1)=2+3=5\\\vec j:&\quad 1\cdot1-3\cdot2=1-6=-5\\\vec k:&\quad 1\cdot(-1)-2\cdot2=-1-4=-5\end{aligned}\]</div></li><li><strong class="st">Juntar (atenção ao sinal de menos em j)</strong><div>\[\vec u\times\vec v=5\vec i-(-5)\vec j+(-5)\vec k=(5,5,-5)\]</div></li><li><strong class="st">Confirmar a ortogonalidade</strong><div>\[(5,5,-5)\cdot(1,2,3)=5+10-15=0\quad\checkmark\] \[(5,5,-5)\cdot(2,-1,1)=10-5-5=0\quad\checkmark\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\((5,5,-5)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Determine os vetores unitários ortogonais a \(\vec u=(1,1,0)\) e \(\vec v=(0,1,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Achar um vetor ortogonal aos dois</strong><div>\[\vec w=\vec u\times\vec v=\begin{vmatrix}\vec i&\vec j&\vec k\\1&1&0\\0&1&1\end{vmatrix}\]</div></li><li><strong class="st">Calcular as componentes</strong><div>\[\begin{aligned}\vec i:&\quad 1\cdot1-0\cdot1=1\\\vec j:&\quad -(1\cdot1-0\cdot0)=-1\\\vec k:&\quad 1\cdot1-1\cdot0=1\end{aligned}\] Então \(\vec w=(1,-1,1)\).</div></li><li><strong class="st">Calcular o módulo</strong><div>\[|\vec w|=\sqrt{1^2+(-1)^2+1^2}=\sqrt3\]</div></li><li><strong class="st">Tornar unitário, nos dois sentidos</strong><div>\[\pm\frac{\vec w}{|\vec w|}=\pm\left(\frac1{\sqrt3},-\frac1{\sqrt3},\frac1{\sqrt3}\right)\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\pm\tfrac{1}{\sqrt3}(1,-1,1)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule a área do triângulo \(A(1,0,1)\), \(B(2,1,3)\), \(C(0,2,2)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula</strong><div>\[A=\tfrac12|\vec{AB}\times\vec{AC}|\]</div></li><li><strong class="st">Calcular os vetores</strong><div>\[\vec{AB}=(2-1,\ 1-0,\ 3-1)=(1,1,2)\] \[\vec{AC}=(0-1,\ 2-0,\ 2-1)=(-1,2,1)\]</div></li><li><strong class="st">Produto vetorial</strong><div>\[\vec{AB}\times\vec{AC}=\begin{vmatrix}\vec i&\vec j&\vec k\\1&1&2\\-1&2&1\end{vmatrix}\] \[\begin{aligned}\vec i:&\quad 1\cdot1-2\cdot2=-3\\\vec j:&\quad -\big(1\cdot1-2\cdot(-1)\big)=-3\\\vec k:&\quad 1\cdot2-1\cdot(-1)=3\end{aligned}\] Resultado: \((-3,-3,3)\).</div></li><li><strong class="st">Módulo</strong><div>\[|(-3,-3,3)|=\sqrt{9+9+9}=\sqrt{27}=\sqrt{9\cdot3}=3\sqrt3\]</div></li><li><strong class="st">Área do triângulo</strong><div>\[A=\frac12\cdot3\sqrt3=\frac{3\sqrt3}{2}\approx2{,}60\ \text{u.a.}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Área \(=\tfrac{3\sqrt3}{2}\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Sabendo que \(|\vec u|=4\), \(|\vec v|=3\) e \(\vec u\cdot\vec v=6\), calcule \(|\vec u\times\vec v|\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Escolher a fórmula</strong><div>Conhecemos os módulos e o produto escalar. Usamos a identidade de Lagrange: \[|\vec u\times\vec v|^2=|\vec u|^2|\vec v|^2-(\vec u\cdot\vec v)^2\]</div></li><li><strong class="st">Substituir</strong><div>\[|\vec u\times\vec v|^2=4^2\cdot3^2-6^2=16\cdot9-36=144-36=108\]</div></li><li><strong class="st">Extrair a raiz</strong><div>\[|\vec u\times\vec v|=\sqrt{108}=\sqrt{36\cdot3}=6\sqrt3\]</div></li><li><strong class="st">Conferir por outro caminho</strong><div>\(\cos\theta=\dfrac{6}{4\cdot3}=\dfrac12\), logo \(\theta=60^\circ\) e \(|\vec u||\vec v|\operatorname{sen}60^\circ=12\cdot\tfrac{\sqrt3}{2}=6\sqrt3\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(6\sqrt3\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Uma força \(\vec F=(3,0,4)\) N é aplicada no ponto de posição \(\vec r=(0,2,0)\) m. Calcule o torque e sua intensidade.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula do torque</strong><div>\(\vec\tau=\vec r\times\vec F\). A ordem importa: primeiro \(\vec r\), depois \(\vec F\). \[\vec\tau=\begin{vmatrix}\vec i&\vec j&\vec k\\0&2&0\\3&0&4\end{vmatrix}\]</div></li><li><strong class="st">Calcular as componentes</strong><div>\[\begin{aligned}\vec i:&\quad 2\cdot4-0\cdot0=8\\\vec j:&\quad -(0\cdot4-0\cdot3)=0\\\vec k:&\quad 0\cdot0-2\cdot3=-6\end{aligned}\] Então \(\vec\tau=(8,0,-6)\) N·m.</div></li><li><strong class="st">Intensidade</strong><div>\[|\vec\tau|=\sqrt{8^2+0^2+(-6)^2}=\sqrt{64+36}=\sqrt{100}=10\ \text{N·m}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\vec\tau=(8,0,-6),\ |\vec\tau|=10\ \text{N·m}\)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 88–92</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 4 ============ -->
+<section class="view" id="v-cap-4" data-title="Produto misto" data-n="4" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 4 · p. 93–102 do livro</div>
+    <h1>Produto misto</h1>
+    <p>Combina os dois produtos anteriores e resulta em um número. Mede volumes e decide se três vetores (ou quatro pontos) são coplanares.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-4-1" data-t="4.1">
+    <header><span class="tnum">4.1</span><h2>Definição</h2></header>
+    <p>O produto misto de \(\vec u,\vec v,\vec w\) é \(\vec u\cdot(\vec v\times\vec w)\), indicado por \((\vec u,\vec v,\vec w)\). Na prática é o determinante das coordenadas, linha por linha.</p>
+    <div class="formula"><span class="lbl">Produto misto</span>\[ (\vec u,\vec v,\vec w)=\vec u\cdot(\vec v\times\vec w)=\begin{vmatrix}x_1&y_1&z_1\\x_2&y_2&z_2\\x_3&y_3&z_3\end{vmatrix} \]</div>
+    <div class="example"><b>Exemplo</b><p>\(\vec u=(2,3,5)\), \(\vec v=(-1,3,3)\), \(\vec w=(4,-3,2)\): \(2(6+9)-3(-2-12)+5(3-12)=30+42-45=27\).</p></div>
+  </article>
+
+  <article class="topic" id="t-4-2" data-t="4.2">
+    <header><span class="tnum">4.2</span><h2>Propriedades e coplanaridade</h2></header>
+    <ul>
+      <li>\((\vec u,\vec v,\vec w)=0\) se e somente se os três vetores são <b>coplanares</b> (inclui o caso de algum ser nulo ou dois serem paralelos).</li>
+      <li>Trocar a posição de dois vetores troca o sinal; uma permutação circular não muda o valor: \((\vec u,\vec v,\vec w)=(\vec v,\vec w,\vec u)=(\vec w,\vec u,\vec v)\).</li>
+      <li>\(\vec u\cdot(\vec v\times\vec w)=(\vec u\times\vec v)\cdot\vec w\).</li>
+      <li>Linear em cada posição: \((\vec u+\vec x,\vec v,\vec w)=(\vec u,\vec v,\vec w)+(\vec x,\vec v,\vec w)\) e \((\alpha\vec u,\vec v,\vec w)=\alpha(\vec u,\vec v,\vec w)\).</li>
+    </ul>
+    <div class="formula"><span class="lbl">Quatro pontos coplanares</span>\[ A,B,C,D \text{ coplanares}\iff(\vec{AB},\vec{AC},\vec{AD})=0 \]</div>
+  </article>
+
+  <article class="topic" id="t-4-3" data-t="4.3">
+    <header><span class="tnum">4.3</span><h2>Interpretação geométrica: volume do paralelepípedo</h2></header>
+    <p>A base do paralelepípedo é o paralelogramo de \(\vec v\) e \(\vec w\) (área \(|\vec v\times\vec w|\)); a altura é a projeção de \(\vec u\) na direção de \(\vec v\times\vec w\). O produto dá o módulo do produto misto.</p>
+    <div class="formula"><span class="lbl">Volume do paralelepípedo</span>\[ V=|(\vec u,\vec v,\vec w)| \]</div>
+  </article>
+
+  <article class="topic" id="t-4-4" data-t="4.4">
+    <header><span class="tnum">4.4</span><h2>Volume do tetraedro</h2></header>
+    <p>Um paralelepípedo pode ser dividido em dois prismas triangulares, e cada prisma em três tetraedros de mesmo volume. O tetraedro vale um sexto do paralelepípedo.</p>
+    <div class="formula"><span class="lbl">Volume do tetraedro ABCD</span>\[ V=\frac16\,|(\vec{AB},\vec{AC},\vec{AD})| \]</div>
+    <div class="example"><b>Exemplo</b><p>Altura do tetraedro relativa à face \(ABC\): \(V=\tfrac13\,A_{\triangle ABC}\cdot h\), com \(A_{\triangle ABC}=\tfrac12|\vec{AB}\times\vec{AC}|\). Logo \(h=\dfrac{|(\vec{AB},\vec{AC},\vec{AD})|}{|\vec{AB}\times\vec{AC}|}\).</p></div>
+  </article>
+
+  <section class="acts" id="a-4">
+    <h2>Atividades do capítulo 4</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Calcule o volume do paralelepípedo determinado por \(\vec u=(1,2,0)\), \(\vec v=(0,1,3)\) e \(\vec w=(2,0,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Montar o produto misto</strong><div>\[(\vec u,\vec v,\vec w)=\begin{vmatrix}1&2&0\\0&1&3\\2&0&1\end{vmatrix}\]</div></li><li><strong class="st">Expandir pela 1ª linha</strong><div>\[=1\begin{vmatrix}1&3\\0&1\end{vmatrix}-2\begin{vmatrix}0&3\\2&1\end{vmatrix}+0\begin{vmatrix}0&1\\2&0\end{vmatrix}\]</div></li><li><strong class="st">Calcular</strong><div>\[\begin{aligned}&=1(1\cdot1-3\cdot0)-2(0\cdot1-3\cdot2)+0\\&=1(1)-2(-6)\\&=1+12=13\end{aligned}\]</div></li><li><strong class="st">Volume</strong><div>\[V=|(\vec u,\vec v,\vec w)|=|13|=13\ \text{u.v.}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(V=13\) u.v.</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Para que valor de \(m\) os vetores \(\vec u=(2,m,0)\), \(\vec v=(1,1,1)\) e \(\vec w=(0,1,-1)\) são coplanares?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição de coplanaridade</strong><div>Três vetores são coplanares quando o produto misto é zero: \[\begin{vmatrix}2&m&0\\1&1&1\\0&1&-1\end{vmatrix}=0\]</div></li><li><strong class="st">Expandir pela 1ª linha</strong><div>\[2\begin{vmatrix}1&1\\1&-1\end{vmatrix}-m\begin{vmatrix}1&1\\0&-1\end{vmatrix}+0=0\]</div></li><li><strong class="st">Calcular os determinantes 2×2</strong><div>\[\begin{vmatrix}1&1\\1&-1\end{vmatrix}=-1-1=-2,\qquad\begin{vmatrix}1&1\\0&-1\end{vmatrix}=-1-0=-1\]</div></li><li><strong class="st">Resolver</strong><div>\[2(-2)-m(-1)=0\ \Rightarrow\ -4+m=0\ \Rightarrow\ m=4\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(m=4\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule o volume do tetraedro \(A(0,0,0)\), \(B(2,0,0)\), \(C(0,3,0)\), \(D(0,0,4)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetores a partir de A</strong><div>\(A\) é a origem, então: \(\vec{AB}=(2,0,0)\), \(\vec{AC}=(0,3,0)\), \(\vec{AD}=(0,0,4)\).</div></li><li><strong class="st">Produto misto</strong><div>\[(\vec{AB},\vec{AC},\vec{AD})=\begin{vmatrix}2&0&0\\0&3&0\\0&0&4\end{vmatrix}\] Em uma matriz diagonal, o determinante é o produto da diagonal: \(2\cdot3\cdot4=24\).</div></li><li><strong class="st">Volume do tetraedro</strong><div>\[V=\frac16|24|=\frac{24}{6}=4\ \text{u.v.}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(V=24/6=4\) u.v.</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Verifique se \(A(1,0,0)\), \(B(0,1,0)\), \(C(0,0,1)\) e \(D(1,1,-1)\) são coplanares.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ideia</strong><div>Quatro pontos são coplanares quando \((\vec{AB},\vec{AC},\vec{AD})=0\).</div></li><li><strong class="st">Calcular os vetores</strong><div>\[\vec{AB}=B-A=(-1,1,0)\] \[\vec{AC}=C-A=(-1,0,1)\] \[\vec{AD}=D-A=(0,1,-1)\]</div></li><li><strong class="st">Montar e expandir o determinante</strong><div>\[\begin{vmatrix}-1&1&0\\-1&0&1\\0&1&-1\end{vmatrix}=(-1)\begin{vmatrix}0&1\\1&-1\end{vmatrix}-1\begin{vmatrix}-1&1\\0&-1\end{vmatrix}+0\]</div></li><li><strong class="st">Calcular</strong><div>\[=(-1)(0-1)-1(1-0)=(-1)(-1)-1=1-1=0\]</div></li><li><strong class="st">Conferir</strong><div>Os quatro pontos satisfazem \(x+y+z=1\). Para \(D\): \(1+1+(-1)=1\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Sim, são coplanares (todos satisfazem \(x+y+z=1\))</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 99–102</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 5 ============ -->
+<section class="view" id="v-cap-5" data-title="A reta" data-n="5" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 5 · p. 103–126 do livro</div>
+    <h1>A reta</h1>
+    <p>Uma reta fica determinada por um ponto e um vetor diretor. A partir daí saem todas as formas de equação, os ângulos e as posições relativas.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-5-1" data-t="5.1">
+    <header><span class="tnum">5.1</span><h2>Equação vetorial da reta</h2></header>
+    <p>Um ponto \(P\) pertence à reta \(r\), que passa por \(A\) e tem a direção de \(\vec v\neq\vec 0\), quando \(\vec{AP}\) é paralelo a \(\vec v\). O número real \(t\) é o <b>parâmetro</b>; cada valor de \(t\) dá um ponto da reta.</p>
+    <div class="formula"><span class="lbl">Equação vetorial</span>\[ P=A+t\,\vec v,\quad t\in\mathbb R\qquad\text{ou}\qquad (x,y,z)=(x_1,y_1,z_1)+t(a,b,c) \]</div>
+  </article>
+
+  <article class="topic" id="t-5-2" data-t="5.2">
+    <header><span class="tnum">5.2</span><h2>Equações paramétricas</h2></header>
+    <div class="formula"><span class="lbl">Paramétricas</span>\[ r:\begin{cases}x=x_1+at\\ y=y_1+bt\\ z=z_1+ct\end{cases}\qquad t\in\mathbb R \]</div>
+    <div class="example"><b>Exemplo</b><p>Reta por \(A(3,-1,2)\) com \(\vec v=(1,2,-3)\): \(x=3+t,\ y=-1+2t,\ z=2-3t\). O ponto com \(t=2\) é \((5,3,-4)\). Para testar se \(Q(4,1,-1)\in r\): \(t=1\) nas três equações. Pertence.</p></div>
+  </article>
+
+  <article class="topic" id="t-5-3" data-t="5.3">
+    <header><span class="tnum">5.3</span><h2>Reta definida por dois pontos e segmento de reta</h2></header>
+    <p>Por \(A\) e \(B\) passa a reta de diretor \(\vec v=\vec{AB}\). Restringindo o parâmetro a \([0,1]\) obtém-se apenas o segmento \(AB\) (\(t=0\) dá \(A\), \(t=1\) dá \(B\), \(t=\tfrac12\) dá o ponto médio).</p>
+    <div class="formula"><span class="lbl">Reta por dois pontos e segmento</span>\[ P=A+t(B-A),\qquad t\in\mathbb R\ \ (\text{reta}),\quad t\in[0,1]\ \ (\text{segmento }AB) \]</div>
+  </article>
+
+  <article class="topic" id="t-5-4" data-t="5.4">
+    <header><span class="tnum">5.4</span><h2>Equações simétricas</h2></header>
+    <p>Isolando \(t\) nas paramétricas (quando \(a,b,c\neq0\)) e igualando:</p>
+    <div class="formula"><span class="lbl">Simétricas</span>\[ \frac{x-x_1}{a}=\frac{y-y_1}{b}=\frac{z-z_1}{c} \]</div>
+    <p class="note">Os denominadores são as coordenadas do vetor diretor; os números subtraídos são as coordenadas de um ponto da reta.</p>
+  </article>
+
+  <article class="topic" id="t-5-5" data-t="5.5">
+    <header><span class="tnum">5.5</span><h2>Equações reduzidas</h2></header>
+    <p>Expressam duas variáveis em função da terceira. Na variável \(x\):</p>
+    <div class="formula"><span class="lbl">Reduzidas na variável x</span>\[ r:\begin{cases}y=mx+n\\ z=px+q\end{cases}\qquad\text{com diretor }\vec v=(1,m,p)\text{ e ponto }(0,n,q) \]</div>
+    <div class="example"><b>Exemplo</b><p>De \(\dfrac{x-2}{1}=\dfrac{y+4}{2}=\dfrac{z-3}{-3}\): \(y+4=2(x-2)\Rightarrow y=2x-8\) e \(z-3=-3(x-2)\Rightarrow z=-3x+9\).</p></div>
+  </article>
+
+  <article class="topic" id="t-5-6" data-t="5.6">
+    <header><span class="tnum">5.6</span><h2>Retas paralelas aos planos e aos eixos coordenados</h2></header>
+    <ul>
+      <li><b>Uma coordenada de \(\vec v\) nula:</b> a reta é paralela a um plano coordenado. Se \(c=0\), \(r\parallel xOy\) e a reta fica num plano \(z=z_1\): \(\dfrac{x-x_1}{a}=\dfrac{y-y_1}{b},\ z=z_1\).</li>
+      <li><b>Duas coordenadas nulas:</b> a reta é paralela a um eixo. Se \(\vec v=(0,0,c)\), \(r\parallel Oz\) e suas equações são \(x=x_1,\ y=y_1\) (\(z\) varia livremente).</li>
+    </ul>
+  </article>
+
+  <article class="topic" id="t-5-7" data-t="5.7">
+    <header><span class="tnum">5.7</span><h2>Ângulo de duas retas e retas ortogonais</h2></header>
+    <p>O ângulo entre duas retas é o menor ângulo entre seus vetores diretores, por isso o módulo no numerador.</p>
+    <div class="formula"><span class="lbl">Ângulo entre retas</span>\[ \cos\theta=\frac{|\vec v_1\cdot\vec v_2|}{|\vec v_1|\,|\vec v_2|},\qquad 0\le\theta\le\frac{\pi}{2} \]</div>
+    <div class="formula"><span class="lbl">Ortogonalidade e reta ortogonal a duas retas</span>\[ r_1\perp r_2\iff\vec v_1\cdot\vec v_2=0,\qquad \vec v=\vec v_1\times\vec v_2\ \text{ é diretor de uma reta ortogonal a } r_1 \text{ e } r_2 \]</div>
+    <p class="note">Retas ortogonais não precisam se cruzar (podem ser reversas). Quando se cruzam em ângulo reto, são perpendiculares.</p>
+  </article>
+
+  <article class="topic" id="t-5-8" data-t="5.8">
+    <header><span class="tnum">5.8</span><h2>Posições relativas e interseção de duas retas</h2></header>
+    <div class="tbl"><table>
+      <thead><tr><th>Posição</th><th>Teste</th></tr></thead>
+      <tbody>
+        <tr><td>Paralelas (ou coincidentes)</td><td>\(\vec v_1\parallel\vec v_2\). Coincidentes se um ponto de \(r_1\) está em \(r_2\).</td></tr>
+        <tr><td>Concorrentes</td><td>Não paralelas e coplanares: \((\vec v_1,\vec v_2,\vec{A_1A_2})=0\). Têm um ponto comum.</td></tr>
+        <tr><td>Reversas</td><td>Não paralelas e \((\vec v_1,\vec v_2,\vec{A_1A_2})\neq0\). Não se cruzam e não estão num mesmo plano.</td></tr>
+      </tbody>
+    </table></div>
+    <p>Para achar a interseção, iguale as paramétricas usando <b>parâmetros diferentes</b> (\(t\) e \(h\)), resolva duas equações e confira na terceira. Se a terceira falhar, as retas não se cruzam.</p>
+  </article>
+
+  <section class="acts" id="a-5">
+    <h2>Atividades do capítulo 5</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Escreva as equações paramétricas e simétricas da reta por \(A(1,-2,3)\) e \(B(3,1,-1)\). O ponto \(P(5,4,-5)\) pertence a ela?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetor diretor</strong><div>\[\vec v=\vec{AB}=B-A=(3-1,\ 1-(-2),\ -1-3)=(2,3,-4)\]</div></li><li><strong class="st">Equações paramétricas</strong><div>Usamos o ponto \(A(1,-2,3)\) em \(x=x_1+at\), \(y=y_1+bt\), \(z=z_1+ct\): \[\begin{cases}x=1+2t\\y=-2+3t\\z=3-4t\end{cases}\]</div></li><li><strong class="st">Equações simétricas</strong><div>Isolamos \(t\) em cada equação e igualamos: \[t=\frac{x-1}{2}=\frac{y+2}{3}=\frac{z-3}{-4}\]</div></li><li><strong class="st">Testar P(5, 4, −5)</strong><div>Cada coordenada deve dar o mesmo \(t\): \[\begin{aligned}5=1+2t&\ \Rightarrow\ t=2\\4=-2+3t&\ \Rightarrow\ t=2\\-5=3-4t&\ \Rightarrow\ t=2\end{aligned}\] Os três valores são iguais, então \(P\) pertence à reta.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Sim, \(P\in r\) (para \(t=2\))</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Escreva as equações reduzidas na variável \(x\) da reta da atividade 1.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Partir das simétricas</strong><div>\[\frac{x-1}{2}=\frac{y+2}{3}=\frac{z-3}{-4}\]</div></li><li><strong class="st">Isolar y em função de x</strong><div>\[\frac{y+2}{3}=\frac{x-1}{2}\ \Rightarrow\ y+2=\frac32(x-1)\] \[y=\frac32x-\frac32-2=\frac32x-\frac72\]</div></li><li><strong class="st">Isolar z em função de x</strong><div>\[\frac{z-3}{-4}=\frac{x-1}{2}\ \Rightarrow\ z-3=\frac{-4}{2}(x-1)=-2(x-1)\] \[z=-2x+2+3=-2x+5\]</div></li><li><strong class="st">Conferir com o ponto B(3, 1, −1)</strong><div>\(y=\tfrac92-\tfrac72=1\) e \(z=-6+5=-1\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(y=\tfrac32x-\tfrac72,\ z=-2x+5\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule o ângulo entre as retas de diretores \(\vec v_1=(1,1,0)\) e \(\vec v_2=(0,1,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fórmula do ângulo entre retas</strong><div>\[\cos\theta=\frac{|\vec v_1\cdot\vec v_2|}{|\vec v_1|\,|\vec v_2|}\]</div></li><li><strong class="st">Produto escalar</strong><div>\[\vec v_1\cdot\vec v_2=1\cdot0+1\cdot1+0\cdot1=1\]</div></li><li><strong class="st">Módulos</strong><div>\[|\vec v_1|=\sqrt{1+1+0}=\sqrt2,\qquad|\vec v_2|=\sqrt{0+1+1}=\sqrt2\]</div></li><li><strong class="st">Substituir</strong><div>\[\cos\theta=\frac{|1|}{\sqrt2\cdot\sqrt2}=\frac12\ \Rightarrow\ \theta=60^\circ\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\theta=60^\circ\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Determine a interseção de \(r_1:(1,2,0)+t(1,0,1)\) e \(r_2:(2,1,0)+h(0,1,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Escrever as paramétricas com parâmetros diferentes</strong><div>\[r_1:\begin{cases}x=1+t\\y=2\\z=t\end{cases}\qquad r_2:\begin{cases}x=2\\y=1+h\\z=h\end{cases}\]</div></li><li><strong class="st">Igualar x</strong><div>\[1+t=2\ \Rightarrow\ t=1\]</div></li><li><strong class="st">Igualar y</strong><div>\[2=1+h\ \Rightarrow\ h=1\]</div></li><li><strong class="st">Conferir em z</strong><div>\(z=t=1\) em \(r_1\) e \(z=h=1\) em \(r_2\). Os valores coincidem, então as retas se cruzam.</div></li><li><strong class="st">Achar o ponto</strong><div>Substituindo \(t=1\) em \(r_1\): \[I=(1+1,\ 2,\ 1)=(2,2,1)\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(I(2,2,1)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Classifique as retas \(r_1:(1,0,0)+t(1,1,1)\) e \(r_2:(0,1,2)+h(1,-1,0)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Testar paralelismo</strong><div>\(\vec v_1=(1,1,1)\) e \(\vec v_2=(1,-1,0)\). As razões \(\tfrac11=1\) e \(\tfrac{1}{-1}=-1\) são diferentes, então as retas não são paralelas.</div></li><li><strong class="st">Vetor entre um ponto de cada reta</strong><div>\(A_1(1,0,0)\) e \(A_2(0,1,2)\): \[\vec{A_1A_2}=A_2-A_1=(-1,1,2)\]</div></li><li><strong class="st">Produto misto</strong><div>\[(\vec v_1,\vec v_2,\vec{A_1A_2})=\begin{vmatrix}1&1&1\\1&-1&0\\-1&1&2\end{vmatrix}\]</div></li><li><strong class="st">Expandir pela 1ª linha</strong><div>\[=1\begin{vmatrix}-1&0\\1&2\end{vmatrix}-1\begin{vmatrix}1&0\\-1&2\end{vmatrix}+1\begin{vmatrix}1&-1\\-1&1\end{vmatrix}\] \[=1(-2-0)-1(2-0)+1(1-1)=-2-2+0=-4\]</div></li><li><strong class="st">Concluir</strong><div>As retas não são paralelas e o produto misto é diferente de zero. Logo não estão no mesmo plano.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Reversas</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 119–126</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 6 ============ -->
+<section class="view" id="v-cap-6" data-title="O plano" data-n="6" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 6 · p. 127–156 do livro</div>
+    <h1>O plano</h1>
+    <p>Um plano fica determinado por um ponto e um vetor normal (perpendicular a ele), ou por um ponto e dois vetores diretores não paralelos.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-6-1" data-t="6.1">
+    <header><span class="tnum">6.1</span><h2>Equação geral do plano</h2></header>
+    <p>Se \(\vec n=(a,b,c)\) é normal ao plano e \(A(x_1,y_1,z_1)\) pertence a ele, todo ponto \(P\) do plano satisfaz \(\vec n\cdot\vec{AP}=0\). Desenvolvendo, aparece a equação geral. Os coeficientes de \(x,y,z\) são as coordenadas do vetor normal.</p>
+    <div class="formula"><span class="lbl">Equação geral</span>\[ \vec n\cdot(P-A)=0\ \Longrightarrow\ ax+by+cz+d=0,\qquad d=-(ax_1+by_1+cz_1) \]</div>
+    <div class="example"><b>Exemplo</b><p>Plano por \(A(2,-1,3)\) com \(\vec n=(3,2,-4)\): \(3x+2y-4z+d=0\). Substituindo \(A\): \(6-2-12+d=0\Rightarrow d=8\). Plano: \(3x+2y-4z+8=0\).</p></div>
+  </article>
+
+  <article class="topic" id="t-6-2" data-t="6.2">
+    <header><span class="tnum">6.2</span><h2>Equação vetorial e paramétricas do plano</h2></header>
+    <p>Com um ponto \(A\) e dois vetores \(\vec u,\vec v\) não paralelos contidos no plano, cada ponto é alcançado com dois parâmetros. Para passar à equação geral, use \(\vec n=\vec u\times\vec v\).</p>
+    <div class="formula"><span class="lbl">Vetorial e paramétricas</span>\[ P=A+h\vec u+t\vec v,\qquad \begin{cases}x=x_1+a_1h+a_2t\\ y=y_1+b_1h+b_2t\\ z=z_1+c_1h+c_2t\end{cases}\quad h,t\in\mathbb R \]</div>
+    <div class="formula"><span class="lbl">Plano por três pontos A, B, C</span>\[ \vec n=\vec{AB}\times\vec{AC}\qquad\text{ou}\qquad \begin{vmatrix}x-x_1&y-y_1&z-z_1\\ a_1&b_1&c_1\\ a_2&b_2&c_2\end{vmatrix}=0,\quad \vec{AB}=(a_1,b_1,c_1),\ \vec{AC}=(a_2,b_2,c_2) \]</div>
+    <p class="note">Outras determinações úteis: ponto e reta fora dele (use \(\vec v\) da reta e \(\vec{AP}\)); duas retas paralelas ou concorrentes; um ponto e uma reta perpendicular (o diretor da reta é o normal do plano).</p>
+  </article>
+
+  <article class="topic" id="t-6-3" data-t="6.3">
+    <header><span class="tnum">6.3</span><h2>Equação vetorial de um paralelogramo</h2></header>
+    <p>Restringindo os dois parâmetros ao intervalo \([0,1]\), a equação vetorial descreve só o paralelogramo de vértice \(A\) e lados \(\vec u\) e \(\vec v\).</p>
+    <div class="formula"><span class="lbl">Paralelogramo</span>\[ P=A+h\vec u+t\vec v,\qquad h,t\in[0,1] \]</div>
+  </article>
+
+  <article class="topic" id="t-6-4" data-t="6.4">
+    <header><span class="tnum">6.4</span><h2>Casos particulares da equação geral</h2></header>
+    <div class="tbl"><table>
+      <thead><tr><th>Equação</th><th>Interpretação</th></tr></thead>
+      <tbody>
+        <tr><td>\(d=0\): \(ax+by+cz=0\)</td><td>Passa pela origem.</td></tr>
+        <tr><td>Falta uma variável: \(by+cz+d=0\)</td><td>Paralelo ao eixo da variável ausente (aqui, \(Ox\)). Se também \(d=0\), contém esse eixo.</td></tr>
+        <tr><td>Faltam duas: \(cz+d=0\), isto é, \(z=k\)</td><td>Paralelo ao plano das variáveis ausentes (aqui, \(xOy\)). \(z=0\) é o próprio plano \(xOy\).</td></tr>
+      </tbody>
+    </table></div>
+    <div class="example"><b>Exemplo</b><p>\(2y-6=0\) é o plano \(y=3\), paralelo a \(xOz\). \(3x+z=0\) passa pela origem e contém o eixo \(Oy\).</p></div>
+  </article>
+
+  <article class="topic" id="t-6-5" data-t="6.5">
+    <header><span class="tnum">6.5</span><h2>Ângulo de dois planos e planos perpendiculares</h2></header>
+    <p>O ângulo entre dois planos é o ângulo agudo entre seus vetores normais.</p>
+    <div class="formula"><span class="lbl">Ângulo entre planos</span>\[ \cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|},\qquad 0\le\theta\le\frac{\pi}{2} \]</div>
+    <div class="formula"><span class="lbl">Perpendiculares e paralelos</span>\[ \pi_1\perp\pi_2\iff\vec n_1\cdot\vec n_2=0,\qquad \pi_1\parallel\pi_2\iff\vec n_1\parallel\vec n_2 \]</div>
+  </article>
+
+  <article class="topic" id="t-6-6" data-t="6.6">
+    <header><span class="tnum">6.6</span><h2>Reta e plano: paralelismo, perpendicularismo e reta contida</h2></header>
+    <p>Compare o diretor \(\vec v\) da reta com o normal \(\vec n\) do plano.</p>
+    <div class="formula"><span class="lbl">Reta e plano</span>\[ r\parallel\pi\iff\vec v\cdot\vec n=0,\qquad r\perp\pi\iff\vec v\parallel\vec n \]</div>
+    <p>A reta está <b>contida</b> no plano quando \(\vec v\cdot\vec n=0\) e um ponto dela pertence ao plano (ou quando dois pontos dela pertencem ao plano).</p>
+  </article>
+
+  <article class="topic" id="t-6-7" data-t="6.7">
+    <header><span class="tnum">6.7</span><h2>Interseções: dois planos, reta com plano</h2></header>
+    <p><b>Dois planos</b> não paralelos se cortam numa reta. Resolva o sistema das duas equações deixando uma variável livre, ou ache um ponto comum e use \(\vec v=\vec n_1\times\vec n_2\).</p>
+    <p><b>Reta e plano:</b> substitua as paramétricas da reta na equação do plano, ache \(t\) e volte às paramétricas.</p>
+    <div class="formula"><span class="lbl">Diretor da reta interseção</span>\[ \vec v=\vec n_1\times\vec n_2 \]</div>
+  </article>
+
+  <section class="acts" id="a-6">
+    <h2>Atividades do capítulo 6</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Determine a equação geral do plano que passa por \(A(1,0,0)\), \(B(0,2,0)\) e \(C(0,0,3)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dois vetores do plano</strong><div>\[\vec{AB}=B-A=(-1,2,0),\qquad\vec{AC}=C-A=(-1,0,3)\]</div></li><li><strong class="st">Vetor normal</strong><div>\[\vec n=\vec{AB}\times\vec{AC}=\begin{vmatrix}\vec i&\vec j&\vec k\\-1&2&0\\-1&0&3\end{vmatrix}\] \[\begin{aligned}\vec i:&\quad 2\cdot3-0\cdot0=6\\\vec j:&\quad -\big((-1)\cdot3-0\cdot(-1)\big)=3\\\vec k:&\quad (-1)\cdot0-2\cdot(-1)=2\end{aligned}\] Então \(\vec n=(6,3,2)\).</div></li><li><strong class="st">Escrever a equação com d desconhecido</strong><div>\[6x+3y+2z+d=0\]</div></li><li><strong class="st">Calcular d usando A(1, 0, 0)</strong><div>\[6\cdot1+3\cdot0+2\cdot0+d=0\ \Rightarrow\ d=-6\]</div></li><li><strong class="st">Conferir B e C</strong><div>\(B\): \(0+6+0-6=0\) \(\checkmark\). \(C\): \(0+0+6-6=0\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(6x+3y+2z-6=0\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Ache o plano que passa por \(P(2,-1,3)\) e é perpendicular à reta de diretor \(\vec v=(1,-2,4)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identificar o vetor normal</strong><div>A reta é perpendicular ao plano, então o diretor dela serve de normal: \(\vec n=\vec v=(1,-2,4)\).</div></li><li><strong class="st">Escrever a equação</strong><div>\[x-2y+4z+d=0\]</div></li><li><strong class="st">Substituir P(2, −1, 3)</strong><div>\[2-2(-1)+4(3)+d=0\ \Rightarrow\ 2+2+12+d=0\ \Rightarrow\ d=-16\]</div></li><li><strong class="st">Equação final</strong><div>\[x-2y+4z-16=0\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x-2y+4z-16=0\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule o ângulo entre \(\pi_1:2x-y+z-1=0\) e \(\pi_2:x+y+2z+3=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetores normais</strong><div>Vêm dos coeficientes de \(x,y,z\): \(\vec n_1=(2,-1,1)\) e \(\vec n_2=(1,1,2)\).</div></li><li><strong class="st">Produto escalar</strong><div>\[\vec n_1\cdot\vec n_2=2\cdot1+(-1)\cdot1+1\cdot2=2-1+2=3\]</div></li><li><strong class="st">Módulos</strong><div>\[|\vec n_1|=\sqrt{4+1+1}=\sqrt6,\qquad|\vec n_2|=\sqrt{1+1+4}=\sqrt6\]</div></li><li><strong class="st">Fórmula do ângulo</strong><div>\[\cos\theta=\frac{|3|}{\sqrt6\cdot\sqrt6}=\frac36=\frac12\ \Rightarrow\ \theta=60^\circ\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\theta=60^\circ\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Encontre a interseção da reta \(x=1+t,\ y=2t,\ z=3-t\) com o plano \(x+y+z-10=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir a reta na equação do plano</strong><div>\[(1+t)+(2t)+(3-t)-10=0\]</div></li><li><strong class="st">Agrupar os termos</strong><div>Termos com \(t\): \(t+2t-t=2t\). Números: \(1+3-10=-6\). \[2t-6=0\]</div></li><li><strong class="st">Achar t</strong><div>\[2t=6\ \Rightarrow\ t=3\]</div></li><li><strong class="st">Voltar às equações da reta</strong><div>\[x=1+3=4,\qquad y=2\cdot3=6,\qquad z=3-3=0\]</div></li><li><strong class="st">Conferir no plano</strong><div>\(4+6+0-10=0\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(I(4,6,0)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Determine a reta interseção dos planos \(x+y+z=1\) e \(x-y+z=3\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetores normais</strong><div>\(\vec n_1=(1,1,1)\) e \(\vec n_2=(1,-1,1)\).</div></li><li><strong class="st">Diretor da reta</strong><div>\[\vec n_1\times\vec n_2=\begin{vmatrix}\vec i&\vec j&\vec k\\1&1&1\\1&-1&1\end{vmatrix}\] \[\begin{aligned}\vec i:&\quad 1\cdot1-1\cdot(-1)=2\\\vec j:&\quad -(1\cdot1-1\cdot1)=0\\\vec k:&\quad 1\cdot(-1)-1\cdot1=-2\end{aligned}\] Obtemos \((2,0,-2)\). Dividindo por 2, \(\vec v=(1,0,-1)\).</div></li><li><strong class="st">Achar um ponto comum</strong><div>Fazemos \(z=0\): \[\begin{cases}x+y=1\\x-y=3\end{cases}\]</div></li><li><strong class="st">Resolver o sistema</strong><div>Somando as equações: \(2x=4\), então \(x=2\). Na primeira: \(2+y=1\), então \(y=-1\). O ponto é \((2,-1,0)\).</div></li><li><strong class="st">Montar a equação da reta</strong><div>\[(x,y,z)=(2,-1,0)+t(1,0,-1)\]</div></li><li><strong class="st">Conferir</strong><div>Um ponto genérico é \((2+t,-1,-t)\). No 1º plano: \(2+t-1-t=1\) \(\checkmark\). No 2º: \(2+t+1-t=3\) \(\checkmark\)</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(r:(2,-1,0)+t(1,0,-1)\)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 146–156</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 7 ============ -->
+<section class="view" id="v-cap-7" data-title="Distâncias" data-n="7" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 7 · p. 157–166 do livro</div>
+    <h1>Distâncias</h1>
+    <p>Todas as distâncias deste capítulo saem de três ferramentas já vistas: módulo, produto vetorial (área) e produto misto (volume).</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-7-1" data-t="7.1">
+    <header><span class="tnum">7.1</span><h2>Distância entre dois pontos</h2></header>
+    <div class="formula"><span class="lbl">Ponto a ponto</span>\[ d(P_1,P_2)=|\vec{P_1P_2}|=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2} \]</div>
+  </article>
+
+  <article class="topic" id="t-7-2" data-t="7.2">
+    <header><span class="tnum">7.2</span><h2>Distância de um ponto a uma reta</h2></header>
+    <p>Seja \(A\) um ponto da reta e \(\vec v\) seu diretor. O paralelogramo de lados \(\vec v\) e \(\vec{AP_0}\) tem área \(|\vec v\times\vec{AP_0}|\) e base \(|\vec v|\). A altura é a distância procurada.</p>
+    <div class="formula"><span class="lbl">Ponto a reta</span>\[ d(P_0,r)=\frac{|\vec v\times\vec{AP_0}|}{|\vec v|} \]</div>
+  </article>
+
+  <article class="topic" id="t-7-3" data-t="7.3">
+    <header><span class="tnum">7.3</span><h2>Distância de ponto a plano</h2></header>
+    <p>É o comprimento da projeção de \(\vec{AP_0}\) (com \(A\in\pi\)) sobre o vetor normal. O resultado é a fórmula abaixo, onde basta substituir o ponto na equação do plano.</p>
+    <div class="formula"><span class="lbl">Ponto a plano</span>\[ d(P_0,\pi)=\frac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}} \]</div>
+    <div class="formula"><span class="lbl">Entre planos paralelos ax+by+cz+d₁=0 e ax+by+cz+d₂=0</span>\[ d(\pi_1,\pi_2)=\frac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}} \]</div>
+    <p class="note">Distância de uma reta paralela a um plano: escolha qualquer ponto da reta e calcule sua distância ao plano. Entre planos paralelos vale o mesmo, desde que os coeficientes \(a,b,c\) das duas equações sejam iguais.</p>
+  </article>
+
+  <article class="topic" id="t-7-4" data-t="7.4">
+    <header><span class="tnum">7.4</span><h2>Distância entre duas retas</h2></header>
+    <ul>
+      <li><b>Concorrentes:</b> distância zero.</li>
+      <li><b>Paralelas:</b> distância de um ponto de uma até a outra (fórmula 7.2).</li>
+      <li><b>Reversas:</b> o paralelepípedo formado por \(\vec v_1,\vec v_2,\vec{A_1A_2}\) tem volume \(|(\vec v_1,\vec v_2,\vec{A_1A_2})|\) e base \(|\vec v_1\times\vec v_2|\); a altura é a distância.</li>
+    </ul>
+    <div class="formula"><span class="lbl">Retas reversas</span>\[ d(r_1,r_2)=\frac{|(\vec v_1,\vec v_2,\vec{A_1A_2})|}{|\vec v_1\times\vec v_2|} \]</div>
+  </article>
+
+  <section class="acts" id="a-7">
+    <h2>Atividades do capítulo 7</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Calcule a distância entre \(A(1,2,-1)\) e \(B(3,-4,2)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Vetor AB</strong><div>\[\vec{AB}=(3-1,\ -4-2,\ 2-(-1))=(2,-6,3)\]</div></li><li><strong class="st">Elevar ao quadrado e somar</strong><div>\[2^2+(-6)^2+3^2=4+36+9=49\]</div></li><li><strong class="st">Raiz quadrada</strong><div>\[d(A,B)=\sqrt{49}=7\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(7\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Calcule a distância do ponto \(P(1,2,3)\) ao eixo \(Ox\) usando a fórmula de ponto a reta.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Descrever o eixo Ox como reta</strong><div>Passa por \(A(0,0,0)\) com diretor \(\vec v=(1,0,0)\).</div></li><li><strong class="st">Vetor AP</strong><div>\[\vec{AP}=P-A=(1,2,3)\]</div></li><li><strong class="st">Produto vetorial</strong><div>\[\vec v\times\vec{AP}=\begin{vmatrix}\vec i&\vec j&\vec k\\1&0&0\\1&2&3\end{vmatrix}\] \[\begin{aligned}\vec i:&\quad 0\cdot3-0\cdot2=0\\\vec j:&\quad -(1\cdot3-0\cdot1)=-3\\\vec k:&\quad 1\cdot2-0\cdot1=2\end{aligned}\] Resultado: \((0,-3,2)\).</div></li><li><strong class="st">Módulos</strong><div>\[|\vec v\times\vec{AP}|=\sqrt{0+9+4}=\sqrt{13},\qquad|\vec v|=1\]</div></li><li><strong class="st">Aplicar a fórmula</strong><div>\[d(P,Ox)=\frac{|\vec v\times\vec{AP}|}{|\vec v|}=\frac{\sqrt{13}}{1}=\sqrt{13}\approx3{,}61\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\sqrt{13}\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Calcule a distância de \(P(2,1,3)\) ao plano \(2x-y+2z+4=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identificar os dados</strong><div>\(a=2,\ b=-1,\ c=2,\ d=4\) e \((x_0,y_0,z_0)=(2,1,3)\).</div></li><li><strong class="st">Fórmula</strong><div>\[d=\frac{|ax_0+by_0+cz_0+d|}{\sqrt{a^2+b^2+c^2}}\]</div></li><li><strong class="st">Numerador</strong><div>\[|2\cdot2+(-1)\cdot1+2\cdot3+4|=|4-1+6+4|=|13|=13\]</div></li><li><strong class="st">Denominador</strong><div>\[\sqrt{2^2+(-1)^2+2^2}=\sqrt{4+1+4}=\sqrt9=3\]</div></li><li><strong class="st">Resultado</strong><div>\[d=\frac{13}{3}\approx4{,}33\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(13/3\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Calcule a distância entre os planos \(2x+2y-z+1=0\) e \(2x+2y-z-8=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Verificar o paralelismo</strong><div>Os dois planos têm o mesmo vetor normal \((2,2,-1)\) e termos independentes diferentes (\(d_1=1\), \(d_2=-8\)). Logo são paralelos e distintos.</div></li><li><strong class="st">Fórmula</strong><div>\[d(\pi_1,\pi_2)=\frac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}\]</div></li><li><strong class="st">Numerador</strong><div>\[|1-(-8)|=|1+8|=9\]</div></li><li><strong class="st">Denominador</strong><div>\[\sqrt{2^2+2^2+(-1)^2}=\sqrt{4+4+1}=\sqrt9=3\]</div></li><li><strong class="st">Resultado</strong><div>\[d=\frac93=3\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(3\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Calcule a distância entre as retas reversas \(r_1:(1,0,0)+t(1,1,1)\) e \(r_2:(0,1,2)+h(1,-1,0)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dados e fórmula</strong><div>\(A_1(1,0,0)\), \(\vec v_1=(1,1,1)\), \(A_2(0,1,2)\), \(\vec v_2=(1,-1,0)\). \[d=\frac{|(\vec v_1,\vec v_2,\vec{A_1A_2})|}{|\vec v_1\times\vec v_2|}\]</div></li><li><strong class="st">Vetor entre os pontos</strong><div>\[\vec{A_1A_2}=(-1,1,2)\]</div></li><li><strong class="st">Produto vetorial</strong><div>\[\vec v_1\times\vec v_2=\begin{vmatrix}\vec i&\vec j&\vec k\\1&1&1\\1&-1&0\end{vmatrix}\] \[\begin{aligned}\vec i:&\quad 1\cdot0-1\cdot(-1)=1\\\vec j:&\quad -(1\cdot0-1\cdot1)=1\\\vec k:&\quad 1\cdot(-1)-1\cdot1=-2\end{aligned}\] Resultado: \((1,1,-2)\).</div></li><li><strong class="st">Produto misto</strong><div>Como o produto misto é \(\vec{A_1A_2}\cdot(\vec v_1\times\vec v_2)\): \[(-1)(1)+(1)(1)+(2)(-2)=-1+1-4=-4\]</div></li><li><strong class="st">Módulo do produto vetorial</strong><div>\[\sqrt{1^2+1^2+(-2)^2}=\sqrt6\]</div></li><li><strong class="st">Resultado e racionalização</strong><div>\[d=\frac{|-4|}{\sqrt6}=\frac{4}{\sqrt6}\cdot\frac{\sqrt6}{\sqrt6}=\frac{4\sqrt6}{6}=\frac{2\sqrt6}{3}\approx1{,}63\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\tfrac{4}{\sqrt6}=\tfrac{2\sqrt6}{3}\)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 163–166</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 8 ============ -->
+<section class="view" id="v-cap-8" data-title="Cônicas" data-n="8" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 8 · p. 167–222 do livro</div>
+    <h1>Cônicas</h1>
+    <p>Parábola, elipse e hipérbole: curvas obtidas cortando um cone duplo por um plano. Cada uma é definida por uma propriedade de distâncias a focos.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-8-1" data-t="8.1">
+    <header><span class="tnum">8.1</span><h2>As seções cônicas</h2></header>
+    <p>Girando uma reta (geratriz) em torno de outra que a corta (eixo), obtém-se uma superfície cônica de duas folhas. Cortando-a por um plano que não passa pelo vértice:</p>
+    <ul>
+      <li>plano paralelo a uma geratriz: <b>parábola</b>;</li>
+      <li>plano oblíquo que corta só uma folha: <b>elipse</b> (perpendicular ao eixo: <b>circunferência</b>);</li>
+      <li>plano que corta as duas folhas: <b>hipérbole</b>.</li>
+    </ul>
+    <p>Se o plano passa pelo vértice, surgem as cônicas <b>degeneradas</b>: um ponto, uma reta ou um par de retas.</p>
+  </article>
+
+  <div class="part">Parábola</div>
+  <article class="topic" id="t-8-2" data-t="8.2">
+    <header><span class="tnum">8.2</span><h2>Parábola: definição, elementos e equações reduzidas</h2></header>
+    <p><b>Definição:</b> conjunto dos pontos equidistantes de um ponto fixo \(F\) (foco) e de uma reta fixa \(d\) (diretriz). <b>Elementos:</b> foco \(F\), diretriz \(d\), eixo (reta por \(F\) perpendicular a \(d\)), vértice \(V\) (ponto médio entre \(F\) e \(d\)) e o parâmetro \(p\) (distância de \(F\) a \(d\), com sinal).</p>
+    <div class="formula"><span class="lbl">Definição</span>\[ d(P,F)=d(P,d) \]</div>
+    <div class="formula"><span class="lbl">Reduzidas (vértice na origem)</span>\[ \begin{array}{lll} \text{eixo } Oy: & x^2=2py, & F\left(0,\tfrac p2\right),\ \ d: y=-\tfrac p2\\[4pt] \text{eixo } Ox: & y^2=2px, & F\left(\tfrac p2,0\right),\ \ d: x=-\tfrac p2 \end{array} \]</div>
+    <p class="note">O sinal de \(p\) indica a concavidade: em \(x^2=2py\), \(p>0\) abre para cima e \(p<0\) para baixo; em \(y^2=2px\), \(p>0\) abre para a direita.</p>
+    <div class="example"><b>Exemplo</b><p>\(x^2=-12y\): \(2p=-12\Rightarrow p=-6\). Foco \(F(0,-3)\), diretriz \(y=3\), concavidade para baixo.</p></div>
+  </article>
+
+  <article class="topic" id="t-8-3" data-t="8.3">
+    <header><span class="tnum">8.3</span><h2>Parábola: translação de eixos e outras formas</h2></header>
+    <p>Com vértice em \(V(h,k)\), troca-se \(x\) por \(x-h\) e \(y\) por \(y-k\). Desenvolvendo a forma padrão chega-se à forma explícita conhecida do ensino médio.</p>
+    <div class="formula"><span class="lbl">Vértice V(h, k)</span>\[ (x-h)^2=2p(y-k)\quad(\text{eixo vertical}),\qquad (y-k)^2=2p(x-h)\quad(\text{eixo horizontal}) \]</div>
+    <div class="formula"><span class="lbl">Forma explícita</span>\[ y=ax^2+bx+c\ \ (\text{eixo vertical}),\qquad x=ay^2+by+c\ \ (\text{eixo horizontal}) \]</div>
+    <p>Para voltar da forma geral à padrão, <b>complete o quadrado</b>. Ex.: \(y=x^2-4x+1\Rightarrow y+3=(x-2)^2\), vértice \(V(2,-3)\), \(2p=1\).</p>
+  </article>
+
+  <article class="topic" id="t-8-4" data-t="8.4">
+    <header><span class="tnum">8.4</span><h2>Parábola: equações paramétricas</h2></header>
+    <div class="formula"><span class="lbl">Paramétricas (vértice na origem)</span>\[ x^2=2py:\ \begin{cases}x=t\\ y=\dfrac{1}{2p}t^2\end{cases}\qquad y^2=2px:\ \begin{cases}x=\dfrac{1}{2p}t^2\\ y=t\end{cases}\qquad t\in\mathbb R \]</div>
+    <p>Com vértice \(V(h,k)\), basta somar \(h\) e \(k\): por exemplo, \(x=h+t,\ y=k+\tfrac{1}{2p}t^2\).</p>
+  </article>
+
+  <div class="part">Elipse</div>
+  <article class="topic" id="t-8-5" data-t="8.5">
+    <header><span class="tnum">8.5</span><h2>Elipse: definição, elementos e equações reduzidas</h2></header>
+    <p><b>Definição:</b> conjunto dos pontos cuja soma das distâncias a dois pontos fixos \(F_1,F_2\) (focos) é constante, igual a \(2a\), com \(2a>2c=d(F_1,F_2)\).</p>
+    <p><b>Elementos:</b> centro \(C\); distância focal \(2c\); eixo maior \(A_1A_2=2a\); eixo menor \(B_1B_2=2b\); vértices \(A_1,A_2,B_1,B_2\); excentricidade \(e=c/a\), com \(0<e<1\). Elipses com \(e\) perto de 0 são quase circulares; com \(e\) perto de 1, achatadas.</p>
+    <div class="formula"><span class="lbl">Definição e relação notável</span>\[ d(P,F_1)+d(P,F_2)=2a,\qquad a^2=b^2+c^2,\qquad e=\frac ca \]</div>
+    <div class="formula"><span class="lbl">Reduzidas (centro na origem, a > b)</span>\[ \frac{x^2}{a^2}+\frac{y^2}{b^2}=1\ \ (\text{eixo maior em }Ox),\qquad \frac{x^2}{b^2}+\frac{y^2}{a^2}=1\ \ (\text{eixo maior em }Oy) \]</div>
+    <p class="note">O maior denominador é sempre \(a^2\) e indica o eixo que contém os focos. A circunferência é a elipse com \(a=b\) (\(e=0\)).</p>
+    <div class="example"><b>Exemplo</b><p>\(4x^2+y^2=16\Rightarrow\dfrac{x^2}{4}+\dfrac{y^2}{16}=1\): \(a=4\) (eixo \(Oy\)), \(b=2\), \(c=\sqrt{12}=2\sqrt3\). Focos \((0,\pm2\sqrt3)\), \(e=\tfrac{\sqrt3}{2}\).</p></div>
+  </article>
+
+  <article class="topic" id="t-8-6" data-t="8.6">
+    <header><span class="tnum">8.6</span><h2>Elipse: outras formas e paramétricas</h2></header>
+    <div class="formula"><span class="lbl">Centro C(h, k)</span>\[ \frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1\qquad\text{ou}\qquad\frac{(x-h)^2}{b^2}+\frac{(y-k)^2}{a^2}=1 \]</div>
+    <p>A forma geral \(Ax^2+Cy^2+Dx+Ey+F=0\), com \(A\) e \(C\) de mesmo sinal, volta à forma padrão completando quadrados.</p>
+    <div class="formula"><span class="lbl">Paramétricas</span>\[ \begin{cases}x=h+a\cos\theta\\ y=k+b\operatorname{sen}\theta\end{cases}\ (\text{eixo maior horizontal}),\qquad 0\le\theta\le2\pi \]</div>
+    <p class="note">Com eixo maior vertical, troque: \(x=h+b\cos\theta,\ y=k+a\operatorname{sen}\theta\).</p>
+  </article>
+
+  <div class="part">Hipérbole</div>
+  <article class="topic" id="t-8-7" data-t="8.7">
+    <header><span class="tnum">8.7</span><h2>Hipérbole: definição, elementos e equações reduzidas</h2></header>
+    <p><b>Definição:</b> conjunto dos pontos cuja diferença (em módulo) das distâncias aos focos \(F_1,F_2\) é constante, igual a \(2a\), com \(0<2a<2c\).</p>
+    <p><b>Elementos:</b> centro \(C\); focos; distância focal \(2c\); vértices \(A_1,A_2\); eixo real \(2a\); eixo imaginário \(2b\); excentricidade \(e=c/a>1\); assíntotas (retas das quais os ramos se aproximam). Se \(a=b\), a hipérbole é <b>equilátera</b> e suas assíntotas são perpendiculares.</p>
+    <div class="formula"><span class="lbl">Definição e relação notável</span>\[ |d(P,F_1)-d(P,F_2)|=2a,\qquad c^2=a^2+b^2,\qquad e=\frac ca \]</div>
+    <div class="formula"><span class="lbl">Reduzidas (centro na origem)</span>\[ \frac{x^2}{a^2}-\frac{y^2}{b^2}=1\ \ (\text{eixo real }Ox),\qquad \frac{y^2}{a^2}-\frac{x^2}{b^2}=1\ \ (\text{eixo real }Oy) \]</div>
+    <div class="formula"><span class="lbl">Assíntotas</span>\[ y=\pm\frac bax\ \ (\text{eixo real }Ox),\qquad y=\pm\frac abx\ \ (\text{eixo real }Oy) \]</div>
+    <p class="note">Na hipérbole, \(a^2\) acompanha o termo <b>positivo</b>, não necessariamente o maior denominador. O retângulo de lados \(2a\) e \(2b\) centrado em \(C\) ajuda a desenhar as assíntotas (são suas diagonais).</p>
+  </article>
+
+  <article class="topic" id="t-8-8" data-t="8.8">
+    <header><span class="tnum">8.8</span><h2>Hipérbole: outras formas e paramétricas</h2></header>
+    <div class="formula"><span class="lbl">Centro C(h, k)</span>\[ \frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1\qquad\text{ou}\qquad\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1 \]</div>
+    <p>A forma geral \(Ax^2+Cy^2+Dx+Ey+F=0\) com \(A\) e \(C\) de sinais contrários representa uma hipérbole (ou um par de retas, caso degenerado).</p>
+    <div class="formula"><span class="lbl">Paramétricas</span>\[ \begin{cases}x=h+a\sec\theta\\ y=k+b\tan\theta\end{cases}\ (\text{eixo real horizontal}),\qquad \begin{cases}x=h+b\tan\theta\\ y=k+a\sec\theta\end{cases}\ (\text{eixo real vertical}) \]</div>
+    <p class="note">Vêm da identidade \(\sec^2\theta-\tan^2\theta=1\), assim como as da elipse vêm de \(\cos^2\theta+\operatorname{sen}^2\theta=1\).</p>
+  </article>
+
+  <article class="topic" id="t-8-9" data-t="8.9">
+    <header><span class="tnum">8.9</span><h2>Curiosidades: a propriedade de reflexão</h2></header>
+    <ul>
+      <li><b>Parábola:</b> raios que saem do foco refletem paralelos ao eixo, e raios paralelos ao eixo convergem no foco. É o princípio de faróis, antenas parabólicas e espelhos de telescópio.</li>
+      <li><b>Elipse:</b> um raio que sai de um foco reflete passando pelo outro foco. É usado em salas de sussurro e em equipamentos médicos que concentram ondas.</li>
+      <li><b>Hipérbole:</b> um raio dirigido a um foco reflete em direção ao outro. Telescópios combinam espelhos parabólicos e hiperbólicos; sistemas de navegação usam diferenças de distância (hipérboles) para localizar posições.</li>
+      <li>As órbitas dos planetas são elipses de excentricidade pequena (Terra ≈ 0,02).</li>
+    </ul>
+  </article>
+
+  <section class="acts" id="a-8">
+    <h2>Atividades do capítulo 8</h2>
+    <p>Clique no enunciado para ver a resolução.</p>
+    <details class="ex"><summary><span class="q">1</span><span>Determine o foco e a diretriz da parábola \(y^2=8x\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identificar a forma</strong><div>\(y^2=8x\) é do tipo \(y^2=2px\): o eixo é \(Ox\) e o vértice é a origem.</div></li><li><strong class="st">Calcular p</strong><div>Comparando os coeficientes: \[2p=8\ \Rightarrow\ p=4\]</div></li><li><strong class="st">Foco</strong><div>\[F\left(\tfrac p2,0\right)=\left(\tfrac42,0\right)=(2,0)\]</div></li><li><strong class="st">Diretriz</strong><div>\[x=-\tfrac p2=-2\] Como \(p>0\), a parábola abre para a direita.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(F(2,0)\), \(d: x=-2\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>Ache a equação da parábola de vértice \(V(2,-1)\) e foco \(F(2,1)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Descobrir o eixo</strong><div>\(V(2,-1)\) e \(F(2,1)\) têm o mesmo \(x\). O eixo é vertical e a forma é \((x-h)^2=2p(y-k)\).</div></li><li><strong class="st">Distância do vértice ao foco</strong><div>\[d(V,F)=|1-(-1)|=2\]</div></li><li><strong class="st">Calcular p</strong><div>A distância \(VF\) é \(\tfrac p2\). O foco está acima do vértice, então \(p>0\): \[\frac p2=2\ \Rightarrow\ p=4\]</div></li><li><strong class="st">Substituir h = 2, k = −1, p = 4</strong><div>\[(x-2)^2=2\cdot4\,(y-(-1))\ \Rightarrow\ (x-2)^2=8(y+1)\]</div></li><li><strong class="st">Diretriz (complemento)</strong><div>\[y=k-\frac p2=-1-2=-3\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\((x-2)^2=8(y+1)\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>Determine os elementos da elipse \(9x^2+25y^2=225\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Reduzir a equação</strong><div>Dividimos os dois lados por 225: \[\frac{9x^2}{225}+\frac{25y^2}{225}=1\ \Rightarrow\ \frac{x^2}{25}+\frac{y^2}{9}=1\]</div></li><li><strong class="st">Achar a e b</strong><div>O maior denominador é \(a^2\) e está sob \(x^2\), então o eixo maior está em \(Ox\). \[a^2=25\Rightarrow a=5,\qquad b^2=9\Rightarrow b=3\]</div></li><li><strong class="st">Achar c</strong><div>\[a^2=b^2+c^2\ \Rightarrow\ c^2=25-9=16\ \Rightarrow\ c=4\]</div></li><li><strong class="st">Focos e vértices</strong><div>Focos \((\pm c,0)=(\pm4,0)\). Vértices \((\pm a,0)=(\pm5,0)\) e \((0,\pm b)=(0,\pm3)\).</div></li><li><strong class="st">Eixos e excentricidade</strong><div>Eixo maior \(2a=10\), eixo menor \(2b=6\), distância focal \(2c=8\). \[e=\frac ca=\frac45=0{,}8\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Focos \((\pm4,0)\), vértices \((\pm5,0)\) e \((0,\pm3)\), eixos 10 e 6, \(e=4/5\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>Determine focos, excentricidade e assíntotas da hipérbole \(\dfrac{x^2}{16}-\dfrac{y^2}{9}=1\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Achar a e b</strong><div>O termo positivo é o de \(x^2\), então o eixo real está em \(Ox\). \[a^2=16\Rightarrow a=4,\qquad b^2=9\Rightarrow b=3\]</div></li><li><strong class="st">Achar c</strong><div>Na hipérbole: \[c^2=a^2+b^2=16+9=25\ \Rightarrow\ c=5\]</div></li><li><strong class="st">Focos</strong><div>\[(\pm c,0)=(\pm5,0)\]</div></li><li><strong class="st">Excentricidade</strong><div>\[e=\frac ca=\frac54=1{,}25\]</div></li><li><strong class="st">Assíntotas</strong><div>\[y=\pm\frac bax=\pm\frac34x\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Focos \((\pm5,0)\), \(e=5/4\), assíntotas \(y=\pm\tfrac34x\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>Identifique a cônica \(x^2+4y^2-6x+16y+21=0\) e seus elementos.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Agrupar x e y</strong><div>\[(x^2-6x)+(4y^2+16y)=-21\]</div></li><li><strong class="st">Colocar o 4 em evidência</strong><div>\[(x^2-6x)+4(y^2+4y)=-21\]</div></li><li><strong class="st">Completar os quadrados</strong><div>Para \(x\): \(\left(\tfrac{-6}{2}\right)^2=9\). Para \(y\): \(\left(\tfrac42\right)^2=4\). O 4 de dentro do parêntese está multiplicado por 4, então soma-se 16 do outro lado: \[(x^2-6x+9)+4(y^2+4y+4)=-21+9+16\]</div></li><li><strong class="st">Fatorar</strong><div>\[(x-3)^2+4(y+2)^2=4\]</div></li><li><strong class="st">Dividir por 4</strong><div>\[\frac{(x-3)^2}{4}+\frac{(y+2)^2}{1}=1\] É uma elipse de centro \((3,-2)\).</div></li><li><strong class="st">Elementos</strong><div>\(a^2=4\Rightarrow a=2\) e \(b^2=1\Rightarrow b=1\). \[c^2=a^2-b^2=4-1=3\ \Rightarrow\ c=\sqrt3\] O eixo maior é horizontal. Os focos são \((h\pm c,\,k)=(3\pm\sqrt3,-2)\). Os vértices são \((1,-2)\), \((5,-2)\), \((3,-3)\) e \((3,-1)\). \[e=\frac ca=\frac{\sqrt3}{2}\approx0{,}866\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Elipse de centro \((3,-2)\), focos \((3\pm\sqrt3,-2)\), \(e=\tfrac{\sqrt3}{2}\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">6</span><span>Escreva equações paramétricas da elipse da atividade 5.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Dados da atividade 5</strong><div>\(h=3,\ k=-2,\ a=2,\ b=1\), com eixo maior horizontal.</div></li><li><strong class="st">Forma paramétrica</strong><div>\[x=h+a\cos\theta,\qquad y=k+b\operatorname{sen}\theta\]</div></li><li><strong class="st">Substituir</strong><div>\[\begin{cases}x=3+2\cos\theta\\y=-2+\operatorname{sen}\theta\end{cases}\qquad0\le\theta\le2\pi\]</div></li><li><strong class="st">Conferir</strong><div>\(\cos\theta=\dfrac{x-3}{2}\) e \(\operatorname{sen}\theta=y+2\). Como \(\cos^2\theta+\operatorname{sen}^2\theta=1\): \[\frac{(x-3)^2}{4}+(y+2)^2=1\quad\checkmark\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=3+2\cos\theta,\ y=-2+\operatorname{sen}\theta\)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 181–186 (parábola)</span><span>p. 199–202 (elipse)</span><span>p. 214–219 (hipérbole)</span></div>
+  </section>
+</section>
+
+<!-- ============ CAPÍTULO 9 ============ -->
+<section class="view" id="v-cap-9" data-title="Superfícies quádricas" data-n="9" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Capítulo 9 · p. 223–242 do livro</div>
+    <h1>Superfícies quádricas</h1>
+    <p>A versão espacial das cônicas: superfícies dadas por equações do 2º grau em \(x,y,z\). O livro as obtém primeiro como superfícies de revolução.</p>
+    <div class="toc"></div>
+  </div>
+
+  <article class="topic" id="t-9-1" data-t="9.1">
+    <header><span class="tnum">9.1</span><h2>Introdução e traços</h2></header>
+    <p>Uma quádrica é o conjunto de pontos que satisfaz uma equação do 2º grau em três variáveis. Para reconhecê-la, estude os <b>traços</b>: as curvas de interseção com os planos coordenados e com planos paralelos a eles (\(x=k\), \(y=k\), \(z=k\)). Cada traço é uma cônica.</p>
+    <div class="formula"><span class="lbl">Equação geral</span>\[ ax^2+by^2+cz^2+2dxy+2exz+2fyz+mx+ny+pz+q=0 \]</div>
+  </article>
+
+  <article class="topic" id="t-9-2" data-t="9.2">
+    <header><span class="tnum">9.2</span><h2>Superfícies de revolução</h2></header>
+    <p>Girando uma curva plana (geratriz) em torno de uma reta do seu plano (eixo), cada ponto descreve uma circunferência. Regra prática: na equação da curva, mantenha a variável do eixo e substitua a outra pela raiz da soma dos quadrados das duas variáveis restantes.</p>
+    <div class="formula"><span class="lbl">Rotação em torno de Oz de uma curva do plano yz</span>\[ f(y,z)=0\ \longrightarrow\ f\!\left(\pm\sqrt{x^2+y^2},\ z\right)=0 \]</div>
+    <div class="example"><b>Exemplo</b><p>A parábola \(z=y^2\) (plano \(yz\)) girando em torno de \(Oz\) gera \(z=x^2+y^2\), um paraboloide de revolução.</p></div>
+  </article>
+
+  <article class="topic" id="t-9-3" data-t="9.3">
+    <header><span class="tnum">9.3</span><h2>Elipsoides</h2></header>
+    <p>Todos os traços são elipses (ou vazios). Se dois dos semieixos são iguais, é um elipsoide de revolução; se os três são iguais, uma esfera.</p>
+    <div class="formula"><span class="lbl">Elipsoide e esfera</span>\[ \frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1,\qquad (x-h)^2+(y-k)^2+(z-l)^2=r^2 \]</div>
+  </article>
+
+  <article class="topic" id="t-9-4" data-t="9.4">
+    <header><span class="tnum">9.4</span><h2>Hiperboloides</h2></header>
+    <p>A quantidade de sinais negativos (com o 2º membro igual a 1) diz quantas folhas há. O eixo é o da variável de sinal diferente.</p>
+    <div class="formula"><span class="lbl">Uma folha (um sinal −) e duas folhas (dois sinais −), ao longo de Oz</span>\[ \frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1,\qquad -\frac{x^2}{a^2}-\frac{y^2}{b^2}+\frac{z^2}{c^2}=1 \]</div>
+    <div class="tbl"><table>
+      <thead><tr><th>Sinais dos termos</th><th>Superfície</th><th>Eixo</th></tr></thead>
+      <tbody>
+        <tr><td>\(-\,+\,+\) / \(+\,-\,+\) / \(+\,+\,-\)</td><td>Hiperboloide de uma folha</td><td>\(Ox\) / \(Oy\) / \(Oz\)</td></tr>
+        <tr><td>\(+\,-\,-\) / \(-\,+\,-\) / \(-\,-\,+\)</td><td>Hiperboloide de duas folhas</td><td>\(Ox\) / \(Oy\) / \(Oz\)</td></tr>
+      </tbody>
+    </table></div>
+  </article>
+
+  <article class="topic" id="t-9-5" data-t="9.5">
+    <header><span class="tnum">9.5</span><h2>Paraboloides</h2></header>
+    <p>Uma variável aparece no 1º grau; ela indica o eixo. No <b>elíptico</b>, os traços perpendiculares ao eixo são elipses. No <b>hiperbólico</b> (sela), são hipérboles, e os outros traços são parábolas com concavidades opostas.</p>
+    <div class="formula"><span class="lbl">Elíptico e hiperbólico, ao longo de Oz</span>\[ z=\frac{x^2}{a^2}+\frac{y^2}{b^2},\qquad z=\frac{y^2}{b^2}-\frac{x^2}{a^2} \]</div>
+  </article>
+
+  <article class="topic" id="t-9-6" data-t="9.6">
+    <header><span class="tnum">9.6</span><h2>Superfícies cônicas</h2></header>
+    <p>Geradas pela rotação de uma reta que corta o eixo (vértice na origem). Os traços em \(z=k\neq0\) são elipses; em \(z=0\), apenas a origem.</p>
+    <div class="formula"><span class="lbl">Superfície cônica elíptica, eixo Oz</span>\[ z^2=\frac{x^2}{a^2}+\frac{y^2}{b^2} \]</div>
+  </article>
+
+  <article class="topic" id="t-9-7" data-t="9.7">
+    <header><span class="tnum">9.7</span><h2>Superfícies cilíndricas</h2></header>
+    <p>Quando uma variável <b>não aparece</b> na equação, a superfície é um cilindro: a curva diretriz (no plano das duas variáveis presentes) é deslocada ao longo do eixo da variável ausente. O nome segue a diretriz: cilindro circular, elíptico, parabólico ou hiperbólico.</p>
+    <div class="formula"><span class="lbl">Exemplos com geratrizes paralelas a Oz</span>\[ x^2+y^2=r^2\ (\text{circular}),\quad \frac{x^2}{a^2}+\frac{y^2}{b^2}=1\ (\text{elíptico}),\quad y^2=2px\ (\text{parabólico}),\quad \frac{x^2}{a^2}-\frac{y^2}{b^2}=1\ (\text{hiperbólico}) \]</div>
+  </article>
+
+  <section class="acts" id="a-9">
+    <h2>Atividades do capítulo 9</h2>
+    <p>Identifique cada superfície e diga ao longo de qual eixo ela está. Clique para ver.</p>
+    <details class="ex"><summary><span class="q">1</span><span>\(4x^2+y^2+4z^2=16\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Deixar o 2º membro igual a 1</strong><div>Dividimos por 16: \[\frac{4x^2}{16}+\frac{y^2}{16}+\frac{4z^2}{16}=1\ \Rightarrow\ \frac{x^2}{4}+\frac{y^2}{16}+\frac{z^2}{4}=1\]</div></li><li><strong class="st">Analisar os sinais</strong><div>Os três termos quadráticos são positivos, então a superfície é um elipsoide.</div></li><li><strong class="st">Semieixos</strong><div>\(a=2\) (em \(x\)), \(b=4\) (em \(y\)), \(c=2\) (em \(z\)).</div></li><li><strong class="st">Revolução</strong><div>Como \(a=c\), o traço no plano \(y=0\) é a circunferência \(x^2+z^2=4\). É um elipsoide de revolução em torno de \(Oy\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Elipsoide de revolução em torno de \(Oy\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">2</span><span>\(x^2+y^2-z^2=1\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Contar os sinais</strong><div>A equação \(x^2+y^2-z^2=1\) tem o 2º membro igual a 1 e os sinais \(+\,+\,-\). Um sinal negativo indica hiperboloide de uma folha.</div></li><li><strong class="st">Eixo</strong><div>O termo com sinal diferente é o de \(z\), então o eixo é \(Oz\).</div></li><li><strong class="st">Traços</strong><div>\(z=k\): \(x^2+y^2=1+k^2\), circunferências. \(x=0\): \(y^2-z^2=1\), hipérbole. Como os traços perpendiculares a \(Oz\) são circunferências, é de revolução.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Hiperboloide de uma folha (de revolução) ao longo de \(Oz\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">3</span><span>\(x^2-y^2-z^2=4\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Deixar o 2º membro igual a 1</strong><div>Dividimos por 4: \[\frac{x^2}{4}-\frac{y^2}{4}-\frac{z^2}{4}=1\]</div></li><li><strong class="st">Contar os sinais</strong><div>Os sinais são \(+\,-\,-\). Dois negativos indicam hiperboloide de duas folhas.</div></li><li><strong class="st">Eixo</strong><div>O termo positivo é o de \(x\), então o eixo é \(Ox\).</div></li><li><strong class="st">Traços</strong><div>Em \(x=k\): \(y^2+z^2=k^2-4\). Só há pontos se \(|k|\ge2\). Por isso há um vão entre \(x=-2\) e \(x=2\), separando as duas folhas.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Hiperboloide de duas folhas ao longo de \(Ox\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">4</span><span>\(z=x^2+\dfrac{y^2}{4}\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Observar os graus</strong><div>Em \(z=x^2+\dfrac{y^2}{4}\), a variável \(z\) é do 1º grau e \(x,y\) são do 2º grau. É um paraboloide ao longo de \(Oz\).</div></li><li><strong class="st">Sinais</strong><div>Os dois quadrados têm o mesmo sinal, então é elíptico.</div></li><li><strong class="st">Traços</strong><div>\(z=k>0\): \(\dfrac{x^2}{k}+\dfrac{y^2}{4k}=1\), elipses. \(z=0\): só a origem. \(z\lt0\): vazio. \(x=0\): parábola \(z=\tfrac{y^2}{4}\). \(y=0\): parábola \(z=x^2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Paraboloide elíptico ao longo de \(Oz\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">5</span><span>\(z=y^2-x^2\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Observar os graus</strong><div>Em \(z=y^2-x^2\), \(z\) é do 1º grau, então é um paraboloide ao longo de \(Oz\).</div></li><li><strong class="st">Sinais</strong><div>Os quadrados têm sinais opostos, então é hiperbólico.</div></li><li><strong class="st">Traço em z = 0</strong><div>\[y^2-x^2=0\ \Rightarrow\ (y-x)(y+x)=0\ \Rightarrow\ y=x\ \text{ ou }\ y=-x\]</div></li><li><strong class="st">Outros traços</strong><div>\(x=0\): \(z=y^2\), parábola voltada para cima. \(y=0\): \(z=-x^2\), parábola voltada para baixo. \(z=k\neq0\): hipérboles. Esse comportamento forma uma sela.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Paraboloide hiperbólico (sela)</span></div></div></details>
+    <details class="ex"><summary><span class="q">6</span><span>\(x^2+z^2=9\)<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Ver qual variável falta</strong><div>Em \(x^2+z^2=9\) não aparece \(y\), então é uma superfície cilíndrica com geratrizes paralelas a \(Oy\).</div></li><li><strong class="st">Curva diretriz</strong><div>No plano \(xz\), \(x^2+z^2=3^2\) é uma circunferência de centro na origem e raio 3.</div></li><li><strong class="st">Concluir</strong><div>Para qualquer valor de \(y\), o traço é essa mesma circunferência.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">Cilindro circular com eixo \(Oy\)</span></div></div></details>
+    <details class="ex"><summary><span class="q">7</span><span>Obtenha a superfície gerada pela rotação da elipse \(\dfrac{x^2}{4}+\dfrac{y^2}{9}=1,\ z=0\) em torno de \(Oy\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identificar o eixo de rotação</strong><div>A rotação é em torno de \(Oy\). A variável \(y\) permanece igual.</div></li><li><strong class="st">Regra de substituição</strong><div>Na curva do plano \(xy\), substitui-se \(x\) pela distância ao eixo \(Oy\): \[x\ \longrightarrow\ \pm\sqrt{x^2+z^2}\]</div></li><li><strong class="st">Substituir</strong><div>\[\frac{\left(\pm\sqrt{x^2+z^2}\right)^2}{4}+\frac{y^2}{9}=1\]</div></li><li><strong class="st">Simplificar</strong><div>O quadrado elimina a raiz e o sinal: \[\frac{x^2}{4}+\frac{y^2}{9}+\frac{z^2}{4}=1\] Dois semieixos são iguais a 2, então é um elipsoide de revolução.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\dfrac{x^2+z^2}{4}+\dfrac{y^2}{9}=1\) (elipsoide de revolução)</span></div></div></details>
+    <div class="bookref">No livro, Problemas propostos: <span>p. 236–242</span></div>
+  </section>
+</section>
+
+<!-- ============ FORMULÁRIO ============ -->
+<section class="view" id="v-formulario" data-title="Formulário" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Revisão rápida</div>
+    <h1>Formulário</h1>
+    <p>Todas as fórmulas do caderno, agrupadas por capítulo. Bom para revisar antes da prova.</p>
+  </div>
+  <div id="fbox" class="view"></div>
+</section>
+
+<!-- ============ CALCULADORA ============ -->
+<section class="view" id="v-calculadora" data-title="Calculadora" hidden>
+  <div class="chap-head">
+    <div class="eyebrow">Confira suas respostas</div>
+    <h1>Calculadora</h1>
+    <p>Digite as coordenadas separadas por vírgula. Os resultados aparecem enquanto você digita.</p>
+  </div>
+
+  <div class="calc">
+    <h2>Vetores (capítulos 1 a 4)</h2>
+    <p>Para vetores do plano, use \(z=0\).</p>
+    <div class="inputs">
+      <label for="cu">u = (x, y, z)<input id="cu" value="1, 2, 3"></label>
+      <label for="cv">v = (x, y, z)<input id="cv" value="2, -1, 1"></label>
+      <label for="cw">w = (x, y, z)<input id="cw" value="0, 1, 4"></label>
+    </div>
+    <dl class="out" id="outV"></dl>
+  </div>
+
+  <div class="calc">
+    <h2>Pontos, triângulo e tetraedro</h2>
+    <div class="inputs">
+      <label for="pa">A<input id="pa" value="1, 0, 1"></label>
+      <label for="pb">B<input id="pb" value="2, 1, 3"></label>
+      <label for="pc">C<input id="pc" value="0, 2, 2"></label>
+      <label for="pd">D<input id="pd" value="1, 1, 5"></label>
+    </div>
+    <dl class="out" id="outP"></dl>
+  </div>
+
+  <div class="calc">
+    <h2>Distâncias a reta e a plano (capítulo 7)</h2>
+    <div class="inputs">
+      <label for="dp">Ponto P₀<input id="dp" value="2, 1, 3"></label>
+      <label for="dpl">Plano a, b, c, d (ax+by+cz+d=0)<input id="dpl" value="2, -1, 2, 4"></label>
+      <label for="dra">Reta r₁: ponto A₁<input id="dra" value="1, 0, 0"></label>
+      <label for="drv">Reta r₁: diretor v₁<input id="drv" value="1, 1, 1"></label>
+      <label for="drb">Reta r₂: ponto A₂<input id="drb" value="0, 1, 2"></label>
+      <label for="drw">Reta r₂: diretor v₂<input id="drw" value="1, -1, 0"></label>
+    </div>
+    <dl class="out" id="outD"></dl>
+  </div>
+
+  <div class="calc">
+    <h2>Elementos de elipse e hipérbole (capítulo 8)</h2>
+    <p>Informe os denominadores da forma reduzida com centro \((h,k)\).</p>
+    <div class="inputs">
+      <label for="ct">Tipo<select id="ct"><option value="e">Elipse</option><option value="h">Hipérbole</option></select></label>
+      <label for="cx">Denominador de (x−h)²<input id="cx" value="25"></label>
+      <label for="cy">Denominador de (y−k)²<input id="cy" value="9"></label>
+      <label for="cc">Centro h, k<input id="cc" value="0, 0"></label>
+      <label for="ch" id="chl">Hipérbole: termo positivo<select id="ch"><option value="x">em x</option><option value="y">em y</option></select></label>
+    </div>
+    <dl class="out" id="outC"></dl>
+  </div>
+</section>
+
+</div></main>
+</div>
+
+<script>
+(function(){
+  const views=[...document.querySelectorAll('.view[id^="v-"]')];
+  const chapters=views.filter(v=>v.dataset.n);
+  let prog={};
+  const lerProg=()=>{prog={};const t=Estudo.ler().topicos;Object.keys(t).forEach(id=>{if(t[id].feito)prog[id]=true;});};
+  lerProg();
+
+  /* marcações "Estudado" e "Preciso estudar" em cada tópico */
+  document.querySelectorAll('.topic').forEach(t=>t.querySelector('header').appendChild(Estudo.controles(t.id)));
+  document.addEventListener('estudo',()=>{lerProg();refresh();});
+
+  /* mini-índice de cada capítulo */
+  chapters.forEach(ch=>{
+    const toc=ch.querySelector('.toc');
+    ch.querySelectorAll('.topic').forEach(t=>{
+      const a=document.createElement('a');a.href='#'+ch.id.slice(2);a.dataset.target=t.id;
+      a.textContent=t.dataset.t+' '+t.querySelector('h2').textContent.split(':')[0];
+      a.addEventListener('click',e=>{e.preventDefault();show(ch.id.slice(2));t.scrollIntoView({behavior:'smooth',block:'start'});});
+      toc.appendChild(a);
+    });
+    const a=document.createElement('a');a.href='#';a.textContent='Atividades';
+    a.addEventListener('click',e=>{e.preventDefault();ch.querySelector('.acts').scrollIntoView({behavior:'smooth'});});
+    toc.appendChild(a);
+  });
+
+  /* índice lateral, menu mobile e cartões */
+  const nav=document.getElementById('nav'), mnav=document.getElementById('mnav'), cards=document.getElementById('cards');
+  const desc={1:'Grandezas vetoriais, operações, coordenadas, módulo e paralelismo.',2:'Ângulos, ortogonalidade, cossenos diretores, projeção, trabalho.',3:'Vetor ortogonal a dois vetores, áreas, torque.',4:'Volume do paralelepípedo e do tetraedro, coplanaridade.',5:'Equações da reta, ângulos, posições relativas.',6:'Equação geral, paramétricas, ângulos, interseções.',7:'Ponto, reta e plano: todas as distâncias.',8:'Parábola, elipse e hipérbole.',9:'Elipsoides, hiperboloides, paraboloides, cones e cilindros.'};
+  function addNav(key,label,n){
+    const li=document.createElement('li');
+    li.innerHTML='<a href="#'+key+'" data-key="'+key+'"><span class="n">'+(n||'')+'</span><span>'+label+'</span><span class="p" data-p="'+key+'"></span></a>';
+    nav.appendChild(li);
+    const o=document.createElement('option');o.value=key;o.textContent=(n?n+'. ':'')+label;mnav.appendChild(o);
+  }
+  addNav('inicio','Início','');
+  const lab1=document.createElement('li');lab1.className='navlabel';lab1.textContent='Vetores';nav.appendChild(lab1);
+  chapters.forEach(ch=>{
+    const n=ch.dataset.n;
+    if(n==='5'){const l=document.createElement('li');l.className='navlabel';l.textContent='Geometria analítica';nav.appendChild(l);}
+    addNav(ch.id.slice(2),ch.dataset.title,n);
+    const c=document.createElement('a');c.className='card';c.href='#'+ch.id.slice(2);
+    c.innerHTML='<span class="n">Capítulo '+n+' · '+ch.querySelectorAll('.topic').length+' tópicos</span><h3>'+ch.dataset.title+'</h3><p>'+desc[n]+'</p><div class="bar"><i data-bar="'+ch.id.slice(2)+'"></i></div>';
+    cards.appendChild(c);
+  });
+  const sep=document.createElement('li');sep.className='sep';nav.appendChild(sep);
+  addNav('formulario','Formulário','∑');
+  addNav('calculadora','Calculadora','=');
+  mnav.addEventListener('change',()=>{location.hash=mnav.value;});
+
+  function refresh(){
+    chapters.forEach(ch=>{
+      const key=ch.id.slice(2), ts=[...ch.querySelectorAll('.topic')];
+      const d=ts.filter(t=>prog[t.id]).length;
+      const p=nav.querySelector('[data-p="'+key+'"]');p.textContent=d+'/'+ts.length;p.classList.toggle('full',d===ts.length);
+      const b=cards.querySelector('[data-bar="'+key+'"]');b.style.width=(100*d/ts.length)+'%';
+      ch.querySelectorAll('.toc a[data-target]').forEach(a=>a.classList.toggle('done',!!prog[a.dataset.target]));
+    });
+  }
+
+  /* formulário: copia as fichas de fórmula antes do MathJax renderizar */
+  const fbox=document.getElementById('fbox');
+  chapters.forEach(ch=>{
+    const g=document.createElement('div');g.className='fgroup';
+    g.innerHTML='<h2>'+ch.dataset.n+'. '+ch.dataset.title+' <a href="#'+ch.id.slice(2)+'">ver capítulo</a></h2><div class="fgrid"></div>';
+    const grid=g.querySelector('.fgrid');
+    ch.querySelectorAll('.formula').forEach(f=>grid.appendChild(f.cloneNode(true)));
+    fbox.appendChild(g);
+  });
+
+  /* rotas */
+  function show(key){
+    if(!document.getElementById('v-'+key))key='inicio';
+    views.forEach(v=>v.hidden=(v.id!=='v-'+key));
+    nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.key===key));
+    mnav.value=key;
+    const v=document.getElementById('v-'+key);
+    document.title=(key==='inicio'?'':v.dataset.title+' · ')+'Caderno de Vetores e GA';
+    return v;
+  }
+  function route(){
+    let k=(location.hash||'#inicio').slice(1), alvo=null;
+    const el=document.getElementById(k);
+    if(el&&el.classList.contains('topic')){alvo=el;k=el.closest('.view').id.slice(2);}
+    const v=show(k);k=v.id.slice(2);
+    const nome=(v.dataset.n?v.dataset.n+'. ':'')+v.dataset.title;
+    Estudo.setContexto(k==='inicio'?null:'ga:'+k, k==='inicio'?null:{url:'index.html#'+k,titulo:nome});
+    if(alvo){const ir=()=>alvo.scrollIntoView({block:'start'});ir();window.addEventListener('load',()=>(window.MathJax?.startup?.promise||Promise.resolve()).then(ir),{once:true});}
+    else window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);
+  route();refresh();
+
+  /* busca */
+  const q=document.getElementById('q');
+  q.addEventListener('input',()=>{
+    const s=q.value.trim().toLowerCase();
+    nav.querySelectorAll('.hit').forEach(x=>x.remove());
+    if(s.length<3)return;
+    const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    const ns=norm(s);let count=0;
+    const box=document.createElement('li');box.className='hit';
+    box.innerHTML='<div class="navlabel">Resultados</div>';
+    chapters.forEach(ch=>ch.querySelectorAll('.topic').forEach(t=>{
+      if(count>=8)return;
+      if(norm(t.querySelector('h2').textContent+' '+t.textContent).includes(ns)){
+        const a=document.createElement('a');a.href='#'+ch.id.slice(2);
+        a.innerHTML='<span class="n">'+t.dataset.t+'</span><span>'+t.querySelector('h2').textContent+'</span><span></span>';
+        a.addEventListener('click',e=>{e.preventDefault();location.hash=ch.id.slice(2);setTimeout(()=>t.scrollIntoView({block:'start'}),30);});
+        box.appendChild(a);count++;
+      }
+    }));
+    if(!count)box.innerHTML+='<div class="navlabel" style="text-transform:none;letter-spacing:0">Nada encontrado.</div>';
+    nav.insertBefore(box,nav.firstChild.nextSibling);
+  });
+
+  /* ===== calculadora ===== */
+  const $=id=>document.getElementById(id);
+  const parse=s=>{const a=s.split(/[,;\s]+/).filter(Boolean).map(x=>Number(x.replace(',','.')));return a.some(isNaN)?null:a;};
+  const v3=s=>{const a=parse(s);if(!a||a.length<2||a.length>3)return null;while(a.length<3)a.push(0);return a;};
+  const add=(a,b)=>a.map((x,i)=>x+b[i]), sub=(a,b)=>a.map((x,i)=>x-b[i]), mul=(k,a)=>a.map(x=>k*x);
+  const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  const norm=a=>Math.sqrt(dot(a,a));
+  const mixed=(a,b,c)=>dot(a,cross(b,c));
+  const EPS=1e-10;
+  function num(x){if(Math.abs(x)<EPS)x=0;
+    for(const d of [1,2,3,4,5,6,8,9,10,12]){const n=x*d;if(Math.abs(n-Math.round(n))<1e-9){return d===1?String(Math.round(n)):Math.round(n)+'/'+d;}}
+    return x.toFixed(4).replace('.',',');}
+  function root(sq){ // mostra √n quando útil
+    if(Math.abs(sq)<EPS)return '0';
+    const r=Math.sqrt(sq);if(Math.abs(r-Math.round(r))<1e-9)return String(Math.round(r));
+    if(Math.abs(sq-Math.round(sq))<1e-9){let n=Math.round(sq),k=1;for(let i=Math.floor(Math.sqrt(n));i>1;i--){if(n%(i*i)===0){k=i;n=n/(i*i);break;}}
+      return (k>1?k:'')+'√'+n+' ≈ '+r.toFixed(4).replace('.',',');}
+    return r.toFixed(4).replace('.',',');}
+  const vec=a=>'('+a.map(num).join('; ')+')';
+  const deg=c=>{c=Math.max(-1,Math.min(1,c));return (Math.acos(c)*180/Math.PI).toFixed(2).replace('.',',')+'°';};
+  function out(id,rows){$(id).innerHTML=rows.map(r=>'<div'+(r[2]?' class="warn"':'')+'><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>').join('');}
+  const bad=[['Entrada','Use 2 ou 3 números separados por vírgula',1]];
+
+  function calcV(){
+    const u=v3($('cu').value),v=v3($('cv').value),w=v3($('cw').value);
+    if(!u||!v||!w)return out('outV',bad);
+    const uv=dot(u,v),nu=norm(u),nv=norm(v),c=cross(u,v),m=mixed(u,v,w);
+    const rows=[['|u|',root(dot(u,u))],['|v|',root(dot(v,v))],['u + v',vec(add(u,v))],['u − v',vec(sub(u,v))],
+      ['u · v',num(uv)]];
+    if(nu>EPS&&nv>EPS){rows.push(['Ângulo (u, v)',deg(uv/(nu*nv))]);
+      rows.push(['Versor de u',vec(mul(1/nu,u))]);
+      rows.push(['Cossenos diretores de u',u.map(x=>(x/nu).toFixed(4).replace('.',',')).join('; ')]);
+      rows.push(['proj de u sobre v',vec(mul(uv/dot(v,v),v))]);}
+    rows.push(['u ⊥ v ?',Math.abs(uv)<EPS?'sim (u · v = 0)':'não']);
+    rows.push(['u ∥ v ?',norm(c)<EPS?'sim (u × v = 0)':'não']);
+    rows.push(['u × v',vec(c)]);
+    rows.push(['Área do paralelogramo |u × v|',root(dot(c,c))]);
+    rows.push(['Área do triângulo',(norm(c)/2).toFixed(4).replace('.',',')]);
+    rows.push(['(u, v, w)',num(m)]);
+    rows.push(['Volume do paralelepípedo',num(Math.abs(m))]);
+    rows.push(['Coplanares?',Math.abs(m)<EPS?'sim':'não']);
+    out('outV',rows);
+  }
+  function calcP(){
+    const A=v3($('pa').value),B=v3($('pb').value),C=v3($('pc').value),D=v3($('pd').value);
+    if(!A||!B||!C||!D)return out('outP',bad);
+    const AB=sub(B,A),AC=sub(C,A),AD=sub(D,A),n=cross(AB,AC),m=mixed(AB,AC,AD);
+    const rows=[['AB',vec(AB)],['d(A, B)',root(dot(AB,AB))],['Ponto médio de AB',vec(mul(.5,add(A,B)))],
+      ['AB × AC (normal ao plano ABC)',vec(n)],['Área do triângulo ABC',(norm(n)/2).toFixed(4).replace('.',',')]];
+    if(norm(n)>EPS){const d=-dot(n,A);rows.push(['Plano ABC',fmtPlane(n,d)]);}
+    else rows.push(['A, B, C','colineares',1]);
+    rows.push(['(AB, AC, AD)',num(m)],['Volume do tetraedro ABCD',num(Math.abs(m)/6)],['A, B, C, D coplanares?',Math.abs(m)<EPS?'sim':'não']);
+    out('outP',rows);
+  }
+  function fmtPlane(n,d){
+    const t=[[n[0],'x'],[n[1],'y'],[n[2],'z'],[d,'']];let s='';
+    t.forEach(([k,l])=>{if(Math.abs(k)<EPS)return;const sg=k<0?' − ':(s?' + ':'');const a=Math.abs(k);s+=sg+((a===1&&l)?'':num(a))+l;});
+    return (s||'0')+' = 0';
+  }
+  function calcD(){
+    const P=v3($('dp').value),pl=parse($('dpl').value),A1=v3($('dra').value),v1=v3($('drv').value),A2=v3($('drb').value),v2=v3($('drw').value);
+    const rows=[];
+    if(P&&pl&&pl.length===4&&norm(pl.slice(0,3))>EPS){const nn=pl.slice(0,3);rows.push(['d(P₀, plano)',(Math.abs(dot(nn,P)+pl[3])/norm(nn)).toFixed(4).replace('.',',')]);}
+    else rows.push(['d(P₀, plano)','informe a, b, c, d',1]);
+    if(P&&A1&&v1&&norm(v1)>EPS){rows.push(['d(P₀, r₁)',(norm(cross(v1,sub(P,A1)))/norm(v1)).toFixed(4).replace('.',',')]);}
+    if(A1&&v1&&A2&&v2&&norm(v1)>EPS&&norm(v2)>EPS){
+      const c=cross(v1,v2),w=sub(A2,A1),m=dot(w,c);
+      if(norm(c)<EPS){const dd=norm(cross(v1,w))/norm(v1);rows.push(['r₁ e r₂',dd<EPS?'coincidentes':'paralelas']);rows.push(['d(r₁, r₂)',dd.toFixed(4).replace('.',',')]);}
+      else if(Math.abs(m)<EPS){rows.push(['r₁ e r₂','concorrentes']);rows.push(['d(r₁, r₂)','0']);
+        // ponto de interseção
+        const c2=dot(c,c);const t=dot(cross(w,v2),c)/c2;rows.push(['Interseção',vec(add(A1,mul(t,v1)))]);}
+      else{rows.push(['r₁ e r₂','reversas']);rows.push(['(v₁, v₂, A₁A₂)',num(m)]);rows.push(['d(r₁, r₂)',(Math.abs(m)/norm(c)).toFixed(4).replace('.',',')]);}
+      rows.push(['Ângulo entre r₁ e r₂',deg(Math.abs(dot(v1,v2))/(norm(v1)*norm(v2)))]);
+    }else rows.push(['Retas','informe ponto e diretor não nulo',1]);
+    out('outD',rows);
+  }
+  function calcC(){
+    const t=$('ct').value,X=parse($('cx').value),Y=parse($('cy').value),C=parse($('cc').value);
+    $('chl').hidden=(t!=='h');
+    if(!X||!Y||!C||X.length!==1||Y.length!==1||C.length!==2||X[0]<=0||Y[0]<=0)return out('outC',[['Entrada','Denominadores positivos e centro h, k',1]]);
+    const dx=X[0],dy=Y[0],[h,k]=C,f=x=>x.toFixed(4).replace('.',',').replace(/,?0+$/,'');
+    let rows=[];
+    if(t==='e'){
+      const horiz=dx>=dy,a2=Math.max(dx,dy),b2=Math.min(dx,dy),a=Math.sqrt(a2),b=Math.sqrt(b2),c=Math.sqrt(a2-b2);
+      rows=[['Eixo maior',horiz?'horizontal':'vertical'],['a, b, c',f(a)+'; '+f(b)+'; '+f(c)],['Relação','a² = b² + c²'],
+        ['Focos',horiz?'('+f(h-c)+', '+f(k)+') e ('+f(h+c)+', '+f(k)+')':'('+f(h)+', '+f(k-c)+') e ('+f(h)+', '+f(k+c)+')'],
+        ['Vértices do eixo maior',horiz?'('+f(h-a)+', '+f(k)+') e ('+f(h+a)+', '+f(k)+')':'('+f(h)+', '+f(k-a)+') e ('+f(h)+', '+f(k+a)+')'],
+        ['Eixo maior 2a; menor 2b',f(2*a)+'; '+f(2*b)],['Excentricidade e = c/a',f(c/a)],
+        ['Paramétricas',horiz?'x = '+f(h)+' + '+f(a)+' cos θ; y = '+f(k)+' + '+f(b)+' sen θ':'x = '+f(h)+' + '+f(b)+' cos θ; y = '+f(k)+' + '+f(a)+' sen θ']];
+      if(dx===dy)rows.unshift(['Observação','a = b: circunferência']);
+    }else{
+      const horiz=$('ch').value==='x',a2=horiz?dx:dy,b2=horiz?dy:dx,a=Math.sqrt(a2),b=Math.sqrt(b2),c=Math.sqrt(a2+b2);
+      rows=[['Eixo real',horiz?'horizontal':'vertical'],['a, b, c',f(a)+'; '+f(b)+'; '+f(c)],['Relação','c² = a² + b²'],
+        ['Focos',horiz?'('+f(h-c)+', '+f(k)+') e ('+f(h+c)+', '+f(k)+')':'('+f(h)+', '+f(k-c)+') e ('+f(h)+', '+f(k+c)+')'],
+        ['Vértices',horiz?'('+f(h-a)+', '+f(k)+') e ('+f(h+a)+', '+f(k)+')':'('+f(h)+', '+f(k-a)+') e ('+f(h)+', '+f(k+a)+')'],
+        ['Excentricidade e = c/a',f(c/a)],
+        ['Assíntotas','y − '+f(k)+' = ± '+f(horiz?b/a:a/b)+' (x − '+f(h)+')'],
+        ['Equilátera?',a===b?'sim (a = b)':'não']];
+    }
+    out('outC',rows);
+  }
+  ['cu','cv','cw'].forEach(i=>$(i).addEventListener('input',calcV));
+  ['pa','pb','pc','pd'].forEach(i=>$(i).addEventListener('input',calcP));
+  ['dp','dpl','dra','drv','drb','drw'].forEach(i=>$(i).addEventListener('input',calcD));
+  ['ct','cx','cy','cc','ch'].forEach(i=>$(i).addEventListener('input',calcC));
+  calcV();calcP();calcD();calcC();
+})();
+</script>
+</body>
+</html>

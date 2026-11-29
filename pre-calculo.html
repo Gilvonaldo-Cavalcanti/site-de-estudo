@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+<title>Caderno de Pré-Cálculo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script src="progresso.js"></script>
+
+
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},
+ startup:{ready(){MathJax.startup.defaultReady();}}};
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
+
+</head>
+<body>
+<div class="mobilenav"><nav class="pages" aria-label="Páginas do site"><a class="btn" href="index.html">Vetores e GA</a><a class="btn solid" href="pre-calculo.html" aria-current="page">Pré-Cálculo</a><a class="btn" href="matematica-basica.html">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav><label for="mnav" class="navlabel" style="display:block;margin:0 0 4px">Ir para</label><select id="mnav"></select></div>
+<div class="shell">
+<aside class="side" aria-label="Índice">
+  <a class="brand" href="#inicio"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M5 29 L27 7" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M19 6 L28 6 L28 15" stroke="var(--vec)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 29 L29 29" stroke="var(--accent)" stroke-width="2" fill="none"/><path d="M5 29 L5 5" stroke="var(--accent)" stroke-width="2" fill="none"/></svg><span><b>Caderno de Pré-Cálculo</b><small>Francisco M. Gomes</small></span></a>
+  <nav class="pages" aria-label="Páginas do site"><a class="btn" href="index.html">Vetores e GA</a><a class="btn solid" href="pre-calculo.html" aria-current="page">Pré-Cálculo</a><a class="btn" href="matematica-basica.html">Matemática básica</a><a class="btn" href="progresso.html">Meu progresso</a></nav>
+  <label for="q" class="navlabel" style="display:block">Buscar assunto</label>
+  <input id="q" class="search" type="search" placeholder="ex.: logaritmo, seno…" autocomplete="off">
+  <ul class="nav" id="nav"></ul>
+</aside>
+<main><div class="wrap">
+<section class="view" id="v-inicio" data-title="Início">
+  <div class="chap-head"><div class="eyebrow">Guia de estudo não oficial · Pré-Cálculo</div><h1>Dos números reais à trigonometria</h1>
+  <p>Este caderno segue a ordem dos capítulos e seções do livro Pré-Cálculo, de Francisco Magalhães Gomes. Cada tópico traz o conceito explicado, fórmulas e exemplos. Cada capítulo termina com atividades resolvidas passo a passo.</p></div>
+  <div class="cards" id="cards"></div>
+  <h2 style="font-size:20px">Como estudar com este caderno</h2>
+  <div class="tips">
+    <div class="tip"><h3>Siga a ordem</h3><p>Os capítulos são encadeados. Domine as operações do capítulo 1 antes de avançar.</p></div>
+    <div class="tip"><h3>Confira as condições</h3><p>Antes de resolver, anote o que não é permitido: denominador zero, raiz par de negativo e logaritmando não positivo.</p></div>
+    <div class="tip"><h3>Resolva no papel</h3><p>Tente cada atividade antes de abrir os passos e compare onde o seu caminho mudou.</p></div>
+    <div class="tip"><h3>Reforce a base</h3><p>Se travar em uma conta, use a página <a href="matematica-basica.html">Matemática básica</a>.</p></div>
+  </div>
+</section>
+<section class="view" id="v-cap-1" data-title="Números reais" data-n="1" data-desc="Conjuntos numéricos, operações, frações, razões, porcentagem, potências e raízes." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 1 · p. 1–82 do livro</div><h1>Números reais</h1><p>A aritmética e a álgebra elementar são a base de todo o livro. Vale ler mesmo que os assuntos pareçam conhecidos.</p><div class="toc"></div></div>
+<article class="topic" id="pc-1-1" data-t="1.1"><header><span class="tnum">1.1</span><h2>Conjuntos de números</h2></header>
+<p>Os naturais (ℕ) servem para contar. <b>Neste livro, o zero não é considerado natural</b> (outros autores o incluem). Os inteiros (ℤ) acrescentam o zero e os negativos. Os racionais (ℚ) são quocientes de inteiros com denominador não nulo, e sua forma decimal é finita ou periódica. Os irracionais, como √2 e π, têm decimal infinita e não periódica. Racionais e irracionais formam os reais (ℝ).</p>
+<div class="formula"><span class="lbl">Inclusões</span>\[\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R\]</div>
+<div class="example"><b>Exemplo</b><p>−7 é inteiro, racional e real. 0,333... é racional, pois vale 1/3. √16 = 4 é natural, mas √5 é irracional.</p></div>
+</article>
+<article class="topic" id="pc-1-2" data-t="1.2"><header><span class="tnum">1.2</span><h2>Soma, subtração e multiplicação de números reais</h2></header>
+<p>Essas operações sempre produzem um número real. As propriedades abaixo justificam quase toda manipulação algébrica. A subtração é a soma do oposto, por isso não é comutativa.</p>
+<div class="formula"><span class="lbl">Propriedades</span>\[\begin{aligned}&a+b=b+a && ab=ba\\&(a+b)+c=a+(b+c) && (ab)c=a(bc)\\&a(b+c)=ab+ac && -(a-b)=b-a\\&(-a)b=-(ab) && (-a)(-b)=ab\end{aligned}\]</div>
+<p class="note">A ordem de precedência é: parênteses, potências e raízes, multiplicações e divisões, somas e subtrações.</p>
+<div class="example"><b>Exemplo</b><p>5 − 2(x − 4) = 5 − 2x + 8 = 13 − 2x. O sinal de menos acompanha o 2 na distributiva.</p></div>
+</article>
+<article class="topic" id="pc-1-3" data-t="1.3"><header><span class="tnum">1.3</span><h2>Divisão e frações</h2></header>
+<p>Dividir por b é multiplicar pelo inverso 1/b, com b diferente de zero. Somas exigem um denominador comum, de preferência o mínimo múltiplo comum. A divisão por zero não está definida.</p>
+<div class="formula"><span class="lbl">Operações com frações (denominadores não nulos)</span>\[\frac ab+\frac cd=\frac{ad+bc}{bd}\qquad\frac ab\cdot\frac cd=\frac{ac}{bd}\qquad\frac{a/b}{c/d}=\frac ab\cdot\frac dc\]</div>
+<div class="example"><b>Exemplo</b><p>5/12 + 3/8: o MMC é 24, logo 10/24 + 9/24 = 19/24.</p></div>
+</article>
+<article class="topic" id="pc-1-4" data-t="1.4"><header><span class="tnum">1.4</span><h2>Simplificação de frações</h2></header>
+<p>Simplificar é dividir numerador e denominador por um mesmo <b>fator</b>. Só se cancelam fatores que multiplicam a expressão inteira, nunca parcelas de uma soma. Por isso, fatore antes.</p>
+<div class="formula"><span class="lbl">Regra do cancelamento</span>\[\frac{a\cdot k}{b\cdot k}=\frac ab\quad(b,k\ne0)\qquad\text{mas, em geral,}\quad\frac{a+k}{b+k}\ne\frac ab\]</div>
+<div class="example"><b>Exemplo</b><p>(6x + 12)/(3x) = 6(x + 2)/(3x) = 2(x + 2)/x, para x ≠ 0.</p></div>
+</article>
+<article class="topic" id="pc-1-5" data-t="1.5"><header><span class="tnum">1.5</span><h2>A reta real</h2></header>
+<p>Cada número real corresponde a um único ponto da reta, e vice-versa. A partir da origem (zero), os positivos ficam à direita e os negativos à esquerda. Um número é menor que outro quando está à sua esquerda.</p>
+<div class="formula"><span class="lbl">Ordem</span>\[a\lt b\iff a\text{ está à esquerda de }b\qquad a\lt b\Rightarrow -a>-b\]</div>
+<div class="example"><b>Exemplo</b><p>Em ordem crescente: −2,5 vem antes de −√2, que vem antes de 0, de 3/4 e de π.</p></div>
+</article>
+<article class="topic" id="pc-1-6" data-t="1.6"><header><span class="tnum">1.6</span><h2>Razões e taxas</h2></header>
+<p>Razão é o quociente entre duas quantidades. Quando as grandezas são de naturezas diferentes, o resultado costuma ser chamado de taxa e leva unidade, como km/h ou R$/kg. Escala é a razão entre a medida no desenho e a medida real.</p>
+<div class="formula"><span class="lbl">Razão e escala</span>\[\text{razão}=\frac ab\qquad\text{escala}=\frac{\text{medida no mapa}}{\text{medida real}}\]</div>
+<div class="example"><b>Exemplo</b><p>Um pacote de 500 g custa R$ 7 e outro de 800 g custa R$ 10,40. Por quilo, saem a R$ 14 e R$ 13. O segundo é mais vantajoso.</p></div>
+</article>
+<article class="topic" id="pc-1-7" data-t="1.7"><header><span class="tnum">1.7</span><h2>Porcentagem</h2></header>
+<p>p% significa p/100. Variações sucessivas são calculadas <b>multiplicando fatores</b>, e nunca somando porcentagens.</p>
+<div class="formula"><span class="lbl">Porcentagem e variação</span>\[p\%=\frac p{100}\qquad V_f=V_i(1+r)\qquad r=\frac{V_f-V_i}{V_i}\]</div>
+<p class="note">r é a taxa em forma decimal: positiva para aumento e negativa para redução.</p>
+<div class="example"><b>Exemplo</b><p>Um valor passa de 80 para 92: r = 12/80 = 0,15, ou seja, aumento de 15%.</p></div>
+</article>
+<article class="topic" id="pc-1-8" data-t="1.8"><header><span class="tnum">1.8</span><h2>Potências</h2></header>
+<p>Para expoente natural n, a potência é o produto de n fatores iguais à base. As definições de expoente zero e negativo são escolhidas para que as propriedades continuem valendo.</p>
+<div class="formula"><span class="lbl">Propriedades (bases não nulas quando necessário)</span>\[a^ma^n=a^{m+n}\quad\frac{a^m}{a^n}=a^{m-n}\quad(a^m)^n=a^{mn}\quad(ab)^n=a^nb^n\quad\left(\frac ab\right)^n=\frac{a^n}{b^n}\quad a^0=1\quad a^{-n}=\frac1{a^n}\]</div>
+<div class="example"><b>Exemplo</b><p>Notação científica: 4.500.000 = 4,5 × 10⁶ e 0,0000032 = 3,2 × 10⁻⁶.</p></div>
+</article>
+<article class="topic" id="pc-1-9" data-t="1.9"><header><span class="tnum">1.9</span><h2>Raízes</h2></header>
+<p>A raiz n-ésima desfaz a potência de expoente n. Com índice par, o radicando deve ser não negativo e a raiz é não negativa. Com índice ímpar, vale para qualquer real. Raízes podem ser escritas como potências de expoente fracionário.</p>
+<div class="formula"><span class="lbl">Propriedades (radicandos adequados ao índice)</span>\[\sqrt[n]{ab}=\sqrt[n]a\,\sqrt[n]b\quad\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}\quad a^{m/n}=\sqrt[n]{a^m}\ (a>0)\quad\sqrt[n]{a^n}=\begin{cases}|a|,&n\text{ par}\\a,&n\text{ ímpar}\end{cases}\]</div>
+<div class="formula"><span class="lbl">Racionalização</span>\[\frac1{\sqrt a}=\frac{\sqrt a}a\qquad\frac1{\sqrt a-\sqrt b}=\frac{\sqrt a+\sqrt b}{a-b}\]</div>
+<div class="example"><b>Exemplo</b><p>27^(2/3) é o quadrado da raiz cúbica de 27, ou seja, 3² = 9.</p></div>
+</article>
+<section class="acts" id="a-1"><h2>Atividades do capítulo 1</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Calcule \(\left(\dfrac23-\dfrac14\right)\div\dfrac5{6}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Resolver o parêntese</strong><div>O MMC de 3 e 4 é 12: \[\frac8{12}-\frac3{12}=\frac5{12}\]</div></li><li><strong class="st">Trocar divisão por multiplicação</strong><div>\[\frac5{12}\cdot\frac65\]</div></li><li><strong class="st">Simplificar</strong><div>O 5 é fator comum: \[\frac6{12}=\frac12\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\tfrac12\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Simplifique \(\dfrac{2x^2-8}{4x+8}\), com \(x\ne-2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatorar o numerador</strong><div>\[2x^2-8=2(x^2-4)=2(x-2)(x+2)\]</div></li><li><strong class="st">Fatorar o denominador</strong><div>\[4x+8=4(x+2)\]</div></li><li><strong class="st">Cancelar fatores comuns</strong><div>Cancelam-se \(x+2\) e o fator 2: \[\frac{2(x-2)(x+2)}{4(x+2)}=\frac{x-2}2\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\dfrac{x-2}{2}\)</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Um produto de R$ 250 sofre aumento de 12% e depois desconto de 10%. Qual é o preço final e a variação total?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Aplicar o aumento</strong><div>\(250\cdot1{,}12=280\).</div></li><li><strong class="st">Aplicar o desconto sobre o novo preço</strong><div>\(280\cdot0{,}90=252\).</div></li><li><strong class="st">Calcular a variação total</strong><div>\[r=\frac{252-250}{250}=0{,}008\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">R$ 252, aumento total de 0,8%</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Simplifique \(\dfrac{(2x^3y^{-1})^2}{8x^{4}y^{-5}}\), com \(x,y\ne0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Elevar o numerador</strong><div>\[(2x^3y^{-1})^2=4x^6y^{-2}\]</div></li><li><strong class="st">Dividir os coeficientes</strong><div>\(4/8=1/2\).</div></li><li><strong class="st">Subtrair os expoentes</strong><div>\(x^{6-4}=x^2\) e \(y^{-2-(-5)}=y^3\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\dfrac{x^2y^3}{2}\)</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Calcule \(\sqrt{75}-\sqrt{12}+\sqrt{27}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Extrair os quadrados perfeitos</strong><div>\(\sqrt{75}=5\sqrt3\), \(\sqrt{12}=2\sqrt3\) e \(\sqrt{27}=3\sqrt3\).</div></li><li><strong class="st">Somar radicais semelhantes</strong><div>\[(5-2+3)\sqrt3=6\sqrt3\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(6\sqrt3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Racionalize \(\dfrac{4}{\sqrt5-1}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Escolher o conjugado</strong><div>O conjugado de \(\sqrt5-1\) é \(\sqrt5+1\).</div></li><li><strong class="st">Multiplicar em cima e embaixo</strong><div>\[\frac{4(\sqrt5+1)}{(\sqrt5-1)(\sqrt5+1)}\]</div></li><li><strong class="st">Usar a diferença de quadrados</strong><div>O denominador é \(5-1=4\).</div></li><li><strong class="st">Simplificar</strong><div>O 4 cancela.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\sqrt5+1\)</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 1.1 a 1.9</span></div></section></section>
+<section class="view" id="v-cap-2" data-title="Equações e inequações" data-n="2" data-desc="Equações, proporções, sistemas, conjuntos, intervalos, polinômios e valor absoluto." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 2 · p. 83–218 do livro</div><h1>Equações e inequações</h1><p>Resolver é encontrar todos os valores que tornam a sentença verdadeira, respeitando o domínio da expressão.</p><div class="toc"></div></div>
+<article class="topic" id="pc-2-1" data-t="2.1"><header><span class="tnum">2.1</span><h2>Equações</h2></header>
+<p>Equação é uma igualdade com incógnitas. Equações equivalentes têm as mesmas soluções. Pode-se somar o mesmo número aos dois lados ou multiplicá-los por um número não nulo. Multiplicar por uma expressão com a incógnita ou elevar ao quadrado exige conferir as soluções.</p>
+<div class="formula"><span class="lbl">Princípios de equivalência</span>\[a=b\iff a+c=b+c\qquad a=b\iff ac=bc\ (c\ne0)\qquad ab=0\iff a=0\text{ ou }b=0\]</div>
+<div class="example"><b>Exemplo</b><p>3(x − 1) = 2x + 4 leva a 3x − 3 = 2x + 4 e, portanto, x = 7.</p></div>
+</article>
+<article class="topic" id="pc-2-2" data-t="2.2"><header><span class="tnum">2.2</span><h2>Proporções e a regra de três</h2></header>
+<p>Em grandezas diretamente proporcionais, o quociente y/x é constante. Em grandezas inversamente proporcionais, o produto xy é constante. Identifique o tipo antes de montar a conta.</p>
+<div class="formula"><span class="lbl">Proporcionalidade</span>\[\text{direta: }y=kx\qquad\text{inversa: }y=\frac kx\qquad\frac ab=\frac cd\iff ad=bc\]</div>
+<div class="example"><b>Exemplo</b><p>Se 8 máquinas fazem um serviço em 15 horas, 12 máquinas de mesmo ritmo levam 8·15/12 = 10 horas.</p></div>
+</article>
+<article class="topic" id="pc-2-3" data-t="2.3"><header><span class="tnum">2.3</span><h2>Regra de três composta</h2></header>
+<p>Envolve três ou mais grandezas. Compare cada grandeza com a que tem a incógnita, mantendo as outras fixas. As razões das grandezas inversas entram invertidas.</p>
+<div class="formula"><span class="lbl">Montagem</span>\[\frac{x_{\text{ref}}}{x}=\prod(\text{razões diretas})\cdot\prod(\text{razões inversas invertidas})\]</div>
+<div class="example"><b>Exemplo</b><p>5 pessoas produzem 100 peças em 4 dias. Cada pessoa faz 5 peças por dia. Então 8 pessoas em 6 dias fazem 8·6·5 = 240 peças.</p></div>
+</article>
+<article class="topic" id="pc-2-4" data-t="2.4"><header><span class="tnum">2.4</span><h2>Equações lineares</h2></header>
+<p>Uma equação linear em uma variável tem a forma ax + b = 0. Com duas variáveis, ax + by = c representa uma reta no plano (com a e b não nulos simultaneamente).</p>
+<div class="formula"><span class="lbl">Número de soluções de ax = k</span>\[a\ne0:\ x=\frac ka\qquad a=0,\,k\ne0:\ \text{nenhuma}\qquad a=0,\,k=0:\ \text{infinitas}\]</div>
+<div class="example"><b>Exemplo</b><p>Em 2x + 3y = 12, isolando y obtém-se y = 4 − 2x/3.</p></div>
+</article>
+<article class="topic" id="pc-2-5" data-t="2.5"><header><span class="tnum">2.5</span><h2>Sistemas de equações lineares</h2></header>
+<p>A solução precisa satisfazer todas as equações. Use substituição ou eliminação. Em sistemas 2×2, as retas podem se cruzar (uma solução), ser paralelas distintas (nenhuma) ou coincidir (infinitas).</p>
+<div class="formula"><span class="lbl">Sistema 2×2</span>\[\begin{cases}a_1x+b_1y=c_1\\a_2x+b_2y=c_2\end{cases}\qquad D=a_1b_2-a_2b_1\ne0\Rightarrow\text{solução única}\]</div>
+<div class="example"><b>Exemplo</b><p>x + 2y = 7 e 3x − 2y = 5: somando, 4x = 12, então x = 3 e y = 2.</p></div>
+</article>
+<article class="topic" id="pc-2-6" data-t="2.6"><header><span class="tnum">2.6</span><h2>Conjuntos</h2></header>
+<p>Um conjunto é uma coleção de elementos. A é subconjunto de B quando todo elemento de A está em B. O conjunto vazio é subconjunto de qualquer conjunto.</p>
+<div class="formula"><span class="lbl">Operações</span>\[A\cup B=\{x:x\in A\text{ ou }x\in B\}\quad A\cap B=\{x:x\in A\text{ e }x\in B\}\quad A-B=\{x:x\in A\text{ e }x\notin B\}\quad n(A\cup B)=n(A)+n(B)-n(A\cap B)\]</div>
+<div class="example"><b>Exemplo</b><p>Para A = {2, 4, 6} e B = {4, 5}: a união é {2, 4, 5, 6}, a interseção é {4} e A − B = {2, 6}.</p></div>
+</article>
+<article class="topic" id="pc-2-7" data-t="2.7"><header><span class="tnum">2.7</span><h2>Intervalos</h2></header>
+<p>Intervalos são subconjuntos contínuos da reta real. Colchete voltado para o número inclui o extremo. No infinito, o intervalo é sempre aberto.</p>
+<div class="formula"><span class="lbl">Notações</span>\[[a,b]:\,a\le x\le b\quad ]a,b[:\,a\lt x\lt b\quad [a,b[:\,a\le x\lt b\quad ]-\infty,b]:\,x\le b\]</div>
+<p class="note">Também se usam parênteses para extremos abertos: (a, b).</p>
+<div class="example"><b>Exemplo</b><p>A interseção de [−1, 4[ com [2, 7] é [2, 4[, e a união é [−1, 7].</p></div>
+</article>
+<article class="topic" id="pc-2-8" data-t="2.8"><header><span class="tnum">2.8</span><h2>Inequações</h2></header>
+<p>Resolve-se como uma equação, com um cuidado: <b>ao multiplicar ou dividir por número negativo, o sentido se inverte</b>. Não multiplique por uma expressão cujo sinal você não conhece. Em inequações duplas, opere nas três partes.</p>
+<div class="formula"><span class="lbl">Regras</span>\[a\lt b\Rightarrow a+c\lt b+c\qquad a\lt b,\,c>0\Rightarrow ac\lt bc\qquad a\lt b,\,c\lt0\Rightarrow ac>bc\]</div>
+<div class="example"><b>Exemplo</b><p>De −3 menor ou igual a 2x + 1, que é menor que 9, vem −4 ≤ 2x e 2x menor que 8. A solução é [−2, 4[.</p></div>
+</article>
+<article class="topic" id="pc-2-9" data-t="2.9"><header><span class="tnum">2.9</span><h2>Polinômios e expressões algébricas</h2></header>
+<p>Um polinômio em x é uma soma de monômios com expoentes inteiros não negativos. Somam-se apenas termos semelhantes, e a multiplicação usa a distributiva. Fatorar é escrever como produto.</p>
+<div class="formula"><span class="lbl">Produtos notáveis e fatorações</span>\[(a\pm b)^2=a^2\pm2ab+b^2\quad a^2-b^2=(a-b)(a+b)\quad(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3\]
+\[a^3-b^3=(a-b)(a^2+ab+b^2)\quad a^3+b^3=(a+b)(a^2-ab+b^2)\]</div>
+<div class="example"><b>Exemplo</b><p>3x³ − 12x = 3x(x² − 4) = 3x(x − 2)(x + 2).</p></div>
+</article>
+<article class="topic" id="pc-2-10" data-t="2.10"><header><span class="tnum">2.10</span><h2>Equações quadráticas</h2></header>
+<p>Têm a forma ax² + bx + c = 0, com a ≠ 0. Podem ser resolvidas por fatoração, completando o quadrado ou pela fórmula quadrática. O discriminante informa quantas soluções reais há.</p>
+<div class="formula"><span class="lbl">Fórmula quadrática</span>\[\Delta=b^2-4ac\qquad x=\frac{-b\pm\sqrt\Delta}{2a}\qquad x_1+x_2=-\frac ba,\quad x_1x_2=\frac ca\]</div>
+<div class="formula"><span class="lbl">Forma fatorada</span>\[ax^2+bx+c=a(x-x_1)(x-x_2)\]</div>
+<div class="example"><b>Exemplo</b><p>Completando o quadrado: x² + 6x = 7 vira (x + 3)² = 16, com soluções 1 e −7.</p></div>
+</article>
+<article class="topic" id="pc-2-11" data-t="2.11"><header><span class="tnum">2.11</span><h2>Inequações quadráticas</h2></header>
+<p>Leve tudo para um lado, ache as raízes e analise o sinal. Com a positivo, a parábola fica negativa entre as raízes e positiva fora delas. Com a negativo, o contrário. Sem raízes reais, o sinal é sempre o de a.</p>
+<div class="formula"><span class="lbl">Sinal com a positivo e raízes r e s, r menor que s</span>\[a(x-r)(x-s)\lt0\iff r\lt x\lt s\qquad a(x-r)(x-s)>0\iff x\lt r\text{ ou }x>s\]</div>
+<div class="example"><b>Exemplo</b><p>x² − x − 6 é menor ou igual a zero entre as raízes: a solução é [−2, 3].</p></div>
+</article>
+<article class="topic" id="pc-2-12" data-t="2.12"><header><span class="tnum">2.12</span><h2>Equações racionais e irracionais</h2></header>
+<p><b>Racional:</b> há incógnita no denominador. Primeiro exclua os valores que o zeram, depois multiplique pelo MMC. <b>Irracional:</b> há incógnita sob raiz. Isole a raiz, eleve os dois lados à potência do índice e <b>teste na equação original</b>, pois podem surgir soluções falsas.</p>
+<div class="formula"><span class="lbl">Atenção</span>\[\sqrt A=B\iff A=B^2\ \text{ e }\ B\ge0\]</div>
+<div class="example"><b>Exemplo</b><p>A raiz de (x + 2) igual a x leva a x² − x − 2 = 0, com candidatos 2 e −1. Só 2 serve.</p></div>
+</article>
+<article class="topic" id="pc-2-13" data-t="2.13"><header><span class="tnum">2.13</span><h2>Inequações racionais e irracionais</h2></header>
+<p>Nas racionais, deixe zero de um lado, junte em uma única fração e monte o quadro de sinais com os zeros do numerador e do denominador. Os zeros do denominador nunca entram. Nas irracionais, imponha a existência da raiz e só eleve ao quadrado quando os dois lados forem não negativos.</p>
+<div class="formula"><span class="lbl">Raiz quadrada</span>\[\sqrt A\lt B\iff A\ge0,\ B>0,\ A\lt B^2\]
+\[\sqrt A>B\iff(B\lt0\text{ e }A\ge0)\ \text{ou}\ (B\ge0\text{ e }A>B^2)\]</div>
+<div class="example"><b>Exemplo</b><p>Em (x − 1)/(x + 2) ≥ 0, os pontos críticos são 1 e −2. O sinal é positivo fora deles: x menor que −2 ou x ≥ 1.</p></div>
+</article>
+<article class="topic" id="pc-2-14" data-t="2.14"><header><span class="tnum">2.14</span><h2>Valor absoluto</h2></header>
+<p>O valor absoluto é a distância até a origem. Já |x − a| é a distância entre x e a. Essa leitura geométrica resolve muitas equações e inequações.</p>
+<div class="formula"><span class="lbl">Definição e propriedades (k positivo)</span>\[|x|=\begin{cases}x,&x\ge0\\-x,&x\lt0\end{cases}\quad|x|=k\iff x=\pm k\quad|x|\lt k\iff-k\lt x\lt k\quad|x|>k\iff x\lt-k\text{ ou }x>k\]
+\[|ab|=|a||b|\qquad|a+b|\le|a|+|b|\qquad\sqrt{x^2}=|x|\]</div>
+<div class="example"><b>Exemplo</b><p>|x − 5| ≤ 2 reúne os pontos a no máximo 2 unidades de 5: o intervalo [3, 7].</p></div>
+</article>
+<section class="acts" id="a-2"><h2>Atividades do capítulo 2</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Resolva \(\dfrac{x-1}{3}-\dfrac{x+2}{4}=1\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar pelo MMC 12</strong><div>\[4(x-1)-3(x+2)=12\]</div></li><li><strong class="st">Distribuir</strong><div>\(4x-4-3x-6=12\).</div></li><li><strong class="st">Reduzir</strong><div>\(x-10=12\).</div></li><li><strong class="st">Isolar</strong><div>\(x=22\).</div></li><li><strong class="st">Conferir</strong><div>\(21/3-24/4=7-6=1\) ✓</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=22\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Seis operários fazem 120 m de muro em 5 dias de 8 horas. Quantos dias 4 operários levam para fazer 160 m, trabalhando 10 horas por dia?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular a produtividade</strong><div>Total de operários-hora: \(6\cdot5\cdot8=240\). Cada operário-hora faz \(120/240=0{,}5\) m.</div></li><li><strong class="st">Calcular o trabalho necessário</strong><div>\(160/0{,}5=320\) operários-hora.</div></li><li><strong class="st">Calcular as horas por dia da nova equipe</strong><div>\(4\cdot10=40\) operários-hora por dia.</div></li><li><strong class="st">Dividir</strong><div>\(320/40=8\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">8 dias</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Resolva \(x^2-4x-1=0\) completando o quadrado.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Isolar os termos com x</strong><div>\(x^2-4x=1\).</div></li><li><strong class="st">Completar o quadrado</strong><div>Some \((-4/2)^2=4\) aos dois lados: \((x-2)^2=5\).</div></li><li><strong class="st">Extrair a raiz</strong><div>\(x-2=\pm\sqrt5\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=2\pm\sqrt5\)</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Resolva \(\sqrt{2x+3}=x\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Impor condições</strong><div>Como a raiz é não negativa, \(x\ge0\).</div></li><li><strong class="st">Elevar ao quadrado</strong><div>\(2x+3=x^2\), ou \(x^2-2x-3=0\).</div></li><li><strong class="st">Achar candidatos</strong><div>\((x-3)(x+1)=0\), logo \(x=3\) ou \(x=-1\).</div></li><li><strong class="st">Testar</strong><div>\(-1\) não cumpre \(x\ge0\). Para 3: \(\sqrt9=3\) ✓</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Resolva \(\dfrac{2x+1}{x-3}\le 1\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Levar tudo para um lado</strong><div>\[\frac{2x+1}{x-3}-1\le0\]</div></li><li><strong class="st">Unir em uma fração</strong><div>\[\frac{2x+1-(x-3)}{x-3}=\frac{x+4}{x-3}\le0\]</div></li><li><strong class="st">Pontos críticos</strong><div>\(-4\) (zero do numerador) e \(3\) (zero do denominador, excluído).</div></li><li><strong class="st">Estudar o sinal</strong><div>Antes de −4: positivo. Entre −4 e 3: negativo. Depois de 3: positivo.</div></li><li><strong class="st">Montar a solução</strong><div>Inclui −4 e exclui 3.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\([-4,\,3[\)</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Resolva \(|2x-3|>5\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Separar os casos</strong><div>\(2x-3\lt-5\) ou \(2x-3>5\).</div></li><li><strong class="st">Primeiro caso</strong><div>\(2x\lt-2\), então \(x\lt-1\).</div></li><li><strong class="st">Segundo caso</strong><div>\(2x>8\), então \(x>4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x\lt-1\) ou \(x>4\)</span></div></div></details>
+<details class="ex"><summary><span class="q">7</span><span>Resolva o sistema \(2x+3y=4\) e \(5x-2y=-9\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Preparar a eliminação</strong><div>Multiplique a primeira por 2 e a segunda por 3: \(4x+6y=8\) e \(15x-6y=-27\).</div></li><li><strong class="st">Somar</strong><div>\(19x=-19\), então \(x=-1\).</div></li><li><strong class="st">Substituir</strong><div>\(2(-1)+3y=4\), então \(y=2\).</div></li><li><strong class="st">Conferir na segunda</strong><div>\(5(-1)-2(2)=-9\) ✓</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\((x,y)=(-1,2)\)</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 2.1 a 2.14</span></div></section></section>
+<section class="view" id="v-cap-3" data-title="Funções" data-n="3" data-desc="Plano cartesiano, retas, funções, gráficos, transformações e composição." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 3 · p. 219–312 do livro</div><h1>Funções</h1><p>Função é a ideia central do restante do livro: descreve como uma grandeza depende de outra.</p><div class="toc"></div></div>
+<article class="topic" id="pc-3-1" data-t="3.1"><header><span class="tnum">3.1</span><h2>Coordenadas no plano</h2></header>
+<p>O plano cartesiano tem dois eixos perpendiculares. Cada ponto é um par ordenado (x, y). Os eixos dividem o plano em quatro quadrantes, numerados no sentido anti-horário a partir daquele em que x e y são positivos.</p>
+<div class="formula"><span class="lbl">Distância e ponto médio</span>\[d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\qquad M=\left(\frac{x_1+x_2}2,\frac{y_1+y_2}2\right)\]</div>
+<div class="example"><b>Exemplo</b><p>Entre (−1, 2) e (5, 10), a distância é a raiz de 36 + 64, igual a 10, e o ponto médio é (2, 6).</p></div>
+</article>
+<article class="topic" id="pc-3-2" data-t="3.2"><header><span class="tnum">3.2</span><h2>Equações no plano</h2></header>
+<p>O gráfico de uma equação em x e y é o conjunto dos pontos que a satisfazem. <b>Interceptos:</b> faça y = 0 para os cortes no eixo x e x = 0 para o eixo y. A circunferência é um exemplo importante.</p>
+<div class="formula"><span class="lbl">Circunferência de centro (a, b) e raio r</span>\[(x-a)^2+(y-b)^2=r^2\]</div>
+<div class="formula"><span class="lbl">Testes de simetria</span>\[\text{eixo }y:\ x\to-x\qquad\text{eixo }x:\ y\to-y\qquad\text{origem: ambas as trocas}\]</div>
+<p class="note">Há a simetria quando a troca mantém uma equação equivalente.</p>
+<div class="example"><b>Exemplo</b><p>x² + y² − 2x + 4y = 4 pode ser reescrita como (x − 1)² + (y + 2)² = 9: centro (1, −2) e raio 3.</p></div>
+</article>
+<article class="topic" id="pc-3-3" data-t="3.3"><header><span class="tnum">3.3</span><h2>Solução gráfica de equações e inequações em uma variável</h2></header>
+<p>As soluções de f(x) = g(x) são as abscissas dos pontos em que os gráficos se cruzam. Já f(x) maior que g(x) vale nos trechos em que o gráfico de f está acima do de g. O gráfico dá uma estimativa, que a álgebra confirma.</p>
+<div class="formula"><span class="lbl">Leitura gráfica</span>\[f(x)=0:\ \text{cortes no eixo }x\qquad f(x)>0:\ \text{gráfico acima do eixo }x\]</div>
+<div class="example"><b>Exemplo</b><p>As curvas y = x² e y = x + 2 se cruzam em x = −1 e x = 2. A parábola fica abaixo da reta entre esses valores.</p></div>
+</article>
+<article class="topic" id="pc-3-4" data-t="3.4"><header><span class="tnum">3.4</span><h2>Retas no plano</h2></header>
+<p>A inclinação indica quanto y varia quando x aumenta uma unidade. Retas verticais têm equação x = k e não possuem inclinação. Retas horizontais têm inclinação zero.</p>
+<div class="formula"><span class="lbl">Formas da reta</span>\[m=\frac{y_2-y_1}{x_2-x_1}\qquad y-y_1=m(x-x_1)\qquad y=mx+b\qquad ax+by=c\]</div>
+<div class="formula"><span class="lbl">Paralelas e perpendiculares (não verticais)</span>\[r\parallel s\iff m_r=m_s\qquad r\perp s\iff m_r\,m_s=-1\]</div>
+<div class="example"><b>Exemplo</b><p>A reta perpendicular a y = 2x + 1 que passa por (4, 0) tem m = −1/2: y = −x/2 + 2.</p></div>
+</article>
+<article class="topic" id="pc-3-5" data-t="3.5"><header><span class="tnum">3.5</span><h2>Funções</h2></header>
+<p>Uma função f de A em B associa a <b>cada</b> x de A <b>um único</b> f(x) em B. O domínio é A, o contradomínio é B e a imagem é o conjunto dos valores obtidos. No gráfico, nenhuma reta vertical o corta mais de uma vez.</p>
+<div class="formula"><span class="lbl">Restrições comuns do domínio</span>\[\frac1{g(x)}:\ g(x)\ne0\qquad\sqrt{g(x)}:\ g(x)\ge0\qquad\frac1{\sqrt{g(x)}}:\ g(x)>0\]</div>
+<div class="example"><b>Exemplo</b><p>Para f(x) = raiz de (x − 1) dividida por (x − 5), é preciso x ≥ 1 e x ≠ 5.</p></div>
+</article>
+<article class="topic" id="pc-3-6" data-t="3.6"><header><span class="tnum">3.6</span><h2>Obtenção de informações a partir do gráfico</h2></header>
+<p>Do gráfico se leem domínio (projeção no eixo x), imagem (projeção no eixo y), zeros, sinal, intervalos de crescimento e decrescimento, e máximos e mínimos. Uma função é par se o gráfico é simétrico em relação ao eixo y, e ímpar se é simétrico em relação à origem.</p>
+<div class="formula"><span class="lbl">Taxa média de variação e paridade</span>\[\frac{\Delta y}{\Delta x}=\frac{f(b)-f(a)}{b-a}\qquad\text{par: }f(-x)=f(x)\qquad\text{ímpar: }f(-x)=-f(x)\]</div>
+<div class="example"><b>Exemplo</b><p>Para f(x) = x², a taxa média de 1 a 3 é (9 − 1)/2 = 4.</p></div>
+</article>
+<article class="topic" id="pc-3-7" data-t="3.7"><header><span class="tnum">3.7</span><h2>Funções usuais</h2></header>
+<p>Conhecer os gráficos básicos permite esboçar muitas outras funções: constante, identidade, quadrática, cúbica, raiz quadrada, raiz cúbica, recíproca, valor absoluto e funções definidas por partes.</p>
+<div class="tbl"><table><thead><tr><th>Função</th><th>Domínio</th><th>Imagem</th><th>Característica</th></tr></thead><tbody><tr><td>f(x) = x²</td><td>ℝ</td><td>y ≥ 0</td><td>Par</td></tr><tr><td>f(x) = x³</td><td>ℝ</td><td>ℝ</td><td>Ímpar, crescente</td></tr><tr><td>f(x) = √x</td><td>x ≥ 0</td><td>y ≥ 0</td><td>Crescente</td></tr><tr><td>f(x) = ∛x</td><td>ℝ</td><td>ℝ</td><td>Ímpar, crescente</td></tr><tr><td>f(x) = 1/x</td><td>x ≠ 0</td><td>y ≠ 0</td><td>Ímpar, com assíntotas nos eixos</td></tr><tr><td>f(x) = |x|</td><td>ℝ</td><td>y ≥ 0</td><td>Par, em forma de V</td></tr></tbody></table></div>
+<div class="formula"><span class="lbl">Função definida por partes (exemplo)</span>\[f(x)=\begin{cases}x+2,&x\lt0\\x^2,&x\ge0\end{cases}\]</div>
+<div class="example"><b>Exemplo</b><p>Na função por partes acima, f(−3) = −1 e f(3) = 9. Escolha a expressão conforme o valor de x.</p></div>
+</article>
+<article class="topic" id="pc-3-8" data-t="3.8"><header><span class="tnum">3.8</span><h2>Transformação de funções</h2></header>
+<p>A partir do gráfico de f obtêm-se outros por deslocamento, reflexão e esticamento. Somas <b>fora</b> da função agem na vertical. Alterações <b>dentro</b> do argumento agem na horizontal e no sentido contrário ao que parece.</p>
+<div class="formula"><span class="lbl">Transformações (k e h positivos)</span>\[\begin{array}{ll}f(x)+k:\ \text{sobe }k & f(x)-k:\ \text{desce }k\\ f(x-h):\ \text{direita }h & f(x+h):\ \text{esquerda }h\\ -f(x):\ \text{reflete no eixo }x & f(-x):\ \text{reflete no eixo }y\\ a\,f(x):\ \text{escala vertical por }a>0 & f(bx):\ \text{escala horizontal por }1/b,\ b>0\end{array}\]</div>
+<div class="example"><b>Exemplo</b><p>y = −(x − 3)² + 4: desloque x² 3 unidades para a direita, reflita no eixo x e suba 4.</p></div>
+</article>
+<article class="topic" id="pc-3-9" data-t="3.9"><header><span class="tnum">3.9</span><h2>Combinação e composição de funções</h2></header>
+<p>Funções podem ser somadas, subtraídas, multiplicadas e divididas nos pontos comuns aos domínios (no quociente, exclua os zeros do divisor). Na composição, a saída de g vira a entrada de f. Em geral, a ordem importa.</p>
+<div class="formula"><span class="lbl">Composição</span>\[(f\circ g)(x)=f(g(x))\qquad D_{f\circ g}=\{x\in D_g:\ g(x)\in D_f\}\]</div>
+<div class="example"><b>Exemplo</b><p>Com f(x) = x + 1 e g(x) = x², f(g(x)) = x² + 1, mas g(f(x)) = (x + 1)².</p></div>
+</article>
+<section class="acts" id="a-3"><h2>Atividades do capítulo 3</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Determine a reta que passa por \((1,-2)\) e \((3,4)\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular a inclinação</strong><div>\[m=\frac{4-(-2)}{3-1}=\frac62=3\]</div></li><li><strong class="st">Usar um ponto</strong><div>\(y-(-2)=3(x-1)\).</div></li><li><strong class="st">Isolar y</strong><div>\(y=3x-5\).</div></li><li><strong class="st">Conferir o outro ponto</strong><div>\(3\cdot3-5=4\) ✓</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(y=3x-5\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Determine centro e raio de \(x^2+y^2+6x-8y=0\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Agrupar</strong><div>\((x^2+6x)+(y^2-8y)=0\).</div></li><li><strong class="st">Completar os quadrados</strong><div>Some 9 e 16 aos dois lados: \((x+3)^2+(y-4)^2=25\).</div></li><li><strong class="st">Ler centro e raio</strong><div>Compare com a forma padrão.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">centro \((-3,4)\) e raio 5</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Qual é o domínio de \(f(x)=\dfrac{\sqrt{6-2x}}{x+1}\)?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condição da raiz</strong><div>\(6-2x\ge0\), então \(x\le3\).</div></li><li><strong class="st">Condição do denominador</strong><div>\(x+1\ne0\), então \(x\ne-1\).</div></li><li><strong class="st">Unir as condições</strong><div>Todos os \(x\le3\), exceto −1.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(]-\infty,-1[\ \cup\ ]-1,3]\)</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Verifique se \(f(x)=x^3-4x\) é par, ímpar ou nenhuma das duas.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Calcular f(−x)</strong><div>\[f(-x)=(-x)^3-4(-x)=-x^3+4x\]</div></li><li><strong class="st">Colocar o sinal em evidência</strong><div>\(f(-x)=-(x^3-4x)\).</div></li><li><strong class="st">Comparar</strong><div>Obtivemos \(f(-x)=-f(x)\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">ímpar</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Calcule a taxa média de variação de \(f(x)=x^2+2x\) em \([1,4]\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Valores nos extremos</strong><div>\(f(1)=3\) e \(f(4)=24\).</div></li><li><strong class="st">Aplicar a fórmula</strong><div>\[\frac{24-3}{4-1}=\frac{21}3=7\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">7</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Dadas \(f(x)=\sqrt x\) e \(g(x)=x-4\), determine \(f\circ g\) e seu domínio.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir g em f</strong><div>\(f(g(x))=\sqrt{x-4}\).</div></li><li><strong class="st">Condição de existência</strong><div>\(x-4\ge0\).</div></li><li><strong class="st">Resolver</strong><div>\(x\ge4\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\sqrt{x-4}\), com \(x\ge4\)</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 3.1 a 3.9</span></div></section></section>
+<section class="view" id="v-cap-4" data-title="Funções polinomiais" data-n="4" data-desc="Funções quadráticas, divisão de polinômios, zeros, gráficos e números complexos." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 4 · p. 313–380 do livro</div><h1>Funções polinomiais</h1><p>Este capítulo liga os zeros de um polinômio à sua fatoração e ao formato do gráfico.</p><div class="toc"></div></div>
+<article class="topic" id="pc-4-1" data-t="4.1"><header><span class="tnum">4.1</span><h2>Funções quadráticas</h2></header>
+<p>O gráfico de f(x) = ax² + bx + c, com a ≠ 0, é uma parábola. Se a é positivo, o vértice é o ponto de mínimo. Se é negativo, é o de máximo. A forma canônica mostra o vértice diretamente.</p>
+<div class="formula"><span class="lbl">Vértice e forma canônica</span>\[x_v=-\frac b{2a}\qquad y_v=f(x_v)=-\frac{\Delta}{4a}\qquad f(x)=a(x-x_v)^2+y_v\]</div>
+<div class="example"><b>Exemplo</b><p>Para f(x) = 2x² − 8x + 5, o vértice é (2, −3) e f(x) = 2(x − 2)² − 3.</p></div>
+</article>
+<article class="topic" id="pc-4-2" data-t="4.2"><header><span class="tnum">4.2</span><h2>Divisão de polinômios</h2></header>
+<p>Dividir p por d (não nulo) é achar quociente q e resto r, com r nulo ou de grau menor que o de d. Use a divisão longa. Quando o divisor é x − a, o algoritmo de Ruffini é mais rápido. Inclua coeficientes zero para os graus que faltam.</p>
+<div class="formula"><span class="lbl">Algoritmo da divisão e teorema do resto</span>\[p(x)=d(x)\,q(x)+r(x)\qquad p(x)\div(x-a)\ \Rightarrow\ r=p(a)\]</div>
+<div class="example"><b>Exemplo</b><p>x³ − 8 dividido por x − 2, com coeficientes 1, 0, 0, −8, dá x² + 2x + 4 e resto 0.</p></div>
+</article>
+<article class="topic" id="pc-4-3" data-t="4.3"><header><span class="tnum">4.3</span><h2>Zeros reais de funções polinomiais</h2></header>
+<p>a é zero de p quando p(a) = 0, o que equivale a x − a ser fator. Um polinômio de grau n tem no máximo n zeros reais. A <b>multiplicidade</b> é o número de vezes que o fator se repete. Com coeficientes inteiros, o teste das raízes racionais dá a lista de candidatos. Se um polinômio troca de sinal em um intervalo, há um zero nele, que pode ser aproximado por bisseção.</p>
+<div class="formula"><span class="lbl">Teorema das raízes racionais</span>\[\text{se }\frac pq\ \text{(irredutível) é zero de }a_nx^n+\dots+a_0,\ \text{então }p\mid a_0\ \text{e}\ q\mid a_n\]</div>
+<div class="example"><b>Exemplo</b><p>Em 2x³ − 3x² − 3x + 2, os candidatos são ±1, ±2 e ±1/2. Os zeros são −1, 1/2 e 2.</p></div>
+</article>
+<article class="topic" id="pc-4-4" data-t="4.4"><header><span class="tnum">4.4</span><h2>Gráficos de funções polinomiais</h2></header>
+<p>Gráficos de polinômios são curvas contínuas e suaves, com no máximo n − 1 pontos de virada. O termo de maior grau define o comportamento nas extremidades. Em um zero de multiplicidade ímpar o gráfico cruza o eixo x. Em um de multiplicidade par, toca o eixo e volta.</p>
+<div class="formula"><span class="lbl">Comportamento para x muito grande, termo líder aₙxⁿ</span>\[\begin{array}{lll}&a_n>0&a_n\lt0\\ n\text{ par}&\text{sobe dos dois lados}&\text{desce dos dois lados}\\ n\text{ ímpar}&\text{desce à esquerda, sobe à direita}&\text{sobe à esquerda, desce à direita}\end{array}\]</div>
+<div class="example"><b>Exemplo</b><p>Em (x + 1)²(x − 2), o gráfico toca o eixo em −1 e o cruza em 2. Desce à esquerda e sobe à direita.</p></div>
+</article>
+<article class="topic" id="pc-4-5" data-t="4.5"><header><span class="tnum">4.5</span><h2>Números complexos</h2></header>
+<p>Com i² = −1, os complexos têm a forma a + bi. Somam-se partes semelhantes e multiplica-se pela distributiva. Na divisão, usa-se o conjugado do denominador. Assim, toda equação quadrática passa a ter solução.</p>
+<div class="formula"><span class="lbl">Operações</span>\[\sqrt{-k}=i\sqrt k\ (k>0)\quad\overline{a+bi}=a-bi\quad(a+bi)(a-bi)=a^2+b^2\quad|a+bi|=\sqrt{a^2+b^2}\]</div>
+<div class="example"><b>Exemplo</b><p>(3 + 2i)(1 − 4i) = 3 − 12i + 2i − 8i² = 11 − 10i.</p></div>
+</article>
+<article class="topic" id="pc-4-6" data-t="4.6"><header><span class="tnum">4.6</span><h2>Zeros complexos de funções polinomiais</h2></header>
+<p>Pelo teorema fundamental da álgebra, um polinômio de grau n ≥ 1 tem exatamente n zeros complexos, contadas as multiplicidades. Se os coeficientes são reais, os zeros não reais aparecem em pares conjugados.</p>
+<div class="formula"><span class="lbl">Fatoração completa</span>\[p(x)=a_n(x-r_1)(x-r_2)\cdots(x-r_n)\qquad(x-(a+bi))(x-(a-bi))=x^2-2ax+a^2+b^2\]</div>
+<div class="example"><b>Exemplo</b><p>Um polinômio real de grau 3 com zeros 2 e i tem também −i: (x − 2)(x² + 1).</p></div>
+</article>
+<section class="acts" id="a-4"><h2>Atividades do capítulo 4</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Escreva \(f(x)=-x^2+6x-5\) na forma canônica e dê o valor máximo.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Colocar o sinal em evidência</strong><div>\(f(x)=-(x^2-6x)-5\).</div></li><li><strong class="st">Completar o quadrado</strong><div>\(x^2-6x=(x-3)^2-9\).</div></li><li><strong class="st">Substituir</strong><div>\(f(x)=-(x-3)^2+9-5\).</div></li><li><strong class="st">Interpretar</strong><div>Como \(a=-1\lt0\), o vértice é máximo.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(-(x-3)^2+4\); máximo 4 em \(x=3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Divida \(2x^3-3x^2+4x-5\) por \(x-2\) usando Ruffini.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Listar coeficientes</strong><div>\(2,\,-3,\,4,\,-5\) e \(a=2\).</div></li><li><strong class="st">Baixar o primeiro</strong><div>Fica 2.</div></li><li><strong class="st">Multiplicar e somar</strong><div>\(2\cdot2+(-3)=1\).</div></li><li><strong class="st">Repetir</strong><div>\(1\cdot2+4=6\) e \(6\cdot2+(-5)=7\).</div></li><li><strong class="st">Ler o resultado</strong><div>Os três primeiros formam o quociente, e o último é o resto.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">quociente \(2x^2+x+6\), resto 7</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Encontre todos os zeros de \(p(x)=x^3-2x^2-5x+6\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Listar candidatos</strong><div>\(\pm1,\pm2,\pm3,\pm6\).</div></li><li><strong class="st">Testar 1</strong><div>\(p(1)=1-2-5+6=0\).</div></li><li><strong class="st">Dividir por x − 1</strong><div>Ruffini dá \(x^2-x-6\).</div></li><li><strong class="st">Fatorar o quociente</strong><div>\((x-3)(x+2)\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(-2,\ 1,\ 3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Calcule \(\dfrac{3+i}{1-2i}\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Multiplicar pelo conjugado</strong><div>\[\frac{(3+i)(1+2i)}{(1-2i)(1+2i)}\]</div></li><li><strong class="st">Numerador</strong><div>\(3+6i+i+2i^2=1+7i\).</div></li><li><strong class="st">Denominador</strong><div>\(1^2+2^2=5\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\tfrac15+\tfrac75i\)</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Ache o polinômio de menor grau, com coeficientes reais e líder 1, que tem zeros 3 e \(1+2i\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Usar o par conjugado</strong><div>\(1-2i\) também é zero.</div></li><li><strong class="st">Multiplicar os fatores conjugados</strong><div>\(x^2-2x+5\).</div></li><li><strong class="st">Multiplicar por x − 3</strong><div>\[(x-3)(x^2-2x+5)=x^3-5x^2+11x-15\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x^3-5x^2+11x-15\)</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Para \(p(x)=-2(x-1)^2(x+3)\), descreva os zeros e o comportamento do gráfico.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Zeros e multiplicidades</strong><div>1 com multiplicidade 2 e −3 com multiplicidade 1.</div></li><li><strong class="st">Comportamento em cada zero</strong><div>Toca o eixo em 1 e cruza em −3.</div></li><li><strong class="st">Termo líder</strong><div>\(-2x^3\): grau ímpar e coeficiente negativo.</div></li><li><strong class="st">Intercepto y</strong><div>\(p(0)=-2\cdot1\cdot3=-6\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">sobe à esquerda, desce à direita, cruza em −3, toca em 1 e passa por \((0,-6)\)</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 4.1 a 4.6</span></div></section></section>
+<section class="view" id="v-cap-5" data-title="Funções exponenciais e logarítmicas" data-n="5" data-desc="Função inversa, exponenciais, logaritmos, equações, inequações e aplicações." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 5 · p. 381–448 do livro</div><h1>Funções exponenciais e logarítmicas</h1><p>Exponenciais descrevem variações proporcionais ao valor atual. Logaritmos são suas inversas.</p><div class="toc"></div></div>
+<article class="topic" id="pc-5-1" data-t="5.1"><header><span class="tnum">5.1</span><h2>Função inversa</h2></header>
+<p>Uma função tem inversa quando é bijetora. Ela é injetora se entradas diferentes dão saídas diferentes (teste da reta horizontal). A inversa desfaz a função: domínio e imagem trocam de lugar, e os gráficos são simétricos em relação à reta y = x. Às vezes é preciso restringir o domínio.</p>
+<div class="formula"><span class="lbl">Propriedades</span>\[f^{-1}(f(x))=x\qquad f(f^{-1}(y))=y\qquad f(a)=b\iff f^{-1}(b)=a\]</div>
+<p class="note">A notação com expoente −1 não significa 1/f(x).</p>
+<div class="example"><b>Exemplo</b><p>Para f(x) = 2x − 6, troque as variáveis em y = 2x − 6 e isole: a inversa é (x + 6)/2.</p></div>
+</article>
+<article class="topic" id="pc-5-2" data-t="5.2"><header><span class="tnum">5.2</span><h2>Função exponencial</h2></header>
+<p>f(x) = aˣ, com a positivo e diferente de 1. Seu domínio é ℝ e a imagem são os positivos. Passa por (0, 1) e tem o eixo x como assíntota horizontal. É crescente se a é maior que 1 e decrescente se está entre 0 e 1. A base natural é o número e, aproximadamente 2,71828.</p>
+<div class="formula"><span class="lbl">Modelos</span>\[f(x)=C\,a^x\qquad N(t)=N_0(1+r)^t\qquad N(t)=N_0e^{kt}\qquad M=C\left(1+\frac in\right)^{nt}\]</div>
+<div class="example"><b>Exemplo</b><p>Um valor inicial 100 que cresce 20% por período vale, após 3 períodos, 100·1,2³ = 172,8.</p></div>
+</article>
+<article class="topic" id="pc-5-3" data-t="5.3"><header><span class="tnum">5.3</span><h2>Função logarítmica</h2></header>
+<p>O logaritmo é a inversa da exponencial: log na base a de x é o expoente que a deve receber para dar x. O domínio são os positivos, a imagem é ℝ, o gráfico passa por (1, 0) e tem o eixo y como assíntota vertical. O logaritmo natural (ln) tem base e.</p>
+<div class="formula"><span class="lbl">Definição e propriedades (x, y positivos)</span>\[\log_ax=y\iff a^y=x\qquad\log_a(xy)=\log_ax+\log_ay\qquad\log_a\frac xy=\log_ax-\log_ay\]
+\[\log_a x^r=r\log_ax\qquad\log_ax=\frac{\ln x}{\ln a}\qquad a^{\log_ax}=x\qquad\log_a a^x=x\]</div>
+<div class="example"><b>Exemplo</b><p>log₃ 81 = 4, log 0,001 = −3 e ln e⁵ = 5.</p></div>
+</article>
+<article class="topic" id="pc-5-4" data-t="5.4"><header><span class="tnum">5.4</span><h2>Equações exponenciais e logarítmicas</h2></header>
+<p><b>Exponenciais:</b> tente igualar as bases. Se não for possível, aplique logaritmo aos dois lados. <b>Logarítmicas:</b> escreva primeiro as condições (logaritmandos positivos), junte os logaritmos, resolva e descarte o que violar as condições.</p>
+<div class="formula"><span class="lbl">Equivalências</span>\[a^u=a^v\iff u=v\qquad\log_au=\log_av\iff u=v\ \ (u,v>0)\]</div>
+<div class="example"><b>Exemplo</b><p>Em 3ˣ = 20, x = ln 20 / ln 3, aproximadamente 2,727.</p></div>
+</article>
+<article class="topic" id="pc-5-5" data-t="5.5"><header><span class="tnum">5.5</span><h2>Inequações exponenciais e logarítmicas</h2></header>
+<p>Com base maior que 1 a função é crescente, e o sentido da desigualdade se mantém. Com base entre 0 e 1 ela é decrescente, e o sentido se inverte. Nos logaritmos, cruze sempre o resultado com o domínio.</p>
+<div class="formula"><span class="lbl">Regras</span>\[a>1:\ a^u\lt a^v\iff u\lt v\qquad 0\lt a\lt1:\ a^u\lt a^v\iff u>v\]
+\[a>1:\ \log_au\lt\log_av\iff 0\lt u\lt v\qquad 0\lt a\lt1:\ \log_au\lt\log_av\iff u>v>0\]</div>
+<div class="example"><b>Exemplo</b><p>(1/2)ˣ maior que 1/8 = (1/2)³ dá x menor que 3.</p></div>
+</article>
+<article class="topic" id="pc-5-6" data-t="5.6"><header><span class="tnum">5.6</span><h2>Problemas com funções exponenciais e logarítmicas</h2></header>
+<p>Identifique o valor inicial, o fator por período e a unidade de tempo. Crescimento e decaimento usam o mesmo modelo. Para achar o tempo, aplique logaritmo. Escalas logarítmicas, como pH, decibéis e Richter, comprimem intervalos muito grandes.</p>
+<div class="formula"><span class="lbl">Meia-vida, duplicação e pH</span>\[N(t)=N_0\left(\tfrac12\right)^{t/T}\qquad t_{\text{dobro}}=\frac{\ln2}{\ln(1+r)}\qquad\text{pH}=-\log[\text{H}^+]\]</div>
+<div class="example"><b>Exemplo</b><p>Com meia-vida de 8 dias, após 24 dias restam (1/2)³ = 12,5% da quantidade inicial.</p></div>
+</article>
+<section class="acts" id="a-5"><h2>Atividades do capítulo 5</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Determine a inversa de \(f(x)=\dfrac{2x+1}{x-3}\), com \(x\ne3\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Escrever y e trocar as variáveis</strong><div>\[x=\frac{2y+1}{y-3}\]</div></li><li><strong class="st">Multiplicar</strong><div>\(xy-3x=2y+1\).</div></li><li><strong class="st">Juntar os termos com y</strong><div>\(y(x-2)=3x+1\).</div></li><li><strong class="st">Isolar</strong><div>Divida por \(x-2\), que não pode ser zero.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(f^{-1}(x)=\dfrac{3x+1}{x-2},\ x\ne2\)</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Sabendo que \(\log2\approx0{,}301\) e \(\log3\approx0{,}477\), calcule \(\log 72\) e \(\log 5\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Fatorar 72</strong><div>\(72=2^3\cdot3^2\).</div></li><li><strong class="st">Aplicar as propriedades</strong><div>\(\log72=3(0{,}301)+2(0{,}477)=1{,}857\).</div></li><li><strong class="st">Escrever 5 com 10 e 2</strong><div>\(\log5=\log\frac{10}2=1-0{,}301\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\log72\approx1{,}857\) e \(\log5\approx0{,}699\)</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Resolva \(5^{2x-1}=125\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Igualar as bases</strong><div>\(125=5^3\).</div></li><li><strong class="st">Igualar os expoentes</strong><div>\(2x-1=3\).</div></li><li><strong class="st">Isolar</strong><div>\(x=2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=2\)</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Resolva \(\log_3(x+6)+\log_3 x=3\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Condições</strong><div>\(x+6>0\) e \(x>0\), logo \(x>0\).</div></li><li><strong class="st">Juntar</strong><div>\(\log_3[x(x+6)]=3\).</div></li><li><strong class="st">Usar a definição</strong><div>\(x^2+6x=27\), ou \(x^2+6x-27=0\).</div></li><li><strong class="st">Resolver</strong><div>\(x=3\) ou \(x=-9\).</div></li><li><strong class="st">Filtrar</strong><div>Só 3 é positivo.</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(x=3\)</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Resolva \(\log_{1/2}(x-1)>-2\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Domínio</strong><div>\(x>1\).</div></li><li><strong class="st">Reescrever −2</strong><div>\(-2=\log_{1/2}4\).</div></li><li><strong class="st">Inverter o sentido (base menor que 1)</strong><div>\(x-1\lt4\).</div></li><li><strong class="st">Cruzar com o domínio</strong><div>\(1\lt x\lt5\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(]1,5[\)</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Um capital rende 6% ao ano em juros compostos. Em quanto tempo dobra?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Equação</strong><div>\(C(1{,}06)^t=2C\).</div></li><li><strong class="st">Simplificar</strong><div>\(1{,}06^t=2\).</div></li><li><strong class="st">Aplicar logaritmo</strong><div>\(t\ln1{,}06=\ln2\).</div></li><li><strong class="st">Calcular</strong><div>\[t=\frac{0{,}6931}{0{,}0583}\approx11{,}9\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">cerca de 11,9 anos (12 anos completos)</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 5.1 a 5.6</span></div></section></section>
+<section class="view" id="v-cap-6" data-title="Trigonometria" data-n="6" data-desc="Triângulos, circunferência unitária, funções trigonométricas, leis, identidades e equações." hidden>
+<div class="chap-head"><div class="eyebrow">Capítulo 6 · p. 449–560 do livro</div><h1>Trigonometria</h1><p>A trigonometria começa nos triângulos e se estende a funções periódicas definidas para qualquer ângulo.</p><div class="toc"></div></div>
+<article class="topic" id="pc-6-1" data-t="6.1"><header><span class="tnum">6.1</span><h2>Trigonometria do triângulo retângulo</h2></header>
+<p>Em um triângulo retângulo, as razões entre os lados dependem apenas do ângulo agudo θ. São seis: seno, cosseno, tangente e suas recíprocas cossecante, secante e cotangente.</p>
+<div class="formula"><span class="lbl">Razões trigonométricas</span>\[\operatorname{sen}\theta=\frac{co}{h}\quad\cos\theta=\frac{ca}{h}\quad\tan\theta=\frac{co}{ca}\quad\csc\theta=\frac1{\operatorname{sen}\theta}\quad\sec\theta=\frac1{\cos\theta}\quad\cot\theta=\frac1{\tan\theta}\]</div>
+<div class="tbl"><table><thead><tr><th>θ</th><th>30° (π/6)</th><th>45° (π/4)</th><th>60° (π/3)</th></tr></thead><tbody><tr><td>sen</td><td>1/2</td><td>√2/2</td><td>√3/2</td></tr><tr><td>cos</td><td>√3/2</td><td>√2/2</td><td>1/2</td></tr><tr><td>tan</td><td>√3/3</td><td>1</td><td>√3</td></tr></tbody></table></div>
+<div class="example"><b>Exemplo</b><p>Se o cateto oposto mede 3 e a hipotenusa 5, o adjacente mede 4: o seno é 3/5, o cosseno 4/5 e a tangente 3/4.</p></div>
+</article>
+<article class="topic" id="pc-6-2" data-t="6.2"><header><span class="tnum">6.2</span><h2>Medidas de ângulos e a circunferência unitária</h2></header>
+<p>Um radiano é o ângulo central cujo arco tem o comprimento do raio. Ângulos positivos giram no sentido anti-horário. Ângulos coterminais diferem por voltas completas. Na circunferência de raio 1, o ponto final do arco t é (cos t, sen t).</p>
+<div class="formula"><span class="lbl">Conversão, arco e setor (θ em radianos)</span>\[\pi\text{ rad}=180^\circ\qquad s=r\theta\qquad A=\frac12r^2\theta\qquad x^2+y^2=1\]</div>
+<div class="example"><b>Exemplo</b><p>150° = 5π/6 rad. Com raio 12, o arco correspondente mede 10π.</p></div>
+</article>
+<article class="topic" id="pc-6-3" data-t="6.3"><header><span class="tnum">6.3</span><h2>Funções trigonométricas de qualquer ângulo</h2></header>
+<p>Se (x, y) está no lado terminal do ângulo, a uma distância r da origem, as razões são definidas com essas coordenadas. O sinal depende do quadrante. O <b>ângulo de referência</b> é o ângulo agudo entre o lado terminal e o eixo x.</p>
+<div class="formula"><span class="lbl">Definições gerais</span>\[r=\sqrt{x^2+y^2}\qquad\operatorname{sen}\theta=\frac yr\qquad\cos\theta=\frac xr\qquad\tan\theta=\frac yx\ (x\ne0)\]</div>
+<p class="note">Sinais positivos: no 1º quadrante, todas; no 2º, o seno; no 3º, a tangente; no 4º, o cosseno (e suas recíprocas).</p>
+<div class="example"><b>Exemplo</b><p>Em 300°, a referência é 60° no 4º quadrante: o cosseno é 1/2 e o seno é −√3/2.</p></div>
+</article>
+<article class="topic" id="pc-6-4" data-t="6.4"><header><span class="tnum">6.4</span><h2>Gráficos do seno e do cosseno</h2></header>
+<p>Seno e cosseno têm período 2π e variam entre −1 e 1. Na forma geral, A controla a amplitude, B o período, C o deslocamento horizontal e D a linha média. Eles modelam fenômenos periódicos.</p>
+<div class="formula"><span class="lbl">Senoide</span>\[y=A\operatorname{sen}(B(x-C))+D\qquad\text{amplitude }|A|\qquad\text{período }\frac{2\pi}{|B|}\qquad\text{imagem }[D-|A|,\,D+|A|]\]</div>
+<div class="example"><b>Exemplo</b><p>y = 3 sen(2x − π) + 1 = 3 sen[2(x − π/2)] + 1: amplitude 3, período π, deslocamento π/2 para a direita e imagem [−2, 4].</p></div>
+</article>
+<article class="topic" id="pc-6-5" data-t="6.5"><header><span class="tnum">6.5</span><h2>Gráficos das demais funções trigonométricas</h2></header>
+<p>Tangente e cotangente têm período π e imagem ℝ. Secante e cossecante têm período 2π e imagem fora do intervalo aberto de −1 a 1. Há assíntotas verticais onde o denominador se anula.</p>
+<div class="tbl"><table><thead><tr><th>Função</th><th>Assíntotas (k inteiro)</th><th>Período</th></tr></thead><tbody><tr><td>tan x e sec x</td><td>x = π/2 + kπ</td><td>π e 2π</td></tr><tr><td>cot x e csc x</td><td>x = kπ</td><td>π e 2π</td></tr></tbody></table></div>
+<div class="formula"><span class="lbl">Período com argumento Bx</span>\[\tan(Bx):\ \frac{\pi}{|B|}\qquad\sec(Bx):\ \frac{2\pi}{|B|}\]</div>
+<div class="example"><b>Exemplo</b><p>y = tan(2x) tem período π/2 e assíntotas em x = π/4 + kπ/2.</p></div>
+</article>
+<article class="topic" id="pc-6-6" data-t="6.6"><header><span class="tnum">6.6</span><h2>Funções trigonométricas inversas</h2></header>
+<p>Como as funções trigonométricas são periódicas, restringe-se o domínio antes de inverter. A resposta de uma inversa é <b>um ângulo</b> dentro do intervalo principal.</p>
+<div class="tbl"><table><thead><tr><th>Função</th><th>Domínio</th><th>Imagem</th></tr></thead><tbody><tr><td>arcsen x</td><td>[−1, 1]</td><td>[−π/2, π/2]</td></tr><tr><td>arccos x</td><td>[−1, 1]</td><td>[0, π]</td></tr><tr><td>arctan x</td><td>ℝ</td><td>]−π/2, π/2[</td></tr></tbody></table></div>
+<div class="formula"><span class="lbl">Relação</span>\[y=\arcsin x\iff\operatorname{sen}y=x\ \text{ e }\ -\tfrac\pi2\le y\le\tfrac\pi2\]</div>
+<div class="example"><b>Exemplo</b><p>O arccos de −1/2 é 2π/3. Já arcsen(sen(5π/6)) = π/6, pois a resposta deve estar no intervalo principal.</p></div>
+</article>
+<article class="topic" id="pc-6-7" data-t="6.7"><header><span class="tnum">6.7</span><h2>A lei dos senos e a lei dos cossenos</h2></header>
+<p>Resolvem triângulos quaisquer. Use a lei dos senos quando conhecer um lado e seu ângulo oposto. Use a dos cossenos com dois lados e o ângulo entre eles, ou com três lados. No caso de dois lados e um ângulo não compreendido, pode haver zero, um ou dois triângulos.</p>
+<div class="formula"><span class="lbl">Leis e áreas</span>\[\frac a{\operatorname{sen}A}=\frac b{\operatorname{sen}B}=\frac c{\operatorname{sen}C}\qquad c^2=a^2+b^2-2ab\cos C\]
+\[\text{Área}=\frac12ab\operatorname{sen}C\qquad\text{Heron: }\sqrt{p(p-a)(p-b)(p-c)},\ \ p=\frac{a+b+c}2\]</div>
+<div class="example"><b>Exemplo</b><p>Com lados 3 e 5 formando 120°, c² = 9 + 25 + 15 = 49, logo c = 7.</p></div>
+</article>
+<article class="topic" id="pc-6-8" data-t="6.8"><header><span class="tnum">6.8</span><h2>Identidades trigonométricas</h2></header>
+<p>Identidade é uma igualdade válida para todos os valores em que os dois lados existem. Para demonstrá-la, transforme o lado mais complicado: escreva tudo em seno e cosseno, fatore ou reduza a um denominador.</p>
+<div class="formula"><span class="lbl">Identidades fundamentais</span>\[\operatorname{sen}^2x+\cos^2x=1\qquad1+\tan^2x=\sec^2x\qquad1+\cot^2x=\csc^2x\qquad\tan x=\frac{\operatorname{sen}x}{\cos x}\]
+\[\operatorname{sen}(-x)=-\operatorname{sen}x\qquad\cos(-x)=\cos x\qquad\cos\left(\tfrac\pi2-x\right)=\operatorname{sen}x\]</div>
+<div class="example"><b>Exemplo</b><p>(1 − cos²x)/sen x = sen² x / sen x = sen x, quando sen x ≠ 0.</p></div>
+</article>
+<article class="topic" id="pc-6-9" data-t="6.9"><header><span class="tnum">6.9</span><h2>Equações trigonométricas</h2></header>
+<p>Isole a função trigonométrica, ache o ângulo de referência, selecione os quadrantes pelo sinal e some o período para obter a solução geral. Se o argumento for 2x ou outro, resolva para o argumento e só depois isole x. Não divida por uma expressão que pode ser zero: fatore.</p>
+<div class="formula"><span class="lbl">Soluções gerais (k inteiro)</span>\[\operatorname{sen}x=\operatorname{sen}\alpha\iff x=\alpha+2k\pi\ \text{ou}\ x=\pi-\alpha+2k\pi\]
+\[\cos x=\cos\alpha\iff x=\pm\alpha+2k\pi\qquad\tan x=\tan\alpha\iff x=\alpha+k\pi\]</div>
+<div class="example"><b>Exemplo</b><p>A equação sen x · cos x = sen x vira sen x (cos x − 1) = 0, com soluções x = kπ.</p></div>
+</article>
+<article class="topic" id="pc-6-10" data-t="6.10"><header><span class="tnum">6.10</span><h2>Transformações trigonométricas</h2></header>
+<p>As fórmulas de soma e diferença geram as de arco duplo, de redução de potência, de arco metade e as que transformam produtos em somas.</p>
+<div class="formula"><span class="lbl">Soma e diferença</span>\[\operatorname{sen}(a\pm b)=\operatorname{sen}a\cos b\pm\cos a\operatorname{sen}b\qquad\cos(a\pm b)=\cos a\cos b\mp\operatorname{sen}a\operatorname{sen}b\]
+\[\tan(a\pm b)=\frac{\tan a\pm\tan b}{1\mp\tan a\tan b}\]</div>
+<div class="formula"><span class="lbl">Arco duplo, redução de potência e arco metade</span>\[\operatorname{sen}2a=2\operatorname{sen}a\cos a\qquad\cos2a=\cos^2a-\operatorname{sen}^2a=2\cos^2a-1=1-2\operatorname{sen}^2a\]
+\[\operatorname{sen}^2a=\frac{1-\cos2a}2\qquad\cos^2a=\frac{1+\cos2a}2\qquad\tan\frac a2=\frac{1-\cos a}{\operatorname{sen}a}\]</div>
+<div class="formula"><span class="lbl">Produto em soma</span>\[\operatorname{sen}a\cos b=\tfrac12[\operatorname{sen}(a+b)+\operatorname{sen}(a-b)]\qquad\cos a\cos b=\tfrac12[\cos(a-b)+\cos(a+b)]\]</div>
+<div class="example"><b>Exemplo</b><p>cos 15° = cos(45° − 30°) = (√6 + √2)/4.</p></div>
+</article>
+<section class="acts" id="a-6"><h2>Atividades do capítulo 6</h2><p>Tente resolver antes de abrir. Clique no enunciado para ver a resolução.</p>
+<details class="ex"><summary><span class="q">1</span><span>Um observador a 30 m de uma torre vê o topo sob um ângulo de 60°, com os olhos a 1,6 m do chão. Qual é a altura da torre?<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Montar a razão</strong><div>Seja h a altura acima dos olhos: \(\tan60^\circ=h/30\).</div></li><li><strong class="st">Calcular h</strong><div>\(h=30\sqrt3\approx51{,}96\) m.</div></li><li><strong class="st">Somar a altura dos olhos</strong><div>\(51{,}96+1{,}6=53{,}56\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">aproximadamente 53,56 m</span></div></div></details>
+<details class="ex"><summary><span class="q">2</span><span>Dado \(\cos\theta=-\dfrac35\), com θ no 2º quadrante, calcule seno e tangente.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Identidade fundamental</strong><div>\(\operatorname{sen}^2\theta=1-\tfrac9{25}=\tfrac{16}{25}\).</div></li><li><strong class="st">Escolher o sinal</strong><div>No 2º quadrante o seno é positivo: \(\operatorname{sen}\theta=\tfrac45\).</div></li><li><strong class="st">Calcular a tangente</strong><div>\[\tan\theta=\frac{4/5}{-3/5}=-\frac43\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\operatorname{sen}\theta=\tfrac45\), \(\tan\theta=-\tfrac43\)</span></div></div></details>
+<details class="ex"><summary><span class="q">3</span><span>Determine amplitude, período, deslocamento e imagem de \(y=-2\cos\left(3x+\dfrac\pi2\right)-1\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Colocar B em evidência</strong><div>\(3x+\tfrac\pi2=3\left(x+\tfrac\pi6\right)\).</div></li><li><strong class="st">Amplitude</strong><div>\(|-2|=2\), e o sinal negativo reflete o gráfico.</div></li><li><strong class="st">Período</strong><div>\(2\pi/3\).</div></li><li><strong class="st">Deslocamentos</strong><div>\(\pi/6\) para a esquerda e 1 para baixo.</div></li><li><strong class="st">Imagem</strong><div>\([-1-2,\,-1+2]\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">amplitude 2, período \(2\pi/3\), deslocamento \(\pi/6\) à esquerda, imagem \([-3,1]\)</span></div></div></details>
+<details class="ex"><summary><span class="q">4</span><span>Em um triângulo, \(a=10\), \(A=30^\circ\) e \(B=45^\circ\). Calcule b.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Lei dos senos</strong><div>\[\frac{10}{\operatorname{sen}30^\circ}=\frac b{\operatorname{sen}45^\circ}\]</div></li><li><strong class="st">Substituir</strong><div>\(\dfrac{10}{1/2}=20\).</div></li><li><strong class="st">Isolar b</strong><div>\(b=20\cdot\tfrac{\sqrt2}2\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(b=10\sqrt2\approx14{,}14\)</span></div></div></details>
+<details class="ex"><summary><span class="q">5</span><span>Resolva \(2\cos^2x-\cos x-1=0\) para \(0\le x\lt2\pi\).<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Substituir</strong><div>Com \(u=\cos x\): \(2u^2-u-1=0\).</div></li><li><strong class="st">Resolver</strong><div>\(u=1\) ou \(u=-\tfrac12\).</div></li><li><strong class="st">Caso cos x = 1</strong><div>\(x=0\).</div></li><li><strong class="st">Caso cos x = −1/2</strong><div>Referência \(\pi/3\), nos quadrantes 2 e 3: \(x=2\pi/3\) ou \(4\pi/3\).</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\left\{0,\ \tfrac{2\pi}3,\ \tfrac{4\pi}3\right\}\)</span></div></div></details>
+<details class="ex"><summary><span class="q">6</span><span>Calcule \(\operatorname{sen}75^\circ\) de forma exata.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Decompor</strong><div>\(75^\circ=45^\circ+30^\circ\).</div></li><li><strong class="st">Fórmula da soma</strong><div>\(\operatorname{sen}45^\circ\cos30^\circ+\cos45^\circ\operatorname{sen}30^\circ\).</div></li><li><strong class="st">Substituir</strong><div>\[\frac{\sqrt2}2\cdot\frac{\sqrt3}2+\frac{\sqrt2}2\cdot\frac12=\frac{\sqrt6+\sqrt2}4\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">\(\dfrac{\sqrt6+\sqrt2}{4}\)</span></div></div></details>
+<details class="ex"><summary><span class="q">7</span><span>Prove que \(\dfrac{\operatorname{sen}2x}{1+\cos2x}=\tan x\), onde os lados existem.<span class="hint">Ver resolução passo a passo</span></span></summary><div class="sol"><ol class="steps"><li><strong class="st">Arco duplo no numerador</strong><div>\(\operatorname{sen}2x=2\operatorname{sen}x\cos x\).</div></li><li><strong class="st">Arco duplo no denominador</strong><div>\(1+\cos2x=1+2\cos^2x-1=2\cos^2x\).</div></li><li><strong class="st">Simplificar</strong><div>\[\frac{2\operatorname{sen}x\cos x}{2\cos^2x}=\frac{\operatorname{sen}x}{\cos x}\]</div></li></ol><div class="final"><b>Resposta final</b> <span class="ans">identidade demonstrada</span></div></div></details>
+<div class="bookref">Para praticar mais, o livro traz exercícios ao fim de cada seção: <span>seções 6.1 a 6.10</span></div></section></section>
+<section class="view" id="v-formulario" data-title="Formulário" hidden>
+  <div class="chap-head"><div class="eyebrow">Revisão rápida</div><h1>Formulário</h1><p>As fórmulas em destaque no caderno, agrupadas por capítulo.</p></div>
+  <div id="fbox" class="view"></div>
+</section>
+<section class="view" id="v-calculadora" data-title="Calculadora" hidden>
+  <div class="chap-head"><div class="eyebrow">Confira suas respostas</div><h1>Calculadora</h1>
+  <p>Use vírgula ou ponto para decimais. Quando um campo pedir vários números, separe-os com ponto e vírgula. Os resultados são numéricos e arredondados.</p></div>
+  <div class="calc"><h2>Equação e função quadrática (caps. 2 e 4)</h2><p>ax² + bx + c</p>
+    <div class="inputs"><label for="qa">a<input id="qa" value="1"></label><label for="qb">b<input id="qb" value="-4"></label><label for="qc">c<input id="qc" value="-1"></label></div><dl class="out" id="outQ"></dl></div>
+  <div class="calc"><h2>Reta e distância entre dois pontos (cap. 3)</h2>
+    <div class="inputs"><label for="r1">Ponto P (x; y)<input id="r1" value="1; -2"></label><label for="r2">Ponto Q (x; y)<input id="r2" value="3; 4"></label></div><dl class="out" id="outR"></dl></div>
+  <div class="calc"><h2>Divisão por x − a e raízes racionais (cap. 4)</h2><p>Coeficientes do maior para o menor grau, incluindo os zeros.</p>
+    <div class="inputs"><label for="pk">Coeficientes<input id="pk" value="1; -2; -5; 6"></label><label for="pa">a<input id="pa" value="1"></label></div><dl class="out" id="outP"></dl></div>
+  <div class="calc"><h2>Logaritmos e juros compostos (cap. 5)</h2>
+    <div class="inputs"><label for="lb">Base do logaritmo<input id="lb" value="3"></label><label for="lx">Logaritmando<input id="lx" value="81"></label><label for="jc">Capital inicial<input id="jc" value="1000"></label><label for="ji">Taxa por período (%)<input id="ji" value="6"></label><label for="jt">Número de períodos<input id="jt" value="5"></label></div><dl class="out" id="outL"></dl></div>
+  <div class="calc"><h2>Triângulo: dois lados e o ângulo entre eles (cap. 6)</h2>
+    <div class="inputs"><label for="ta">Lado a<input id="ta" value="3"></label><label for="tb">Lado b<input id="tb" value="5"></label><label for="tc">Ângulo C (graus)<input id="tc" value="120"></label></div><dl class="out" id="outT"></dl></div>
+  <div class="calc"><h2>Ângulos e funções trigonométricas (cap. 6)</h2>
+    <div class="inputs"><label for="ag">Ângulo em graus<input id="ag" value="150"></label></div><dl class="out" id="outA"></dl></div>
+</section>
+
+</div></main></div>
+<script>
+(function(){
+  const views=[...document.querySelectorAll('.view[id^="v-"]')];
+  const chapters=views.filter(v=>v.dataset.n);
+  let prog={};
+  const lerProg=()=>{prog={};const t=Estudo.ler().topicos;Object.keys(t).forEach(id=>{if(t[id].feito)prog[id]=true;});};
+  lerProg();
+
+  /* marcações "Estudado" e "Preciso estudar" em cada tópico */
+  document.querySelectorAll('.topic').forEach(t=>t.querySelector('header').appendChild(Estudo.controles(t.id)));
+  document.addEventListener('estudo',()=>{lerProg();refresh();});
+
+  /* mini-índice de cada capítulo */
+  chapters.forEach(ch=>{
+    const toc=ch.querySelector('.toc');
+    ch.querySelectorAll('.topic').forEach(t=>{
+      const a=document.createElement('a');a.href='#'+ch.id.slice(2);a.dataset.target=t.id;
+      a.textContent=t.dataset.t+' '+t.querySelector('h2').textContent.split(':')[0];
+      a.addEventListener('click',e=>{e.preventDefault();show(ch.id.slice(2));t.scrollIntoView({behavior:'smooth',block:'start'});});
+      toc.appendChild(a);
+    });
+    const a=document.createElement('a');a.href='#';a.textContent='Atividades';
+    a.addEventListener('click',e=>{e.preventDefault();ch.querySelector('.acts').scrollIntoView({behavior:'smooth'});});
+    toc.appendChild(a);
+  });
+
+  /* índice lateral, menu mobile e cartões */
+  const nav=document.getElementById('nav'), mnav=document.getElementById('mnav'), cards=document.getElementById('cards');
+  function addNav(key,label,n){
+    const li=document.createElement('li');
+    li.innerHTML='<a href="#'+key+'" data-key="'+key+'"><span class="n">'+(n||'')+'</span><span>'+label+'</span><span class="p" data-p="'+key+'"></span></a>';
+    nav.appendChild(li);
+    const o=document.createElement('option');o.value=key;o.textContent=(n?n+'. ':'')+label;mnav.appendChild(o);
+  }
+  addNav('inicio','Início','');
+  chapters.forEach(ch=>{
+    const n=ch.dataset.n;
+    addNav(ch.id.slice(2),ch.dataset.title,n);
+    const c=document.createElement('a');c.className='card';c.href='#'+ch.id.slice(2);
+    c.innerHTML='<span class="n">Capítulo '+n+' · '+ch.querySelectorAll('.topic').length+' tópicos</span><h3>'+ch.dataset.title+'</h3><p>'+ch.dataset.desc+'</p><div class="bar"><i data-bar="'+ch.id.slice(2)+'"></i></div>';
+    cards.appendChild(c);
+  });
+  const sep=document.createElement('li');sep.className='sep';nav.appendChild(sep);
+  addNav('formulario','Formulário','∑');
+  addNav('calculadora','Calculadora','=');
+  mnav.addEventListener('change',()=>{location.hash=mnav.value;});
+
+  function refresh(){
+    chapters.forEach(ch=>{
+      const key=ch.id.slice(2), ts=[...ch.querySelectorAll('.topic')];
+      const d=ts.filter(t=>prog[t.id]).length;
+      const p=nav.querySelector('[data-p="'+key+'"]');p.textContent=d+'/'+ts.length;p.classList.toggle('full',d===ts.length);
+      const b=cards.querySelector('[data-bar="'+key+'"]');b.style.width=(100*d/ts.length)+'%';
+      ch.querySelectorAll('.toc a[data-target]').forEach(a=>a.classList.toggle('done',!!prog[a.dataset.target]));
+    });
+  }
+
+  /* formulário: copia as fichas de fórmula antes do MathJax renderizar */
+  const fbox=document.getElementById('fbox');
+  chapters.forEach(ch=>{
+    const g=document.createElement('div');g.className='fgroup';
+    g.innerHTML='<h2>'+ch.dataset.n+'. '+ch.dataset.title+' <a href="#'+ch.id.slice(2)+'">ver capítulo</a></h2><div class="fgrid"></div>';
+    const grid=g.querySelector('.fgrid');
+    ch.querySelectorAll('.formula').forEach(f=>grid.appendChild(f.cloneNode(true)));
+    fbox.appendChild(g);
+  });
+
+  /* rotas */
+  function show(key){
+    if(!document.getElementById('v-'+key))key='inicio';
+    views.forEach(v=>v.hidden=(v.id!=='v-'+key));
+    nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.key===key));
+    mnav.value=key;
+    const v=document.getElementById('v-'+key);
+    document.title=(key==='inicio'?'':v.dataset.title+' · ')+'Caderno de Pré-Cálculo';
+    return v;
+  }
+  function route(){
+    let k=(location.hash||'#inicio').slice(1), alvo=null;
+    const el=document.getElementById(k);
+    if(el&&el.classList.contains('topic')){alvo=el;k=el.closest('.view').id.slice(2);}
+    const v=show(k);k=v.id.slice(2);
+    const nome=(v.dataset.n?v.dataset.n+'. ':'')+v.dataset.title;
+    Estudo.setContexto(k==='inicio'?null:'pc:'+k, k==='inicio'?null:{url:'pre-calculo.html#'+k,titulo:nome});
+    if(alvo){const ir=()=>alvo.scrollIntoView({block:'start'});ir();window.addEventListener('load',()=>(window.MathJax?.startup?.promise||Promise.resolve()).then(ir),{once:true});}
+    else window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);
+  route();refresh();
+
+  /* busca */
+  const q=document.getElementById('q');
+  q.addEventListener('input',()=>{
+    const s=q.value.trim().toLowerCase();
+    nav.querySelectorAll('.hit').forEach(x=>x.remove());
+    if(s.length<3)return;
+    const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    const ns=norm(s);let count=0;
+    const box=document.createElement('li');box.className='hit';
+    box.innerHTML='<div class="navlabel">Resultados</div>';
+    chapters.forEach(ch=>ch.querySelectorAll('.topic').forEach(t=>{
+      if(count>=8)return;
+      if(norm(t.querySelector('h2').textContent+' '+t.textContent).includes(ns)){
+        const a=document.createElement('a');a.href='#'+ch.id.slice(2);
+        a.innerHTML='<span class="n">'+t.dataset.t+'</span><span>'+t.querySelector('h2').textContent+'</span><span></span>';
+        a.addEventListener('click',e=>{e.preventDefault();location.hash=ch.id.slice(2);setTimeout(()=>t.scrollIntoView({block:'start'}),30);});
+        box.appendChild(a);count++;
+      }
+    }));
+    if(!count)box.innerHTML+='<div class="navlabel" style="text-transform:none;letter-spacing:0">Nada encontrado.</div>';
+    nav.insertBefore(box,nav.firstChild.nextSibling);
+  });
+
+  /* ===== calculadora ===== */
+  const $=id=>document.getElementById(id);
+  const num1=s=>{s=s.trim();if(!s)return NaN;return Number(s.replace(',','.'));};
+  const lista=s=>s.trim().split(/[;\s]+/).filter(Boolean).map(num1);
+  const f=x=>{if(!Number.isFinite(x))return 'não definido';if(Math.abs(x)<1e-9)x=0;return x.toLocaleString('pt-BR',{maximumFractionDigits:6});};
+  const out=(id,rows)=>{const el=$(id);el.replaceChildren(...rows.map(r=>{const d=document.createElement('div');if(r[2])d.className='warn';const t=document.createElement('dt'),v=document.createElement('dd');t.textContent=r[0];v.textContent=r[1];d.append(t,v);return d;}));};
+  const erro=(id,m)=>out(id,[['Entrada',m,1]]);
+  const ok=a=>a.every(Number.isFinite);
+  function cQ(){
+    const [a,b,c]=['qa','qb','qc'].map(i=>num1($(i).value));
+    if(!ok([a,b,c])||a===0)return erro('outQ','Informe a, b e c, com a diferente de zero.');
+    let D=b*b-4*a*c;if(Math.abs(D)<1e-10)D=0;const xv=-b/(2*a),yv=-D/(4*a),r=Math.sqrt(Math.abs(D))/(2*Math.abs(a));
+    const rows=[['Δ',f(D)]];
+    if(D>0)rows.push(['Raízes reais',f(xv-r)+'  e  '+f(xv+r)]);else if(D===0)rows.push(['Raiz dupla',f(xv)]);else rows.push(['Raízes complexas',f(xv)+' ± '+f(r)+' i']);
+    rows.push(['Vértice','('+f(xv)+'; '+f(yv)+')'],[a>0?'Valor mínimo':'Valor máximo',f(yv)],['Soma das raízes',f(-b/a)],['Produto das raízes',f(c/a)]);
+    out('outQ',rows);
+  }
+  function cR(){
+    const p=lista($('r1').value),q=lista($('r2').value);
+    if(p.length!==2||q.length!==2||!ok([...p,...q]))return erro('outR','Cada ponto precisa de dois números: x; y.');
+    const dx=q[0]-p[0],dy=q[1]-p[1];if(!dx&&!dy)return erro('outR','Os pontos precisam ser diferentes.');
+    const rows=[['Distância',f(Math.hypot(dx,dy))],['Ponto médio','('+f((p[0]+q[0])/2)+'; '+f((p[1]+q[1])/2)+')']];
+    if(!dx)rows.push(['Reta (vertical)','x = '+f(p[0])]);
+    else{const m=dy/dx,n=p[1]-m*p[0];rows.push(['Inclinação',f(m)],['Equação','y = '+f(m)+'x '+(n<0?'− ':'+ ')+f(Math.abs(n))],['Inclinação da perpendicular',m===0?'reta vertical':f(-1/m)]);}
+    out('outR',rows);
+  }
+  function ruffini(k,a){const r=[k[0]];for(let i=1;i<k.length;i++)r.push(r[i-1]*a+k[i]);return r;}
+  function cP(){
+    const k=lista($('pk').value),a=num1($('pa').value);
+    if(k.length<2||k.length>12||!ok(k)||!Number.isFinite(a)||k[0]===0)return erro('outP','Informe de 2 a 12 coeficientes (o primeiro não nulo) e o valor de a.');
+    const r=ruffini(k,a),resto=r.pop();
+    const rows=[['Quociente (coeficientes)',r.map(f).join('; ')],['Resto = p(a)',f(resto)]];
+    const lim=1e6;
+    if(k.every(x=>Number.isInteger(x)&&Math.abs(x)<=lim)){
+      let c=k.slice();const raizes=new Set();
+      while(c.length>1&&c[c.length-1]===0){c.pop();raizes.add(0);}
+      const div=n=>{n=Math.abs(n);const d=[];for(let i=1;i*i<=n;i++)if(n%i===0)d.push(i,n/i);return d;};
+      if(c.length>1)for(const p of div(c[c.length-1]))for(const q of div(c[0]))for(const s of [1,-1]){const x=s*p/q;const v=ruffini(c,x).pop();const escala=c.reduce((t,co)=>t*Math.max(1,Math.abs(x))+Math.abs(co),0);if(Math.abs(v)<=1e-11*escala)raizes.add(x);}
+      rows.push(['Raízes racionais (sem repetir)',raizes.size?[...raizes].sort((x,y)=>x-y).map(f).join('; '):'nenhuma']);
+    }else rows.push(['Raízes racionais','use coeficientes inteiros para este teste']);
+    out('outP',rows);
+  }
+  function cL(){
+    const [b,x,C,i,t]=['lb','lx','jc','ji','jt'].map(id=>num1($(id).value)),rows=[];
+    if(b>0&&b!==1&&x>0)rows.push(['log na base '+f(b)+' de '+f(x),f(Math.log(x)/Math.log(b))],['ln do logaritmando',f(Math.log(x))],['log decimal do logaritmando',f(Math.log10(x))]);
+    else rows.push(['Logaritmo','Base positiva e diferente de 1; logaritmando positivo.',1]);
+    if(ok([C,i,t])&&C>0&&i>-100&&t>=0){const M=C*Math.pow(1+i/100,t);rows.push(['Montante',f(M)],['Juros (ou perda)',f(M-C)]);
+      if(i>0)rows.push(['Períodos para dobrar',f(Math.LN2/Math.log(1+i/100))]);}
+    else rows.push(['Juros compostos','Capital positivo, taxa acima de −100% e tempo não negativo.',1]);
+    out('outL',rows);
+  }
+  function cT(){
+    const [a,b,C]=['ta','tb','tc'].map(i=>num1($(i).value));
+    if(!(a>0&&b>0&&C>0&&C<180))return erro('outT','Lados positivos e ângulo entre 0 e 180 graus.');
+    const rad=C*Math.PI/180,c=Math.sqrt(a*a+b*b-2*a*b*Math.cos(rad));
+    const A=Math.acos(Math.max(-1,Math.min(1,(b*b+c*c-a*a)/(2*b*c))))*180/Math.PI;
+    out('outT',[['Lado c',f(c)],['Ângulo A',f(A)+'°'],['Ângulo B',f(180-C-A)+'°'],['Área',f(a*b*Math.sin(rad)/2)],['Perímetro',f(a+b+c)]]);
+  }
+  function cA(){
+    const g=num1($('ag').value);if(!Number.isFinite(g))return erro('outA','Informe um número.');
+    const r=g*Math.PI/180,s=Math.sin(r),c=Math.cos(r),z=v=>Math.abs(v)<1e-12;
+    out('outA',[['Radianos',f(r)+' rad  ('+f(g/180)+' π)'],['Coterminal entre 0° e 360°',f(((g%360)+360)%360)+'°'],['seno',f(s)],['cosseno',f(c)],['tangente',z(c)?'não definida':f(s/c)],['cossecante',z(s)?'não definida':f(1/s)],['secante',z(c)?'não definida':f(1/c)],['cotangente',z(s)?'não definida':f(c/s)]]);
+  }
+  [[['qa','qb','qc'],cQ],[['r1','r2'],cR],[['pk','pa'],cP],[['lb','lx','jc','ji','jt'],cL],[['ta','tb','tc'],cT],[['ag'],cA]].forEach(([ids,fn])=>{ids.forEach(i=>$(i).addEventListener('input',fn));fn();});
+})();
+</script>
+</body>
+</html>
